@@ -12,7 +12,7 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 
 <h3>1 - 5 Mars 2017</h3>
 <ul><li>Changement du nom du jeu et donc de tout ce qui est en rapport avec Pokemon.</li>
-<li>Ajout d'un total de 21 OPMons</li></ul>
+<li>Ajout d'un total de 26 OPMons</li></ul>
 <h3>-------Mars 2017-------</h3>
 <h3>27 - 28 Fevrier 2017</h3>
 <ul><li>Corrections en modifications mineurs</li>
