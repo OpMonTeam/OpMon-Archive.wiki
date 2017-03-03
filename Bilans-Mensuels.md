@@ -1,6 +1,10 @@
 <h1>Bilans Mensuels</h1>
 Cette page regroupe les bilans de developpement mensuels
 <br/>
+<h2>[BILAN SPECIAL] Changement de nom<h2>
+Pour ne plus utiliser la licence Pokemon, nous avons décidé de changer le nom du jeu ! Ci dessous les anciens bilans de l'ancien jeu !
+<br/>
+<h1>BILANS DE L'ANCIEN JEU POKEMON REGIMYS<h1>
 <h2>[BILAN DE FIN DE MOIS] du 17 Fevrier au 1er Mars</h2>
 <h3>Résulé du trvail accompi</h3>
 Le jeu a bien avancé, il y a maintenant des lignes de dialogues et la possibilité d'entrer du nom. Il y a aussi de la musique et du son. Des macros ont été ajoutées dans le code pour facilité la création nombreuse d'objets (Especes par exemple)
