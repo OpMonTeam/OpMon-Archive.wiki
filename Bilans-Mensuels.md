@@ -1,7 +1,7 @@
 <h1>Bilans Mensuels</h1>
 Cette page regroupe les bilans de developpement mensuels
 <br/>
-<h2>[BILAN SPECIAL] Changement de nom<h2>
+<h2>[BILAN SPECIAL] Changement de nom</h2>
 Pour ne plus utiliser la licence Pokemon, nous avons décidé de changer le nom du jeu ! Ci dessous les anciens bilans de l'ancien jeu !
 <br/>
 <h1>BILANS DE L'ANCIEN JEU POKEMON REGIMYS<h1>
