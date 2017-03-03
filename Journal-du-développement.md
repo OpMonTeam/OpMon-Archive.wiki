@@ -1,0 +1,236 @@
+
+<h1>Journal du développement</h1>
+Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout ou modifications sera noté, dans la mesure du possible. Il y a parfois des periodes eclipsées, du fait du manque d'ajouts, ou de travail, ou encore d'oublis. Vous pourrez retrouver un récapitulatif des tous ces ajouts dans les Bilans Mensuels.<br/>
+- <a href="#-------mars-2017-------">Mars 2017</a><br/>
+- <a href="#-------fevrier-2017-------">Fevrier 2017</a><br/>
+- <a href="#-------janvier-2017-------">Janvier 2017</a><br/>
+- <a href="#-------decembre-2016-------">Decembre 2016</a><br/>
+- <a href="#-------novembre-2016-------">Novembre 2016</a><br/>
+- <a href="#-------octobre-2016-------">Octobre 2016</a><br/>
+
+<h2>Entrées du journal</h2>
+
+<h3>1 - 5 Mars 2017</h3>
+<ul><li>Changement du nom du jeu et donc de tout ce qui est en rapport avec Pokemon.</li>
+<li>Ajout d'un total de 21 OPMons</li></ul>
+<h3>-------Mars 2017-------</h3>
+<h3>27 - 28 Fevrier 2017</h3>
+<ul><li>Corrections en modifications mineurs</li>
+<li>Ajout du fond de dialogues pour le choix</li></ul>
+<h3>24 - 26 Fevrier 2017</h3>
+<ul><li>Ajout de plusieurs musiques et bruitages</li>
+<li>Ajout de la fonctionnalité de son dans le jeu</li>
+<li>Ajout de l'entrée du nom du rival</li></ul>
+<h3>18 - 23 Fevrier 2017</h3>
+<ul><li>Corrections de bugs</li>
+<li>Avancement sur le GUI (avancement testable sur le site Regimys.tk)</li>
+<li>AJout de l'entrée du nom pendant l'intro du jeu</li></ul>
+<h3>17 Fevrier 2017</h3>
+<ul><li>Corrections de bugs</li>
+<li>Ajout des sprites de Jlppc</li>
+<li>Ajout de la gestion des manettes pour Windows</li>
+</ul>
+<h3>16 Fevrier 2017</h3>
+<ul><li>Fusion des branches GUI et Master</li>
+<li>Passage en Alpha 0.08 avec comme principal ajout : le passage en Interface Graphique (GUI)</li></ul>
+<h3>15 Fevrier 2017</h3>
+<ul><li>Avancement sur le GUI, surtout les dialogues</li></ul>
+<h3>13 - 14 Fevrier 2017</h3>
+<ul><li>Ajout de SDL, le moteur graphique du jeu</li>
+<li>Ajout du premier .exe du jeu, avec une image de Jlppc pendant l'intro</li></ul>
+<h3>11 - 12 Fevrier 2017</h3>
+<ul><li>Compilation en C++ reussie</li>
+<li>Traduction en C++ des Pokemons</li>
+<li>Merge de la branche C++ vers Master et création d'une nouvelle branche GUI pour l'interface graphique en C++</li></ul>
+<h3>6 - 10 Fevrier 2017</h3>
+<ul><li>Fin de la traduction des composants en C++. Il ne manque plus qu'a ajouter des elements (items, attaques, pokémon) et a compiler</li>
+<li>Ajout de la version compilé du Regimys.jar alpha 0.07.1</li></ul>
+<h3>2 - 5 Fevrier 2017</h3>
+<ul><li>Ajout de 16 attaques par niveau (54/251)</li>
+<li>Traduction de plusieurs attaques en C++</li></ul>
+<h3>1 Fevrier 2017</h3>
+<ul><li>Transposition de plusieurs fichiers vers le langage C++</li>
+<li>Amelioration de l'aperçu</li>
+<li>Ajout de la traduction anglaise du README</li>
+</ul>
+<h3>-------Fevrier 2017-------</h3>
+<h3>30 - 31 Janvier 2017</h3>
+<ul><li>Traduction de Espece et Caractère en C++</li>
+<li>Ajout de 6 attaques par niveau (38/251)</li>
+<li>Ajout d'un aperçu de ce que sera l'interface graphique en combat</li></ul>
+<h3>28 -29 Janvier 2017</h3>
+<ul><li>Ajout du fond pour le combat en hautes herbes, pour les grottes et pour l'introduction du jeu</li>
+<li>Traduction en C++ de plusieurs fichiers du jeu</li>
+</ul>
+<h3>25 - 27 Janvier 2017</h3>
+<ul><li>Passage en version Alpha 0.07.1 avec comme principale nouveauté des corrections de bugs et ajouts de Pokemons</li>
+<li>Création de la branche C++ (cpp) et début de la traduction dans ce langage</li>
+<li>Ajout des attaques de 12 Pokemons (32/251)</li></ul>
+<h3>22 - 24 Janvier 2017</h3>
+<ul><li>Debut du travail sur le chargement du jeu, avec le chargement des pokemons et des attaques</li>
+<li>Ajout de 13 attaques par niv (20/251)</li>
+<li>Amelioration de l'API Rubi, avec notamment les Pokemons</li>
+<li>Corrections des bugs de syntaxes pour les Pokemons de la 2G</li></ul>
+<h3>21 Janvier 2017</h3>
+<ul><li>Nouveau contributeur : Aerzia</li>
+<li>Ajout de 19 Pokemons (251/251)</li>
+<li>Fin des ajouts de Pokemons de la 2eme Generation</li>
+<li>Création de la branche API</li></ul>
+<h3>17 - 20 Janvier 2017</h3>
+<ul><li>Deplacement des fichiers de ressources vers les fichiers GUI d'execution pour pouvoir les utiliser</li>
+<li>Création de la branche Save</li>
+<li>Début de l'amélioration de la sauvegarde dans le jeu</li>
+<li>Ajout de 16 Pokémons (232/251)</li>
+<li>Ajout des sprites du rival</li>
+<li>GUI : début du travail sur l'interface en combat</li></ul>
+<h3>14 - 16 Janvier 2017</h3>
+<ul><li>Nouveau contributeur : Ricardo (linkyFR)</li>
+<li>Ajout de 8 Pokemons (216/251)</li></ul>
+<h3>13 Janvier 2017</h3>
+<ul><li>Ajout de 6 Pokemons (208/251)</li>
+<li>Correction d'accents</li>
+<li>Amélioration du logo</li></ul>
+<h3>12 Janvier 2017</h3>
+<ul><li>Ajout de 2 Pokemons (202/251)</li>
+</ul>
+<h3>11 Janvier 2017</h3>
+<ul><li>Ajout de 8 Pokemons (200/251)</li>
+<li>Correction de bugs</li></ul>
+<h3>5 - 10 Janvier 2017</h3>
+<ul><li>Changement du site de dépot, il a maintenant un dépot pour le site uniquement</li>
+<li>Ajout de 8 Pokemons (192/251)</li></ul>
+<h3>1 - 4 Janvier 2017</h3>
+<ul><li>Ajout de la possibilité de choix d'un surnom en GUI (Graphique)</li>
+<li>Ajout de la possibilité d'apprendre des attaques par niveau (pour les Pokemons)</li>
+<li>Ajout des 5 premières attaques par niveau pour les 4 premiers pokemons</li></ul>
+<h3>-------Janvier 2017-------</h3>
+<h3>28 - 31 Decembre 2016 (Joyeuses fêtes)</h3>
+<ul><li>Petite pause de fin d'année :)</li></ul>
+<h3>24 - 27 Decembre 2016</h3>
+<ul><li>AJout de 5 Pokemons (184/251)</li>
+<li>Amelioration de l'intelligence artificielle en combat</li>
+<li>Amelioration de la documentation</li></ul>
+<h3>15 - 23 Decembre 2016</h3>
+<ul><li>Creation de la première version du jeu en GUI (avec des graphismes et non du texte)</li>
+<li>Ajout du sprite de Jlppc</li></ul>
+<h3>13 - 14 Decembre 2016</h3>
+<ul><li>Ajout de 9 Pokemons (179/251)</li>
+<li>Ajout de la documentation sur le site web du jeu</li></ul>
+<h3>11 - 12 Decembre 2016</h3>
+<ul><li>Ajout de 8 Pokemons (170/251)</li>
+<li>Ajout de la documentation sur le site</li>
+<li>Ajout de la license GPL</li></ul>
+<h3>10 Decembre 2016</h3>
+<ul><li>Corrections de bugs</li>
+<li>Ajout du launcher</ul></li>
+<h3>9 Decembre 2016</h3>
+<ul><li> Ajout du site du jeu</li>
+<li>Ajout d'un sprite</li>
+<li>Ajout de 3 Pokemons</li></ul>
+<h3>5 à 8 Decembre 2016</h3>
+<ul><li> Ajout d'une musique pour la Team Mystare</li>
+<li>Ajout de 3 Pokemons</li></ul>
+<h3>4 Decembre 2016</h3>
+<ul><li>Modifications des musiques</li>
+<li>Ajout de la branche GUI et premiers commits pour cette branche</li></ul>
+<h3>1 - 3 Decembre 2016</h3>
+<ul><li>Debut des ajout des Pkms de la 2G (154/252)</li>
+<li>Debut des ajouts de CTs</li>
+<li>Nouveau contributeur majeur viens de rejoindre l'aventure : Dogmotion </li></ul> 
+<h3>-------Decembre 2016-------</h3>
+<h3>24 - 30 Novembre 2016</h3>
+<ul><li>Fin des ajouts de Pokempons de la 1G</li>
+<li>Passage en 0.07</li></ul>
+<h3>21 - 23 Novembre 2016</h3>
+<ul><li>Ajout de plusieurs pokemons notamment Evoli et ses evolutions (143/151)</li>
+<li>Corrections de fautes d'othographes</li>
+<li>Ajout de musiques (erreur, ville random,)</li></ul>
+<h3>20 Novembre 2016</h3>
+<ul><li>Ajout de 3 pokémons (135/151)</li></ul>
+<h3>19 Novembre 2016</h3>
+<ul><li>Ajout de 4 pokemons (132/151)</li></ul>
+<h3>17 - 18 Novembre 2016</h3>
+<ul><li>Ajout de 6 Pokemons (128/151)</li></ul>
+<h3>16 Novembre 2016</h3>
+<ul><li>Ajout de l'objet Equipe</li>
+<li>Corrections de bugs et erreurs</li>
+<li>Modification des combats, possibilité de faire des combats Dresseur/Dresseur</li>
+<li>Ajout de 5 Pokemons (121/151)</li>
+<li>Ajout de la musique de Fauxbourg Euvi</li></ul>
+<h3>14 - 15 Novembre 2016</h3>
+<ul><li>Ajout de Pokemons (115/151 Pokemons ajoutés)</li>
+<li>Ajout de la fonctionnalité de sauvegarde</li>
+<li>Ajout de la possibilité de capturer un Pokemon</li>
+<li>Ajout de l'utilisation de plusieurs pokémons lors d'un combat</li></ul>
+<h3>12 - 13 Novembre 2016</h3>
+<ul><li>Ajout de plusieurs pokémons (nous sommes à 110/151 Pokemons ajoutés)</li>
+<li>Correction d'un bug dans le createur de Pokémon</li>
+<li>Passage a la 0.06.1</li></ul>
+<h3>10 - 11 Novembre 2016</h3>
+<ul><li>Ajout des POkemons 142 à 150 (nous sommes donc à 90/151 Pokemons ajoutés)</li></ul>
+<h3>6 à 9  Novembre 2016</h3>
+<ul>
+<li>Ajout de quelques sprites</li>
+<li>Passage en 0.06 suite à l'ajout d'un générateur de Pokémon</li></ul>
+<h3>3 - 4 - 5 Novembre 2016</h3>
+<ul><li>Passage a la version Alpha 0.05</li>
+<li>Ajout d'un systeme de combat infini avec gains d'experiences, evolutions et gains d'EV</li>
+<li>Ajout de mécaniques de jeu de base (Items, Player) pour l'instant non fonctionnels a 100%</li>
+<li>Ajout de sprites de la mère du personnage principal</li></ul>
+<h3>2 Novembre 2016</h3>
+<ul><li> Ajout d'une animation provisoire en GIF pour le gain de niveau en combat</li>
+</ul>
+<h3>1er Novembre 2016</h3>
+<ul><li> Changements par rapport au nouveau systeme d'évolution</li>
+<li>Ajout de sprites pour la mère du presonnage principal</li>
+<li>Ajout du sprite de Ornitank (provisoir, car le canon va être amélioré et les mains aussi)</li>
+<li>Ajout des Pokemon 83/151</li>
+<li>Ajout du début de la classe Player</li>
+</ul>
+<h3>-------Novembre 2016-------</h3>
+<h3>31 Octobre 2016 (Bouuuuh)</h3>
+<ul><li> Ajout du systeme d'évolution</li></ul>
+<h3>30 Octobre 2016</h3>
+<ul><li> Ajout du Pokemon Ornitank (sa fiche complete)</li></ul>
+<h3>29 Octobre 2016</h3>
+<ul><li> Ajout du Pokemon Ornitaupe, avec son sprite et sa fiche complete</li></ul>
+<h3>28 Octobre 2016</h3>
+<ul><li>Ajout de descriptions des lieux de l'Ile Euvi, avec les Pokemons capturables</li>
+<li>Modification mineures de la map avec les noms.</li></ul>
+<h3>25 Octobre 2016</h3>
+<ul><li>Ajout des Pokémons 80/151</li>
+<li>Ajout de sprites pour le PP et l'infermière Joelle</li>
+<li>Modifications mineures</li>
+<li>Ajout des bases pour créer le systeme d'évolution</li>
+</ul>
+<h3>24 Octobre 2016</h3>
+<ul><li>Ajout de plusieurs sprites Team Mystare (Sbire Gars et Admin Scientific) </li>
+<li>Ajout de plusieurs Pokemons dans le code 52/151 </li>
+</ul>
+<h3>23 Octobre 2016</h3>
+<ul><li>Ajout de plusieurs sprites Team Mystare </li>
+<li>Ajout de plusieurs Pokemons dans le code 21/151 </li>
+</ul>
+
+<h3>22 Octobre 2016</h3>
+<ul><li>Ajout du sprite du Centre Pokemon de Regimys qui fait aussi Boutique</li>
+<li>Ajout de plusieurs Pokemons dans le code 12/151</li>
+</ul>
+<h3>21 Octobre 2016</h3>
+<ul><li>Correction de bugs</li>
+<li>Fin des ajouts d'attaque de la première géneration</li>
+<li>Creation du logo de Regimys</li>
+<li>Début des ajouts de Pokémons 4/151</li>
+<li>Ajout du sprite de la pokeball</li>
+<li> Ajout des sprites des pokémons en exterieur </li>
+<li> Ajout de plusieurs sprites du personnage principal </li>
+<li> Ajout du plan de Fauxbourg Euvi </li>
+</ul>
+<h3>20 Octobre 2016</h3>
+<ul><li>Ajout du journal de developpement</li>
+<li>Ajout de beaucoup d'attaques</li>
+<li>Ajout des noms de ville sur la carte de Regimys</li>
+<li>Corrections de bugs : Attaques en deux tours, initialisation des StringKeys</li>
+<li> Ajout des sprites du personnage principal coté droit gauche haut bas et du personnage en combat</li>
+</ul>
+<h3 id="oct2016">-------Octobre 2016-------</h3>
