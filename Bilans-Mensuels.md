@@ -1,0 +1,94 @@
+<h1>Bilans Mensuels</h1>
+Cette page regroupe les bilans de developpement mensuels
+<br/>
+<h2>[BILAN DE FIN DE MOIS] du 17 Fevrier au 1er Mars</h2>
+<h3>Résulé du trvail accompi</h3>
+Le jeu a bien avancé, il y a maintenant des lignes de dialogues et la possibilité d'entrer du nom. Il y a aussi de la musique et du son. Des macros ont été ajoutées dans le code pour facilité la création nombreuse d'objets (Especes par exemple)
+<h3>Le mot du dev</h3>
+Le jeu est enfin convenable en C++, la version 0.08 n'est pas vraiment un jeu, et la version 0.09 tardera a sortir. C'est pour cela que j'ai décidé de créer des version de développement : <a href="http://regimys.tk/pages/vers_de_dev.html">Plus d'infos ici</a><br/>
+Nous avons aussi commencé a penser a refaire les titres et les Pokémon pour ne pas utiliser la license Pokémon. Ce changement est en cours de réfléxion. Cela ne changera pas le jeu, juste les noms des Pokémon et les textures seront modifiés pour être en accord avec la non-utilisation de la license Pokémon et donc pouvoir passer notre projet en 100% libre. La licence, que je trouvait abusive dù a l'utilisation d'une licence commerciale, a été mise en pause.
+<h2>[BILAN DE MI MOIS] du 1 au 17 Fevrier</h2>
+<h3>Résumé du travail accompli :</h3>
+Le jeu a été "traduit" du langage Java au langage C++, et la version Alpha 0.08 est sortie
+<h3>Récapitulatif des changements</h3>
+<ul><li>Jeu maintenant en C++, cela va permettre plusieurs bons points comme de meilleurs performances et un moteur graphique plus abouti : SDL</li>
+<li>La version ALpha 0.08 est sortie, c'est une version très primitive car il n'y a pas de jeu, seulement un dialogue avec Jlppc, on pourra combattre à partir de la prochaine version.</li></ul>
+</h3>
+<h3>Et après ?</h3>
+Le jeu va avancer beaucoup plus vite, en effet, tout est maintenant près, le jeu est codé, le moteur graphique près, les tests sont fait, il ne reste plus qu'a créer le jeu, le système de combat en graphique, le déplacement du personnes, les villes, l'histoire, les évenements...
+<h2>[BILAN DE FIN DE MOIS] du 13 au 30 janvier</h2>
+<h3>Résumé du travail accompli... OU PAS.</h3>
+En effet, il est très difficile de récapituler le travail accompli pendant cette periode, cause aux changements de grande envergure dans le code du jeu. Alors...
+<h3>Récapitulatif des changements</h3>
+<ul><li>Changement du langage en C++!!! Je suis en train actuellement de tout reprogrammer le jeu en C++. Parce que...</li>
+<li>Changement du modèle de l'interface graphique : Je préfère utiliser SDL! C'est la raison pourquoi je passe en C++!</li>
+<li>Changement intégral du systeme de sauvegarde : J'ai totalement changé le systeme de sauvegarde avec un codage d'abord en Java pour voir, puis je le metterai en C++</li></ul>
+<h3>Mot du dev</h3>
+Ces changements vont apporter BEAUCOUP de differences au niveau du jeu, et quelques abandons d'anciennes idées. Par exemple, le systeme de fenetres internes est annulé pour plus de stabilité avec SDL : Fenetre simple, possibilité de plein écran. Le launcher reste en Java, et quelques sous-programmes en Java seront developpés, du fait qu'il y a quelques fonctionalitées que je sais faire en Java mais pas en C++ (online par exemple, mais j'essayerai de trouver comment en C++). Comme d'habitude, la liste des pokémon augmente, et les collaborateurs ont commencé les attaques. L'ajout des pokémon et attaques reste en Java, je m'en chargerai de les convertir en C++
+<h3>Consequences</h3>
+La première consequence de tous ces changements va d'abord être négative : En effet, cela va prendre du TEMPS. BEAUCOUP de temps. Mais cela va permettre aussi de joyeuses consequences :<ul>
+<li>Une rapiditée de jeu accrue (Bon c'est un jeu en 2D mais quand même)</li>
+<li>Une facilité de programmation des evenements avec SDL</li>
+<li>Un systeme de mods revu, avec plein de choses possibles (Même des mods en DLL!!!)</li>
+<li>Un systeme de sauvegarde efficace</li>
+</ul>En echange de temps, il sera possible de creer beaucoup plus de choses. Actuellement, au temps de ce bilan, le jeu est presque a la moitié de sa "conversion". Ensuite, il faudra le tester et le debbuger. En attendant, merci de suivre le projet, et merci de votre patience!
+<h2>[BILAN DE MI-MOIS] 26 décembre au 13 janvier</h2>
+JOYEUSE ANNEE 2017!
+<h3>Résumé du travail accompli</h3><ul>
+<li>Ajout de plusieurs Pokémon</li>
+<li>La scène d'intro de l'interface graphique est terminé : Début du travail sur l'interface de combat</li>
+<li>Début du travail avec les "Projets" et "Issues" sur Github, cela permet une meilleure organisation</li>
+<li>Déplacement du site vers un autre dépot</li>
+<li>Changement de l'URL du site (regimys.tk)</li>
+<li>Ajout de documentation</li>
+<li>Correction du bug d'accents et de sa cause</li>
+<li>Début des ajouts d'attaque par niveau, la fonctionnalité n'est pas encore présente</li>
+</ul>
+<h3>Le mot du dev</h3>
+Merci de suivre le projet pokémon Regimys. Le nombre de personnes nous aidant sur le projet grandit petit a petit, et je vous en remercie. Le format de ces bilans mensuel change un peu : Les bilans pourront être Bi-mensuels quand je le désire. Encore merci, et bonne année.
+<h3>Avertissements</h3><ul>
+<li>Le createur de Pokémon sera mis à jour... un jour. Pour l'instant, il manque l'xp de base.</li>
+<li>Il faut verifier si les tables de type sont bien faites, j'ai des doutes...</li>
+</ul>
+<h2>[BILAN DE FIN DE MOIS] 1er au 25 décembre</h2>
+Pendant ce mois, beaucoup de choses ont été faites, même si cela ne se voit pas au niveau des versions.
+<h3>Résumé du travail accompli</h3><ul>
+<li>Début du travail sur l'interface graphique : <ul>
+ <li>Ajout des éléments</li>
+ <li>Ajout des Threads differents</li>
+ <li>Ajout de log</li>
+ <li>Gestion des dialogues</li>
+<li>Ajout de logs et d'une gestion d'exceptions basique</li></ul>Le tout dans la branche "gui"</li>
+<li>Début d'ajout de pokémon de 2de génération</li>
+<li>Ajout d'attaques par niveau (juste chez bulbizarre</li>
+<li>Ajout d'une intelligence artificielle pour les combats</li>
+<li>Création d'un launcher non disponible pour l'instant, prévu pour la a0.1</li>
+<li>Ajout d'un site a l'addresse <a href="http://regimys.jlppc.tk">regimys.jlppc.tk</a><ul>
+ <li>Ajout d'une documentation de quelques classes (a améliorer)</li>
+ <li>Ajout d'une page de téléchargement propre</li></ul></li>
+</ul><h3>Avertissements</h3><ul>
+<li>Le createur de pokémon n'est toujours pas a jour. Je prévois de le mettre a jour une fois la a0.1 sortie</li>
+<li>Il y a toujours des bugs d'accents. Nous sommes ouverts a toute personne voulant les corriger, n'étant pas notre priorité actuelle</li></ul>
+<h2>[BILAN DE FIN DE MOIS] 17 Novembre au 30 Novembre</h2>
+Ce bilan permet de regler les bilans au début ou fin des mois, et de faire le point, car le jeu a bien avancé.
+<h3>Résumé des nouveautées</h3><ul>
+<li>Ajout de tous les pokémons de la 1ère génération</li>
+<li>Passage en 0.07</li>
+<li>Début de l'ajout des CT</li>
+<li>Ajout de l'évolution des évolis (probablement bugée)</li>
+<li>Support des combats entre equipes de pokémon</li></ul>
+<h3>Avertissements</h3>
+<ul><li><strong>Le créateur de pokémon n'est plus valide. Il n'est pas à jour.</strong></li></ul>
+<h2>[PREMIER BILAN] 15 Octobre au 17 Novembre</h2>
+Ce bilan a lieu au milieu de mois, le prochain aura lieu fin decembre. Le jeu a enormement avancé.
+<h3>Resumé des nouveautées</h3><ul>
+<li>Ajout du "jeu" en lui même : on peut combattre avec une equipe de jusqu'a 6 pokemons</li>
+<li>Ajout des items</li>
+<li>Ajout de la sauvegarde</li>
+<li>Ajout presque complet des elements de la 1ere generation</li>
+<li>Ajout de graphismes (Dans le fichier Ressources), et de la première musique du jeu</li>
+<li>Support des evolutions et de la capture de Pokémon</li></ul>
+<h3>Bugs connus</h3><ul>
+<li>Peut-être des problèmes au niveau des affinitées de type</li>
+<li>Peut-être des problèmes d'accents</li>
+<li>Peut-être des problèmes au niveau du createur de Pokémon</li></ul>
