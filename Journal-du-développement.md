@@ -12,7 +12,7 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 
 <h3>5 - 7 Mars 2017</h3>
 <ul><li>Corrections de bugs et optimisations du code</li>
-<li>Ajout de 7 OpMons</li></ul>
+<li>Ajout de 4 OpMons</li></ul>
 <h3>4 Mars 2017</h3>
 <ul><li>Passage en 0.08.1</li>
 <li>Amelioration des dialogues</li></ul>
