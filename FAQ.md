@@ -11,3 +11,17 @@ Pour modifier cette page, il vous suffit de cliquer sur le bouton "Edit". La pag
 Honnêtement, nous n'en savons pas grand chose. Nous éspérons dans moins de 3 ans, mais comme c'est un projet a long terme, c'est très compliqué de faire des estimations.
 <h3>Pourquoi OPMon Lazuli ?</h3>
 OPMon est la contraction de Open Monster, comme Pokemon est la contraction de Pocket Monster. Open car le code source est ouvert, tout le monde peut venir voir / modifier le code de ce jeu. et Monster car les dresseurs combattent avec des monstres, comme Pokemon. Lazuli car comme Pokemon, chaque version a son nom, soit une couleur, un materiau, nous avons choisi Lazuli car dans l'histoire, il y a... si vous voulez savoir la suite, vous n'avez qu'a tester le jeu ! 
+<h3>Pourquoi dites vous que le jeu est "libre" ?</h3>
+OPMon est un jeu libre, dans le sens ou il adhère à la philosophie du logiciel libre (gnu.org), c'est a dire que le code source est ouvert à tous, tout le monde peut venir proposer ses modifications ou même copier le code pour en faire sa version. De plus, le jeu est créer entiermeent à l'aide d'autres logiciels libres:
+-Nous programmons sur CODE::BLOCKS
+-La création artistique (histoire etc...) se fait sur Libreoffice sour le format libre ODT
+-Les graphismes se font avec GIMP et KRITA
+-Nous utilisons Git
+-Le moteur graphique est basé surla librairie SDL
+-Nous travaillons sur le projet à distance grâce à l'application Telegram sur le système Android.
+-Le site est testé grâce à Mozilla Firefox
+-Nous codons en C++
+-L'installateur Windows est Inno Setup et est libre
+-Les vidéos Youtube sont montés via KDEnlive
+-La musique du jeu est libre de droit et en grande partie composé sur le logiciel LMMS
+-Et enfin tout cela est codé en partie sur le système Linux.
