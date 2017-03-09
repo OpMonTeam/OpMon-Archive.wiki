@@ -12,16 +12,16 @@ Honnêtement, nous n'en savons pas grand chose. Nous éspérons dans moins de 3 
 <h3>Pourquoi OPMon Lazuli ?</h3>
 OPMon est la contraction de Open Monster, comme Pokemon est la contraction de Pocket Monster. Open car le code source est ouvert, tout le monde peut venir voir / modifier le code de ce jeu. et Monster car les dresseurs combattent avec des monstres, comme Pokemon. Lazuli car comme Pokemon, chaque version a son nom, soit une couleur, un materiau, nous avons choisi Lazuli car dans l'histoire, il y a... si vous voulez savoir la suite, vous n'avez qu'a tester le jeu ! 
 <h3>Pourquoi dites vous que le jeu est "libre" ?</h3>
-OPMon est un jeu libre, dans le sens ou il adhère à la philosophie du logiciel libre (gnu.org), c'est a dire que le code source est ouvert à tous, tout le monde peut venir proposer ses modifications ou même copier le code pour en faire sa version. De plus, le jeu est crée entierment à l'aide d'autres logiciels libres:
--Nous programmons sur Code::blocks<br>
--La création artistique (histoire etc...) se fait sur Libreoffice sour le format libre ODT<br>
--Les graphismes se font avec GIMP et KRITA<br>
--Nous utilisons Git<br>
--Le moteur graphique est basé surla librairie SDL</br>
--Nous travaillons sur le projet à distance grâce à l'application Telegram.<br>
--Le site est testé grâce à Mozilla Firefox<br>
--Nous codons en C++<br>
--L'installateur Windows est Inno Setup et est libre<br>
--Les vidéos Youtube sont montés via KDEnlive<br>
--La musique du jeu est libre de droit et en grande partie composé sur le logiciel LMMS<br>
--Et enfin tout cela est codé en grande partie sur le système Linux (sauf la compilation windows qui est, evidemment, sous windows).<br>
+OPMon est un jeu libre, dans le sens ou il adhère à la philosophie du logiciel libre (gnu.org), c'est a dire que le code source est ouvert à tous, tout le monde peut venir proposer ses modifications ou même copier le code pour en faire sa version. De plus, le jeu est crée entierment à l'aide d'autres logiciels libres:<ul>
+<li>Nous programmons sur Code::blocks</li>
+<li>La création artistique (histoire etc...) se fait sur Libreoffice sour le format libre ODT</li>
+<li>Les graphismes se font avec GIMP et KRITA</li>
+<li>Nous utilisons Git</li>
+<li>Le moteur graphique est basé surla librairie SDL</li>
+<li>Nous travaillons sur le projet à distance grâce à l'application Telegram.</li>
+<li>Le site est testé grâce à Mozilla Firefox</li>
+<li>Nous codons en C++</li>
+<li>L'installateur Windows est Inno Setup et est libre</li>
+<li>Les vidéos Youtube sont montés via KDEnlive</li>
+<li>La musique du jeu est libre de droit et en grande partie composé sur le logiciel LMMS</li>
+<li>Et enfin tout cela est codé en grande partie sur le système Linux (sauf la compilation windows qui est, evidemment, sous windows).</li>
