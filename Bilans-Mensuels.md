@@ -7,7 +7,7 @@ Pour ne plus utiliser la licence Pokemon, nous avons décidé de changer le nom 
 <h1>BILANS DE L'ANCIEN JEU POKEMON REGIMYS<h1>
 <h2>[BILAN DE FIN DE MOIS] du 17 Fevrier au 1er Mars</h2>
 <h3>Résulé du trvail accompi</h3>
-Le jeu a bien avancé, il y a maintenant des lignes de dialogues et la possibilité d'entrer du nom. Il y a aussi de la musique et du son. Des macros ont été ajoutées dans le code pour facilité la création nombreuse d'objets (Especes par exemple)
+Le jeu a bien avancé, il y a maintenant des lignes de dialogues et la possibilité d'entrer du nom. Il y a aussi de la musique et du son. Des macros ont été ajoutées dans le code pour faciliter la création nombreuse d'objets (Especes par exemple)
 <h3>Le mot du dev</h3>
 Le jeu est enfin convenable en C++, la version 0.08 n'est pas vraiment un jeu, et la version 0.09 tardera a sortir. C'est pour cela que j'ai décidé de créer des version de développement : <a href="http://regimys.tk/pages/vers_de_dev.html">Plus d'infos ici</a><br/>
 Nous avons aussi commencé a penser a refaire les titres et les Pokémon pour ne pas utiliser la license Pokémon. Ce changement est en cours de réfléxion. Cela ne changera pas le jeu, juste les noms des Pokémon et les textures seront modifiés pour être en accord avec la non-utilisation de la license Pokémon et donc pouvoir passer notre projet en 100% libre. La licence, que je trouvait abusive dù a l'utilisation d'une licence commerciale, a été mise en pause.
