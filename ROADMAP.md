@@ -12,7 +12,7 @@
  <TD> alpha 0.07 </TD> 
  <TD> Decembre 2016</TD> 
  <TD> 26 Novembre 2016 </TD> 
- <TD> Ajout des Pokemons de la 1G et 2G, correctiosn des bugs d'accents, gestion des items en combats,annonce des niveaux en debut de combats, gestions des dresseurs </TD>
+ <TD> Ajout des OPMons de la 1G et 2G, corrections des bugs d'accents, gestion des items en combats,annonce des niveaux en debut de combats, gestions des dresseurs </TD>
   </TR> 
   <TR> 
  <TD> alpha 0.08 </TD> 
@@ -24,7 +24,7 @@
  <TD> alpha 0.09 </TD> 
  <TD> Mai 2017</TD> 
  <TD> ? </TD> 
- <TD> Ajout du speech de départ. Ajout de la possibilité de faire un combat graphique, avec choix du Pokemon etc</TD>
+ <TD> Ajout du speech de départ. Ajout de la possibilité de faire un combat graphique, avec choix du OPMon etc</TD>
   </TR> 
  <TR> 
  <TD> alpha 0.1 </TD> 
