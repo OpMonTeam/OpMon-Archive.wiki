@@ -10,6 +10,10 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 
 <h2>Entrées du journal</h2>
 
+<h3>11 - 13 Mars 2017</h3>
+<ul><li>Corrections de bugs et ameliorations</li>
+<li>Compilation Linux reussi</li>
+<li>Création du logo et de l'écran titre (non fonctionnel)</li></ul>
 <h3>8 - 10 Mars 2017</h3>
 <ul><li>Corrections de bugs</li>
 <li>Travail sur le portage linux</li>
