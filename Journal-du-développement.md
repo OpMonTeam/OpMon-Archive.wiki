@@ -10,6 +10,9 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 
 <h2>Entrées du journal</h2>
 
+<h3>14 Mars 2017</h3>
+<ul><li>Ajout d'un écran titre provisoire fonctionnel</li>
+<li>Corrections de bugs</li></ul>
 <h3>11 - 13 Mars 2017</h3>
 <ul><li>Corrections de bugs et ameliorations</li>
 <li>Compilation Linux reussi</li>
