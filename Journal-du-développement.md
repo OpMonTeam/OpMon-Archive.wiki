@@ -12,7 +12,9 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 
 <h3>14 Mars 2017</h3>
 <ul><li>Ajout d'un écran titre provisoire fonctionnel</li>
-<li>Corrections de bugs</li></ul>
+<li>Corrections de bugs</li>
+<li>Transition en C++ de 6 attaques</li>
+<li>Ajout de Magmortis</li></ul>
 <h3>11 - 13 Mars 2017</h3>
 <ul><li>Corrections de bugs et ameliorations</li>
 <li>Compilation Linux reussi</li>
