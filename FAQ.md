@@ -24,4 +24,4 @@ OPMon est un jeu libre, dans le sens ou il adhère à la philosophie du logiciel
 <li>L'installateur Windows est Inno Setup et est libre</li>
 <li>Les vidéos Youtube sont montés via KDEnlive</li>
 <li>La musique du jeu est libre de droit et en grande partie composé sur le logiciel LMMS</li>
-<li>Et enfin tout cela est codé en grande partie sur le système Linux (sauf la compilation windows qui est, evidemment, sous windows).</li><h3>Bonjour je voulais savoir pourquoi michel n'est pas encore dans le jeu</h3>
+<li>Et enfin tout cela est codé en grande partie sur le système Linux (sauf la compilation windows qui est, evidemment, sous windows).</li><h3>Bonjour je voulais savoir pourquoi michel n'est pas encore dans le jeu ?</h3> NT
