@@ -12,7 +12,7 @@
  <TD> alpha 0.07 </TD> 
  <TD> Decembre 2016</TD> 
  <TD> 26 Novembre 2016 </TD> 
- <TD> Ajout des OPMons de la 1G et 2G, corrections des bugs d'accents, gestion des items en combats,annonce des niveaux en debut de combats, gestions des dresseurs </TD>
+ <TD> Corrections des bugs d'accents, gestion des items en combats,annonce des niveaux en debut de combats, gestions des dresseurs </TD>
   </TR> 
   <TR> 
  <TD> alpha 0.08 </TD> 
@@ -30,13 +30,13 @@
  <TD> alpha 0.1 </TD> 
  <TD> Juin 2017</TD> 
  <TD> ? </TD> 
- <TD>Ajout de la map de la première ville, sans events, excepté ceux de l'entrée dans les maisons.</TD>
+ <TD>Ajout de la map de la première ville, sans events, excepté ceux de l'entrée dans les maisons, la possibilité de faire des combats en hautes herbes (non terminé)</TD>
   </TR> 
  <TR> 
  <TD> alpha 0.2 </TD> 
  <TD> Aout 2017</TD> 
  <TD> ? </TD> 
- <TD> Fin du travail sur la première ville, avec events. Ajout du début du scenario.</TD>
+ <TD> Fin du travail sur la première ville, avec events. Ajout du début du scenario et améliorations des combats</TD>
   </TR> 
  <TR> 
  <TD> alpha 0.3 </TD> 
