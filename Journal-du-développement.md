@@ -10,6 +10,10 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 
 <h2>Entrées du journal</h2>
 
+<h3>16 Mars 2017</h3>
+<ul><li>Début du travail sur le nouveau systeme de sauvegarde</li>
+<li>Transposition de plusiseurs attaques en C++</li>
+<li>Début de la traduction espagnole</li></ul>
 <h3>15 Mars 2017</h3>
 <ul><li>Corrections de bugs</li>
 <li>Ajout du son d'interdiction</li></ul>
