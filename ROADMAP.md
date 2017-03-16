@@ -18,25 +18,25 @@
  <TD> alpha 0.08 </TD> 
  <TD> Fevrier 2017</TD> 
  <TD> 16 Fevrier 2017 </TD> 
- <TD> Passage en GUI et scene d'intro avec un début de dialogue </TD>
+ <TD> Passage en GUI et début de scene d'intro avec un début de dialogue </TD>
   </TR> 
  <TR> 
  <TD> alpha 0.09 </TD> 
  <TD> Mai 2017</TD> 
  <TD> ? </TD> 
- <TD> Ajout du speech de départ. Ajout de la possibilité de faire un combat graphique, avec choix du OPMon etc</TD>
+ <TD> Ajout du speech de départ. Ajout d'un écran titre et du début de la map (sans entrées possibles dans les maisons)</TD>
   </TR> 
  <TR> 
  <TD> alpha 0.1 </TD> 
  <TD> Juin 2017</TD> 
  <TD> ? </TD> 
- <TD> Ajout de sons, probablement launcher et amelioration des combats</TD>
+ <TD>Ajout de la map de la première ville, sans events, excepté ceux de l'entrée dans les maisons.</TD>
   </TR> 
  <TR> 
  <TD> alpha 0.2 </TD> 
  <TD> Aout 2017</TD> 
  <TD> ? </TD> 
- <TD> Fin du travail sur la première ville, sans évènements spéciaux. Entrée dans les maisons possible.</TD>
+ <TD> Fin du travail sur la première ville, avec events. Ajout du début du scenario.</TD>
   </TR> 
  <TR> 
  <TD> alpha 0.3 </TD> 
