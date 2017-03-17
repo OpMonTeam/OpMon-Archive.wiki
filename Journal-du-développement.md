@@ -12,7 +12,7 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 
 <h3>17 Mars 2017</h3>
 <ul><li>Ajout du sprite du Prof Kiwai (pour le dialogue de départ)</li>
-<li>Transposition de plusiseurs attaques en C++</li>
+<li>Travail sur le système de sauvegarde</li>
 <li>Corrections de bugs</li></ul>
 <h3>16 Mars 2017</h3>
 <ul><li>Début du travail sur le nouveau systeme de sauvegarde</li>
