@@ -11,6 +11,12 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 <h2>Entrées du journal</h2>
 
 <h3>18 Mars 2017</h3>
+<ul><li>Amélioration de la musique de l'écran titre</li>
+<li>Ajout de tilesets libres</li>
+<li>Changements des dialogues au profit de ceux du Prof Kiwai à la place de Jlppc</li>
+<li>Travail sur le système de sauvegarde</li>
+</ul>
+<h3>18 Mars 2017</h3>
 <ul><li>Ajout d'un bruit d'erreur lors de clique sur "Options" ou "Charger une partie" dans le menu</li>
 <li>Travail sur le système de sauvegarde</li>
 </ul>
