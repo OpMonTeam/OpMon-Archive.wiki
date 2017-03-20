@@ -10,6 +10,11 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 
 <h2>Entrées du journal</h2>
 
+<h3>20 Mars 2017</h3>
+<ul><li>LOL</li>
+<li>Amélioration du sprite du Prof</li>
+<li>Travail sur le système de sauvegarde</li>
+</ul>
 <h3>19 Mars 2017</h3>
 <ul><li>Amélioration de la musique de l'écran titre</li>
 <li>Ajout de tilesets libres</li>
