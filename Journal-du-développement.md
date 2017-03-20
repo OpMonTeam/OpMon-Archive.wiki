@@ -12,6 +12,7 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 
 <h3>20 Mars 2017</h3>
 <ul>
+<li>Nouveau monstre : Oursiflamme</li>
 <li>Amélioration du sprite du Prof</li>
 <li>Travail sur le système de sauvegarde</li>
 </ul>
