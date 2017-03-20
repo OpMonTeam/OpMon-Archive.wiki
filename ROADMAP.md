@@ -30,7 +30,7 @@
  <TD> alpha 0.1 </TD> 
  <TD> Juin 2017</TD> 
  <TD> ? </TD> 
- <TD>Ajout de la map de la première ville, sans events, excepté ceux de l'entrée dans les maisons, la possibilité de faire des combats en hautes herbes (non terminé)</TD>
+ <TD>Ajout de la map de la première ville, sans events, entrée dans les maisons grace a des touches et non les portes de celles-ci</TD>
   </TR> 
  <TR> 
  <TD> alpha 0.2 </TD> 
