@@ -15,7 +15,7 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 <li>Changements de plusieurs sprites et tilesets pour exploitations bientot</li>
 </ul>
 <h3>20 Mars 2017</h3>
-<ul><li>Fin du travail sur le système de sauvegarde : désormais fonctionnel!</li>
+<ul>
 <li>Corrections et amélioration du code</li>
 <li>Nouveau monstre : Oursiflamme</li>
 <li>Amélioration du sprite du Prof</li>
