@@ -10,6 +10,10 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 
 <h2>Entrées du journal</h2>
 
+<h3>22 Mars 2017</h3>
+<ul><li>Taravil sur les Tilesets</li>
+<li>Nouveau design pour le site</li>
+</ul>
 <h3>21 Mars 2017</h3>
 <ul><li>Fin du travail sur le système de sauvegarde : désormais fonctionnel!</li>
 <li>Changements de plusieurs sprites et tilesets pour exploitations bientot</li>
