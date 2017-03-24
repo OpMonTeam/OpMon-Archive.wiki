@@ -10,6 +10,13 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 
 <h2>Entrées du journal</h2>
 
+<h3>24 Mars 2017</h3>
+<ul><li>Travail sur l'OverWorld et les collisions</li>
+</ul>
+<h3>23 Mars 2017</h3>
+<ul><li>Travail sur l'OverWorld (monde du jeu)</li>
+<li>Nouvelles attaques</li>
+</ul>
 <h3>22 Mars 2017</h3>
 <ul><li>Taravil sur les Tilesets</li>
 <li>Nouveau design pour le site</li>
