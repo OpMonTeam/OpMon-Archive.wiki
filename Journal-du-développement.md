@@ -10,8 +10,13 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 
 <h2>Entrées du journal</h2>
 
+<h3>26 et 27 Mars 2017</h3>
+<ul><li>Travail sur l'overworld</li>
+<li>Ajout du fond de la map</li>
+<li>Ajout du scrolling (Qui ne s'arrete pas encore aux bords de la map)</li>
+<li>Ajout des déplacement sur les 4 points cardinaux</li></ul>
 <h3>24 Mars 2017</h3>
-<ul><li>Travail sur l'OverWorld et les collisions</li>
+<ul><li>Travail sur l'OverWorld</li>
 </ul>
 <h3>23 Mars 2017</h3>
 <ul><li>Travail sur l'OverWorld (monde du jeu)</li>
