@@ -1,12 +1,23 @@
 <h1>Bilans Mensuels</h1>
 Cette page regroupe les bilans de developpement mensuels
 <br/>
+<h2>[BILAN DE FIN DE MOIS] du 1er au 28 Mars</h2>
+Premier bilan depuis le changement de nom du jeu, et celui-ci a beaucoup avancé!
+<h3>Résumé du travail accompli</h3>
+La scène d'intro est désormais terminée, quelques ajustements auront lieu mais le gros est fait! Aussi, un écran titre a été ajouté au jeu et le projet du launcher a été abandonné (Parce que ca servait un peu a rien ;-) ) Le travail sur l'overworld a commencé et a déjà bien avancé, le village de fauxbourg euvi étant fonctionnel sans évènements, ni collisions, et le scrolling de s'arrete pas encore a la fin de la map. Mais cependant, le scrolling est tout de même fonctionnel, et le personnage se déplace a une vitesse correcte avec des animations dans la map. Les énènements ne sont pas encore ajoutés, cela sera le but de toute la periode 0.1-0.2 . La 0.9 arrivera dès que les collisions seront ajoutées!
+<h3>Le mot du dev</h3>
+Le jeu a énormément avancé depuis un mois et on peut vraiment maintenant un peu appeler ça un jeu (Enfin on se déplace juste sur une map sans collisions mais bon.<br/>
+Le jeu a donc changé de nom, de Regimys a OpMon, mais cela reste le même, exepté que nous devons maintenant inventer nos propres <b>Opmons</b>. Les combats seront donc retardés, puisque, si vous vous souvenez bien, il était prévu a la base de faire les combats avant l'overworld. Mais nous y avons réfléchi et déduit que c'était une perte de temps de le faire maintenant, et nous avons privilégié l'overworld avant.<br/>
+Une petite nouveautée aussi, le site a complètement changé, grace a Navet56! Allez voir : <a href="http://opmon-game.ga">ICI</a><br/>
+J'ai aussi ajouté <a href="https://github.com/jlppc/OpMon/blob/master/Credits.md">une page de crédits</a> pour tous ceux qui nous aident!<br/>
+Merci de suivre le projet OpMon!<br/>
+<b>-Jlppc</b>
 <h2>[BILAN SPECIAL] Changement de nom</h2>
 Pour ne plus utiliser la licence Pokemon, nous avons décidé de changer le nom du jeu ! Ci dessous les anciens bilans de l'ancien jeu !
 <br/>
 <h1>BILANS DE L'ANCIEN JEU POKEMON REGIMYS<h1>
 <h2>[BILAN DE FIN DE MOIS] du 17 Fevrier au 1er Mars</h2>
-<h3>Résulé du trvail accompi</h3>
+<h3>Résumé du travail accompli</h3>
 Le jeu a bien avancé, il y a maintenant des lignes de dialogues et la possibilité d'entrer du nom. Il y a aussi de la musique et du son. Des macros ont été ajoutées dans le code pour faciliter la création nombreuse d'objets (Especes par exemple)
 <h3>Le mot du dev</h3>
 Le jeu est enfin convenable en C++, la version 0.08 n'est pas vraiment un jeu, et la version 0.09 tardera a sortir. C'est pour cela que j'ai décidé de créer des version de développement : <a href="http://regimys.tk/pages/vers_de_dev.html">Plus d'infos ici</a><br/>
