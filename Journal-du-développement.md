@@ -10,6 +10,12 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 
 <h2>Entrées du journal</h2>
 
+<h3>28 et 29 Mars 2017</h3>
+<ul><li>Travail sur l'overworld</li>
+<li>AJout des collisions</li>
+<li>Scrolling au bord de la map</li>
+<li>Ajout du sprite de la bibliotheque</li>
+<li>Passage à la version Alpha 0.09 avec comme ajout principal, la ville de Faubourg Euvi, le scrolling et le deplacement du personnage avec collisions</li></ul>
 <h3>26 et 27 Mars 2017</h3>
 <ul><li>Travail sur l'overworld</li>
 <li>Ajout du fond de la map</li>
