@@ -23,7 +23,7 @@
  <TR> 
  <TD> alpha 0.09 </TD> 
  <TD> Mai 2017</TD> 
- <TD> ? </TD> 
+ <TD> 29 Mars 2017 </TD> 
  <TD> Ajout du speech de départ. Ajout d'un écran titre et du début de la map (sans entrées possibles dans les maisons)</TD>
   </TR> 
  <TR> 
