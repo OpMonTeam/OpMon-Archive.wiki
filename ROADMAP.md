@@ -36,7 +36,7 @@
  <TD> alpha 0.2 </TD> 
  <TD> Aout 2017</TD> 
  <TD> ? </TD> 
- <TD> Fin du travail sur la première ville, avec events. Ajout du début du scenario et améliorations des combats</TD>
+ <TD> Fin du travail sur la première ville, avec events. Ajout du début du scenario et début du travail sur les combats</TD>
   </TR> 
  <TR> 
  <TD> alpha 0.3 </TD> 
