@@ -11,7 +11,7 @@ Les labels généraux peuvent se mettre sur les Pull Request et les Issues.
 <li>enhancement : Quand une Issue ou un Pull Request a un objectif d'amélioration ou d'ajout</li>
 <li>fixed : Indique que l'Issue est complétée ou, dans un Pull request avec le label bugfix, que le bug est corrigé.</li>
 <li>help wanted : Indique qu'une aide est demandée parmi tout le monde</li>
-<li>incomlete : Quand le travail est considéré terminé mais qu'il reste quelques détails non faits, qui seront a faire plus tard.</li>
+<li>incomplete : Quand le travail est considéré terminé mais qu'il reste quelques détails non faits, qui seront a faire plus tard.</li>
 <li>Linux : Indique que l'élément ne concerne que Linux</li>
 <li>paused : Indique que l'Issue ou le Pull Request est en pause</li>
 <li>priorité maximum : Indique que l'élément est une priorité</li>
