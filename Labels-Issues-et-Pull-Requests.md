@@ -7,6 +7,7 @@ Les Pull Request sont crées dès le début du traitement d'une Issue. Dès qu'u
 ## Liste des Labels généraux
 Les labels généraux peuvent se mettre sur les Pull Request et les Issues.
 <ul><li>duplicate : Quand une Issue ou un Pull Request est en double</li>
+<li>canceled : Quand une Issue ou un Pull Request a été annulé</li>
 <li>enhancement : Quand une Issue ou un Pull Request a un objectif d'amélioration ou d'ajout</li>
 <li>fixed : Indique que l'Issue est complétée ou, dans un Pull request avec le label bugfix, que le bug est corrigé.</li>
 <li>help wanted : Indique qu'une aide est demandée parmi tout le monde</li>
