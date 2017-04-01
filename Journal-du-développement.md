@@ -1,6 +1,7 @@
 
 <h1>Journal du développement</h1>
 Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout ou modifications sera noté, dans la mesure du possible. Il y a parfois des periodes eclipsées, du fait du manque d'ajouts, ou de travail, ou encore d'oublis. Vous pourrez retrouver un récapitulatif des tous ces ajouts dans les Bilans Mensuels.<br/>
+- <a href="#-------avril-2017-------">Avril 2017</a><br/>
 - <a href="#-------mars-2017-------">Mars 2017</a><br/>
 - <a href="#-------fevrier-2017-------">Fevrier 2017</a><br/>
 - <a href="#-------janvier-2017-------">Janvier 2017</a><br/>
@@ -10,6 +11,12 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 
 <h2>Entrées du journal</h2>
 
+<h3>-------Avril 2017-------</h3>
+<h3>1 et 2 Avril 2017</h3>
+<ul><li>Amelioration et mise à l'ordre du jour du scénario du jeu</li>
+<li> Corrections de bugs</li>
+<li>Ajout de la traduction anglaise</li>
+<li>Debut du travail sur la section Options du jeu</li></ul>
 <h3>28 et 29 Mars 2017</h3>
 <ul><li>Travail sur l'overworld</li>
 <li>AJout des collisions</li>
@@ -17,7 +24,7 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 <li>Ajout du sprite de la bibliotheque</li>
 <li>Passage à la version Alpha 0.09 avec comme ajout principal, la ville de Faubourg Euvi, le scrolling et le deplacement du personnage avec collisions</li>
 <li>AJout de la musique de la ville de départ : Fauxbourg Euvi</li>
-<li>Ajout des plans de la maison du PP</li</ul>
+<li>Ajout des plans de la maison du PP</li></ul>
 <h3>26 et 27 Mars 2017</h3>
 <ul><li>Travail sur l'overworld</li>
 <li>Ajout du fond de la map</li>
