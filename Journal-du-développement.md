@@ -11,12 +11,12 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 
 <h2>Entrées du journal</h2>
 
-<h3>-------Avril 2017-------</h3>
 <h3>1 et 2 Avril 2017</h3>
 <ul><li>Amelioration et mise à l'ordre du jour du scénario du jeu</li>
 <li> Corrections de bugs</li>
 <li>Ajout de la traduction anglaise</li>
 <li>Debut du travail sur la section Options du jeu</li></ul>
+<h3>-------Avril 2017-------</h3>
 <h3>28 et 29 Mars 2017</h3>
 <ul><li>Travail sur l'overworld</li>
 <li>AJout des collisions</li>
