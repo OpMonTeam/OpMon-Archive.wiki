@@ -11,6 +11,9 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 
 <h2>Entrées du journal</h2>
 
+<h3>3 et 4 Avril 2017</h3>
+<ul><li>Ajout de plusieurs sprites dans les Tilesets, 1 poubelle, 1 tapis ...</li>
+<li>Travail sur la chambre de la mère</li></ul>
 <h3>1 et 2 Avril 2017</h3>
 <ul><li>Amelioration et mise à l'ordre du jour du scénario du jeu</li>
 <li> Corrections de bugs</li>
