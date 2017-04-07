@@ -31,6 +31,7 @@ Les labels généraux peuvent se mettre sur les Pull Request et les Issues.
 ## Liste des Labels de Pull Requests
 <ul>
 <li>bugfix : Equivalent en pull requests de bug</li>
+<li>conflicts : Indique qu'il y a des conflits a résoudre dans le pull request</li>
 <li>merged : Indique que le Pull Request est fusionné et terminé</li>
 <li>not ready : Indique que le Pull Request n'est pas pret a être fusionné</li>
 <li>to test : Indique que le Pull Request doit être vérifié avant d'être fusionné</li></ul>
