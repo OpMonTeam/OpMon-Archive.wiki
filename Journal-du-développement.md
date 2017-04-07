@@ -11,6 +11,9 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 
 <h2>Entrées du journal</h2>
 
+<h3>7 Avril 2017</h3>
+<ul><li>Ajout d'une plage plus grande dans Fauxbourg Euvi</li>
+</ul>
 <h3>3 et 4 Avril 2017</h3>
 <ul><li>Ajout de plusieurs sprites dans les Tilesets, 1 poubelle, 1 tapis ...</li>
 <li>Ajout de la chambre de la mère BETA</li></ul>
