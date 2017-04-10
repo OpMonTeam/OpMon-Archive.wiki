@@ -20,8 +20,8 @@ OPMon est un jeu libre, dans le sens ou il adhère à la philosophie du logiciel
 <li>Le moteur graphique est basé surla librairie SDL</li>
 <li>Nous travaillons sur le projet à distance grâce à l'application Telegram.</li>
 <li>Le site est testé grâce à Mozilla Firefox</li>
-<li>Nous codons en C++</li>
+<li>MinGW (Windows) et gcc (Linux) sont utilisés pour compiler le jeu</li>
 <li>L'installateur Windows est Inno Setup et est libre</li>
 <li>Les vidéos Youtube sont montés via KDEnlive</li>
 <li>La musique du jeu est libre de droit et en grande partie composé sur le logiciel LMMS</li>
-<li>Et enfin tout cela est codé en grande partie sur le système Linux (sauf la compilation windows qui est, evidemment, sous windows).</li>
+<li>Et enfin tout cela est utilisé en grande partie sur le système Linux (Même la compilation windows, souvent compilée avec MinGW sur Wine!).</li>
