@@ -12,7 +12,7 @@ Honnêtement, nous n'en savons pas grand chose. Nous éspérons dans moins de 3 
 <h3>Pourquoi OPMon Lazuli ?</h3>
 OPMon est la contraction de Open Monster, comme Pokemon est la contraction de Pocket Monster. Open car le code source est ouvert, tout le monde peut venir voir / modifier le code de ce jeu. et Monster car les dresseurs combattent avec des monstres, comme Pokemon. Lazuli car comme Pokemon, chaque version a son nom, soit une couleur, un materiau, nous avons choisi Lazuli car dans l'histoire, il y a... si vous voulez savoir la suite, vous n'avez qu'a tester le jeu ! 
 <h3>Pourquoi dites vous que le jeu est "libre" ?</h3>
-OPMon est un jeu libre, dans le sens ou il adhère à la philosophie du logiciel libre (gnu.org), c'est a dire que le code source est ouvert à tous, tout le monde peut venir proposer ses modifications ou même copier le code pour en faire sa version. De plus, le jeu est crée entierment à l'aide d'autres logiciels libres:<ul>
+OPMon est un jeu libre, dans le sens ou il adhère à la philosophie du logiciel libre (gnu.org), c'est a dire que le code source est ouvert à tous, tout le monde peut venir proposer ses modifications ou même copier le code pour en faire sa version. De plus, le jeu est crée quasiement entièrement à l'aide d'autres logiciels libres:<ul>
 <li>Nous programmons sur Code::blocks</li>
 <li>La création artistique (histoire etc...) se fait sur Libreoffice sour le format libre ODT</li>
 <li>Les graphismes se font avec GIMP et KRITA</li>
