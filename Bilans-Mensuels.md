@@ -1,4 +1,3 @@
-<h1>Bilans Mensuels</h1>
 Cette page regroupe les bilans de developpement mensuels
 <br/>
 <h2>[BILAN DE FIN DE MOIS] du 1er au 28 Mars</h2>
