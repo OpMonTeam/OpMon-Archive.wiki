@@ -11,6 +11,10 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 
 <h2>Entrées du journal</h2>
 
+<h3>18 - 21 Avril 2017</h3>
+<ul><li>Travail sur le menu d'Options, notamment sur les langues et les contrôles</li>
+<li>Travail sur la sauvegarde des options</li>
+</ul>
 <h3>8 - 17 Avril 2017</h3>
 <ul><li>Travail sur le menu d'Options</li>
 <li>Ajout de fumée dans la cheminée de la maison du PP</li>
