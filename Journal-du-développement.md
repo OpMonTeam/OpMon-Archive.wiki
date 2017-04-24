@@ -11,8 +11,10 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 
 <h2>Entrées du journal</h2>
 
-<h3>23 Avril 2017</h3>
-<ul><li>Documentation du code</li></ul>
+<h3>23 - 24 Avril 2017</h3>
+<ul><li>Documentation du code</li>
+<li>Corrections de bugs</li>
+<li>Amelioration de la traduction espagnole</li></ul>
 <h3>22 Avril 2017</h3>
 <ul><li>Ajout de la possibilité de changer de langues + amelioration de la traduction espagnole</li>
 <li>Corrections de plusieurs bugs qui faisait crasher le jeu</li>
