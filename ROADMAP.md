@@ -34,13 +34,13 @@
   </TR> 
  <TR> 
  <TD> alpha 0.2 </TD> 
- <TD> Aout 2017</TD> 
+ <TD> ?</TD> 
  <TD> ? </TD> 
  <TD> Fin du travail sur la première ville, avec events. Ajout du début du scenario et début du travail sur les combats</TD>
   </TR> 
  <TR> 
  <TD> alpha 0.3 </TD> 
- <TD> Fin 2017</TD> 
+ <TD> ?</TD> 
  <TD> ? </TD> 
  <TD> Fin du travail sur toute l'île Euvi, avec combat contre dresseurs, forêt d'Euvi et première arène</TD>
   </TR> 
@@ -52,13 +52,13 @@
   </TR> 
  <TR> 
  <TD> alpha 0.5 </TD> 
- <TD> ? 2018</TD> 
+ <TD> ?</TD> 
  <TD> ? </TD> 
  <TD> Ajout jusqu'a Insectice </TD>
   </TR> 
  <TR> 
  <TD> alpha 0.6 </TD> 
- <TD> ? 2018</TD> 
+ <TD> ?</TD> 
  <TD> ? </TD> 
  <TD> Ajout jusqu'a Aquarella voire Posur </TD>
   </TR> 
