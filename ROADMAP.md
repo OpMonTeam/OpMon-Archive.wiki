@@ -12,7 +12,7 @@
  <TD> alpha 0.07 </TD> 
  <TD> Decembre 2016</TD> 
  <TD> 26 Novembre 2016 </TD> 
- <TD> Corrections des bugs d'accents, gestion des items en combats,annonce des niveaux en debut de combats, gestions des dresseurs </TD>
+ <TD> Corrections des bugs d'accents, gestion des items en combats,annonce des niveaux en debut de combats, gestions des dresseurs en console (Java) </TD>
   </TR> 
   <TR> 
  <TD> alpha 0.08 </TD> 
