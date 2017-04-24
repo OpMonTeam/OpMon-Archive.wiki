@@ -22,13 +22,13 @@
   </TR> 
  <TR> 
  <TD> alpha 0.09 </TD> 
- <TD> Mai 2017</TD> 
+ <TD> Mars 2017</TD> 
  <TD> 29 Mars 2017 </TD> 
  <TD> Ajout du speech de départ. Ajout d'un écran titre et du début de la map (sans entrées possibles dans les maisons)</TD>
   </TR> 
  <TR> 
  <TD> alpha 0.1 </TD> 
- <TD> Juin 2017</TD> 
+ <TD> Mai 2017</TD> 
  <TD> ? </TD> 
  <TD>Ajout de la map de la première ville, sans events, entrée dans les maisons grace a des touches et non les portes de celles-ci</TD>
   </TR> 
