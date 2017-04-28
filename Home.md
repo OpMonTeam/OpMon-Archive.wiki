@@ -9,6 +9,7 @@ Jlppc, créateur du projet OpMon. <br/>
 
 <h1>Le mot du programmeur : Infos sur le jeu</h1>
 <strong>Le projet n'en n'est qu'a ses débuts. Pour l'instant, le jeu permet l'introduction, les menus, le depclacement du personnage et c'est tout, mais ça va s'ameliorer</strong><br/></br>
+<strong>Je suis actuellement en train d'apprendre la programmation plus en profondeur pour pouvoir ajouter des fonctionalitées plus avancées dans le jeu. Le développement de celui ci sera donc ralenti durant cette periode.</strong>
 
 <h1>Le mot du graphiste</h1>
 Salut ! En ce qui me concerne, j'ai aidé Jlppc sur le projet depuis ses débuts, en 2012.
