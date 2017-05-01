@@ -11,6 +11,10 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 
 <h2>Entrées du journal</h2>
 
+<h3>25 - 30 Avril 2017</h3>
+<ul><li>Amelioration du deplacement du personnage</li>
+<li>Amelioration de l'ecran titre</li>
+<li>Amelioration du menu en jeu pour prochain ajout</li></ul>
 <h3>23 - 24 Avril 2017</h3>
 <ul><li>Documentation du code</li>
 <li>Corrections de bugs</li>
