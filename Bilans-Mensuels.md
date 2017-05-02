@@ -3,12 +3,12 @@ Cette page regroupe les bilans de developpement mensuels
 <h2>[BILAN DE FIN DE MOIS] du 29 Mars au 02 Mai</h2>
 Durant cette periode, le jeu a un peu moins avancé du fait que j'ai essayé de me reposer un peu (C'est difficile de programmer autant ;-) )
 <h3>Résumé du travail accompli</h3>
-Le scrolling marche enfin très bien, il y a encore possiblement quelques bugs ici et là, n'hésitez pas a nous en faire part si vous en trouvez. La 0.1 ne tardera pas a arriver, mais il reste encore quelques bugs a corriger.     
+Le scrolling marche enfin très bien, il y a encore possiblement quelques bugs ici et là, n'hésitez pas a nous en faire part si vous en trouvez. La 0.1 ne tardera pas a arriver, mais il reste encore quelques bugs a corriger.     <br/>
 Un menu Options a été ajouté permettant enfin de changer de langues pour nos amis anglophones et espagnols.
 <h3>Le mot du dev</h3>
 Ce mois a été un mois de repos, le jeu n'a pas beaucoup avancé. Le mois de mai va malheureusement être aussi ralenti notamment parce que j'essaye d'apprendre de nouvelles choses sur la programmation, pour me permettre d'optimiser et d'ajouter des fonctionalitées plus avancées au jeu. Cependant, les mois de juin jusqu'a fin aout ont des chances d'être très productifs du a la fin de l'année scolaire!
 <h3>Fonctionalitées prévues</h3>
-Pour le mois prochain, je prévois un passage en 0.1 (ENFIN!!!), un menu "Pause" et des corrections de bugs. Peut-être, si je suis rapide, il y aura possibilité d'entrer dans les maisons avec des touches au clavier avant la fin de mois, mais je ne promets rien.    
+Pour le mois prochain, je prévois un passage en 0.1 (ENFIN!!!), un menu "Pause" et des corrections de bugs. Peut-être, si je suis rapide, il y aura possibilité d'entrer dans les maisons avec des touches au clavier avant la fin de mois, mais je ne promets rien.    <br/>
 Merci de suivre le projet OpMon!
 <h2>[BILAN DE FIN DE MOIS] du 1er au 28 Mars</h2>
 Premier bilan depuis le changement de nom du jeu, et celui-ci a beaucoup avancé!
