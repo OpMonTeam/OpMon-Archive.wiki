@@ -1,9 +1,19 @@
 Cette page regroupe les bilans de developpement mensuels
 <br/>
+<h2>[BILAN DE FIN DE MOIS] du 29 Mars au 02 Mai</h2>
+Durant cette periode, le jeu a un peu moins avancé du fait que j'ai essayé de me reposer un peu (C'est difficile de programmer autant ;-) )
+<h3>Résumé du travail accompli</h3>
+Le scrolling marche enfin très bien, il y a encore possiblement quelques bugs ici et là, n'hésitez pas a nous en faire part si vous en trouvez. La 0.1 ne tardera pas a arriver, mais il reste encore quelques bugs a corriger.     
+Un menu Options a été ajouté permettant enfin de changer de langues pour nos amis anglophones et espagnols.
+<h3>Le mot du dev</h3>
+Ce mois a été un mois de repos, le jeu n'a pas beaucoup avancé. Le mois de mai va malheureusement être aussi ralenti notamment parce que j'essaye d'apprendre de nouvelles choses sur la programmation, pour me permettre d'optimiser et d'ajouter des fonctionalitées plus avancées au jeu. Cependant, les mois de juin jusqu'a fin aout ont des chances d'être très productifs du a la fin de l'année scolaire!
+<h3>Fonctionalitées prévues</h3>
+Pour le mois prochain, je prévois un passage en 0.1 (ENFIN!!!), un menu "Pause" et des corrections de bugs. Peut-être, si je suis rapide, il y aura possibilité d'entrer dans les maisons avec des touches au clavier avant la fin de mois, mais je ne promets rien.    
+Merci de suivre le projet OpMon!
 <h2>[BILAN DE FIN DE MOIS] du 1er au 28 Mars</h2>
 Premier bilan depuis le changement de nom du jeu, et celui-ci a beaucoup avancé!
 <h3>Résumé du travail accompli</h3>
-La scène d'intro est désormais terminée, quelques ajustements auront lieu mais le gros est fait! Aussi, un écran titre a été ajouté au jeu et le projet du launcher a été abandonné (Parce que ca servait un peu a rien ;-) ) Le travail sur l'overworld a commencé et a déjà bien avancé, le village de fauxbourg euvi étant fonctionnel sans évènements, ni collisions, et le scrolling de s'arrete pas encore a la fin de la map. Mais cependant, le scrolling est tout de même fonctionnel, et le personnage se déplace a une vitesse correcte avec des animations dans la map. Les énènements ne sont pas encore ajoutés, cela sera le but de toute la periode 0.1-0.2 . La 0.9 arrivera dès que les collisions seront ajoutées!
+La scène d'intro est désormais terminée, quelques ajustements auront lieu mais le gros est fait! Aussi, un écran titre a été ajouté au jeu et le projet du launcher a été abandonné (Parce que ca servait un peu a rien ;-) ) Le travail sur l'overworld a commencé et a déjà bien avancé, le village de fauxbourg euvi étant fonctionnel sans évènements, ni collisions, et le scrolling de s'arrete pas encore a la fin de la map. Mais cependant, le scrolling est tout de même fonctionnel, et le personnage se déplace a une vitesse correcte avec des animations dans la map. Les énènements ne sont pas encore ajoutés, cela sera le but de toute la periode 0.1-0.2 . La 0.09 arrivera dès que les collisions seront ajoutées!
 <h3>Le mot du dev</h3>
 Le jeu a énormément avancé depuis un mois et on peut vraiment maintenant un peu appeler ça un jeu (Enfin on se déplace juste sur une map sans collisions mais bon.<br/>
 Le jeu a donc changé de nom, de Regimys a OpMon, mais cela reste le même, exepté que nous devons maintenant inventer nos propres <b>Opmons</b>. Les combats seront donc retardés, puisque, si vous vous souvenez bien, il était prévu a la base de faire les combats avant l'overworld. Mais nous y avons réfléchi et déduit que c'était une perte de temps de le faire maintenant, et nous avons privilégié l'overworld avant.<br/>
