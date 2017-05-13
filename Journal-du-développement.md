@@ -11,6 +11,8 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/>
 
 <h2>Entrées du journal</h2>
+<h3>12 - 14 Mai 2017</h3>
+<ul><li>Corrections de la vitesse de déplacement</li></ul>
 <h3>8 - 11 Mai 2017</h3>
 <ul><li>Documentation du code</li>
 <li>Amelioration des sprites d'OpMons</li></ul>
