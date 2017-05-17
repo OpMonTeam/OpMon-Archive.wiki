@@ -1,6 +1,6 @@
 
 <h1>Bienvenue sur le Wiki d'OPMon</h1>
-OPMon est un projet qui vise à proposer gratuitement et librement un clone de la célébre license de Nintendo, ce projet dérive d'un fan-game débuté en septembre 2016 et imaginé en 2012. OPMon est totalement open-source, ce qui permet aux plus grands fans de venir réaliser leurs rêves les plus fous! Vous pouvez ajouter des OPMon, des attaques, des talents, et autres! Vous n'avez qu'a nous proposer vos modifications et nous les ajouterons peut-être au programme. Et si vous me proposez beaucoup de bonnes modifications, et qu'elles sont acceptées, vous deviendrez peut-être collaborateur! Les fichiers du projet Eclipse sont dans le dépôt, vous pourrez donc utiliser Eclipse très facilement. Si vous cherchez la documentation, elle est la : <a href="http://opmon-game.ga/pages/doc/">ICI</a> (Elle n'est pas encore dispo, désolé :'-( ). Ce wiki sert d'information sur l'avancement du projet et non d'un guide du jeu. Sur ce, bonne visite!<br/>
+OPMon est un projet qui vise à proposer gratuitement et librement un clone de la célébre license de Nintendo, ce projet dérive d'un fan-game débuté en septembre 2016 et imaginé en 2012. OPMon est totalement open-source, ce qui permet aux plus grands fans de venir réaliser leurs rêves les plus fous! Vous pouvez ajouter des OPMon, des attaques, des talents, et autres! Vous n'avez qu'a nous proposer vos modifications et nous les ajouterons peut-être au programme. Et si vous me proposez beaucoup de bonnes modifications, et qu'elles sont acceptées, vous deviendrez peut-être collaborateur! Les fichiers du projet Eclipse sont dans le dépôt, vous pourrez donc utiliser Eclipse très facilement. Si vous cherchez la documentation, elle est la : <a href="http://opmon-game.ga/pages/doc/">ICI</a> (Elle n'est pas encore remplie, désolé :'-( ). Ce wiki sert d'information sur l'avancement du projet et non d'un guide du jeu. Sur ce, bonne visite!<br/>
 <br/>
 Jlppc, créateur du projet OpMon. <br/>
 <br/>
@@ -8,7 +8,8 @@ Jlppc, créateur du projet OpMon. <br/>
 <strong>La suite de cette page contient des questions que vous pourriez vous poser, et leurs réponses.</strong>
 
 <h1>Le mot du programmeur : Infos sur le jeu</h1>
-<strong>Le projet n'en n'est qu'a ses débuts. Pour l'instant, le jeu permet l'introduction, les menus, le depclacement du personnage et c'est tout, mais ça va s'ameliorer</strong><br/></br>
+<strong><strong>Le jeu est actuellement en train de changer de moteur graphique du aux limitations a cause de la gestion des évènements de SDL, mais aussi pour une raison de facilité, pusique le nouveau moteur graphique, SFML, est écrit en C++ et non en C comme SDL.</strong></strong><br/>
+Le projet n'en n'est qu'a ses débuts. Pour l'instant, le jeu permet l'introduction, les menus, le depclacement du personnage et c'est tout, mais ça va s'ameliorer<br/></br>
 
 <h1>Le mot du graphiste</h1>
 Salut ! En ce qui me concerne, j'ai aidé Jlppc sur le projet depuis ses débuts, en 2012.
