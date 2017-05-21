@@ -11,9 +11,12 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/>
 
 <h2>Entrées du journal</h2>
+<h3>19 - 21 Mai 2017</h3>
+<ul><li>Conversion à SFML en cours, quelques problèmes rencontrés (notamment les accents)</li>
+<li>Nouveaux sprites dans le Tileset Objects (horloge, tabouret, tableau et grande commode</li>
+<li>Ajout de la salle principale de la maison du rival</li></ul>
 <h3>15 - 18 Mai 2017</h3>
 <ul><li>Début de la conversion de SDL à SFML pour le moteur graphique, pour cause de soucis avec le C++</li></ul>
-<h3>8 - 11 Mai 2017</h3>
 <h3>12 - 14 Mai 2017</h3>
 <ul><li>Corrections de la vitesse de déplacement</li></ul>
 <h3>8 - 11 Mai 2017</h3>
