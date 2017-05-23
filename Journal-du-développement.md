@@ -11,6 +11,10 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/>
 
 <h2>Entrées du journal</h2>
+<h3>22 - 23 Mai 2017</h3>
+<ul><li>Fin de la conversion de la plupart des fichiers du jeu vers SFML</li>
+<li>Correction du bug du deplacement du personnage grâce à SFML</li>
+<li>Bug : Le personnage a des petits sursaut au deplacement</li></ul>
 <h3>19 - 21 Mai 2017</h3>
 <ul><li>Conversion à SFML en cours, quelques problèmes rencontrés (notamment les accents)</li>
 <li>Nouveaux sprites dans le Tileset Objects (horloge, tabouret, tableau et grande commode</li>
