@@ -22,7 +22,7 @@
   </TR> 
  <TR> 
  <TD> alpha 0.09 </TD> 
- <TD> Mai 2017</TD> 
+ <TD> Mars 2017</TD> 
  <TD> 29 Mars 2017 </TD> 
  <TD> Ajout du speech de départ. Ajout d'un écran titre et du début de la map (sans entrées possibles dans les maisons)</TD>
   </TR> 
@@ -34,13 +34,13 @@
   </TR> 
  <TR> 
  <TD> alpha 0.2 </TD> 
- <TD> Eté 2017</TD> 
+ <TD> ?</TD> 
  <TD> ? </TD> 
  <TD> Fin du travail sur la première ville, avec events. Ajout du début du scenario/evenements et début du travail sur les combats, ajout de la route 1</TD>
   </TR> 
  <TR> 
  <TD> alpha 0.3 </TD> 
- <TD> Fin 2017</TD> 
+ <TD> ?</TD> 
  <TD> ? </TD> 
  <TD> Fin du travail sur toute l'île Euvi, avec combat contre dresseurs, forêt d'Euvi et première arène</TD>
   </TR> 
