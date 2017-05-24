@@ -17,7 +17,7 @@ OPMon est un jeu libre, dans le sens ou il adhère à la philosophie du logiciel
 <li>La création artistique (histoire etc...) se fait sur Libreoffice sour le format libre ODT</li>
 <li>Les graphismes se font avec GIMP et KRITA</li>
 <li>Nous utilisons Git</li>
-<li>Le moteur graphique est basé surla librairie SDL</li>
+<li>Le moteur graphique est basé surla librairie SFML</li>
 <li>Nous travaillons sur le projet à distance grâce à l'application Telegram.</li>
 <li>Le site est testé grâce à Mozilla Firefox</li>
 <li>MinGW (Windows) et gcc (Linux) sont utilisés pour compiler le jeu</li>
