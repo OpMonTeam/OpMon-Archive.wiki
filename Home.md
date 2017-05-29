@@ -8,7 +8,7 @@ Jlppc, créateur du projet OpMon. <br/>
 <strong>La suite de cette page contient des questions que vous pourriez vous poser, et leurs réponses.</strong>
 
 <h1>Le mot du programmeur : Infos sur le jeu</h1>
-<strong><strong>Le jeu est actuellement en train de changer de moteur graphique du aux limitations a cause de la gestion des évènements de SDL, mais aussi pour une raison de facilité, pusique le nouveau moteur graphique, SFML, est écrit en C++ et non en C comme SDL.</strong></strong><br/>
+Le jeu a finalement changé de moteur graphique!<br/>
 Le projet n'en n'est qu'a ses débuts. Pour l'instant, le jeu permet l'introduction, les menus, le depclacement du personnage et c'est tout, mais ça va s'ameliorer<br/></br>
 
 <h1>Le mot du graphiste</h1>
