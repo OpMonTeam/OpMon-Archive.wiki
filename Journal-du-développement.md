@@ -10,7 +10,13 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------novembre-2016-------">Novembre 2016</a><br/>
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/>
 
-<h2>Entrées du journal</h2>
+<h2>Entrées du journal</h2>7
+<h3>25 - 29 Mai 2017</h3>
+<ul><li>Ajout de la possibilité de redimensioner la fenetre</li>
+<li>Correction du bug du scrolling</li>
+<li>Correction de la double musique dans l'Overworld</li>
+<li>Correction du bug des collisions ou l'ont pouvait rentrer dedans</li>
+</ul>
 <h3>22 - 24 Mai 2017</h3>
 <ul><li>Fin de la conversion de la plupart des fichiers du jeu vers SFML</li>
 <li>Amelioration du code SFML et compilation windows</li>
