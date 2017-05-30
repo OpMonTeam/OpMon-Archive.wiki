@@ -11,6 +11,9 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/>
 
 <h2>Entrées du journal</h2>
+<h3>31 Mai 2017</h3>
+<ul><li>Ajout d'un .deb pour installer le jeu sur Linux</li>
+<li>PASSAGE EN ALPHA 0.1 avec le menu options et le redimenssionnement de la fenetre ou encore des corrections de bugs</li>
 <h3>30 Mai 2017</h3>
 <ul><li>Amelioration de l'animation de l'entrée du nom</li>
 <li>Ajout d'arbres supplementaires sur les bords</li></ul>
