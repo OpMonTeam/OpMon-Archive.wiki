@@ -1,5 +1,15 @@
 Cette page regroupe les bilans de developpement mensuels
 <br/>
+<h2>[BILAN DE FIN DE MOIS] du 02 au 30 Mai</h2>
+Durant cette periode, peu de changements ont eu lieu mais cela à été des changements très importants.
+<h3>Résumé du travail accompli</h3>
+Le jeu a entièrement changé de moteur graphique! Il est passé de SDL a SFML, par souci de praticité mais aussi a cause d'un bug qui me démotivait a developper le jeu. Je me suis donc penché sur SFML, un moteur en C++, beaucoup plus pratique d'utilisation. Ce nouveau moteur me permet notamment d'avoir un affichage plus correct, mais aussi de pouvoir regler le problème du redimentionnement de la fenetre ainsi qu'une nouvelle manière de gerer les évènements et un système de récupération du caractère tapé, très pratique pour l'entrée de nom. Aussi, ce nouveau moteur a un outil très performant pour le scrolling, ce qui est très interessant.
+<h3>Prévisions</h3>
+Le plein écran va donc arriver bientôt, ainsi que le menu in-game, qui arrivera surement avant la fin du mois. Les differentes maisons arriveront soit au mois de juin, soit en juillet, et les évènements avant la fin des grandes vacances!
+<h3>Retour sur le dernier bilan</h3>
+Au dernier bilan j'ai annoncé l'arrivée de quelques fonctionnalitées qui non sont pas apparues, du au changement de moteur. La 0.1 a notamment été retardée, mais elle arrive, avec, en plus, pour les linuxiens utilisant debian&co, un paquet .deb pour l'installation du jeu!
+<h3>Le mot du dev</h3>
+Comme prévu lors du dernier bilan, le rythme de travail va surement s'accelerer durant les mois de juin, juillet et aout, du au temps libre laissé par les vacances!
 <h2>[BILAN DE FIN DE MOIS] du 29 Mars au 02 Mai</h2>
 Durant cette periode, le jeu a un peu moins avancé du fait que j'ai essayé de me reposer un peu (C'est difficile de programmer autant ;-) )
 <h3>Résumé du travail accompli</h3>
