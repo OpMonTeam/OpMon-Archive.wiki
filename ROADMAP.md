@@ -29,7 +29,7 @@
  <TR> 
  <TD> alpha 0.1 </TD> 
  <TD> Juin 2017</TD> 
- <TD> 30 Mais 2017 </TD> 
+ <TD> 30 Mai 2017 </TD> 
  <TD>Ajout de la map de la première ville, sans events, et un menu "Options"</TD>
   </TR> 
  <TR> 
