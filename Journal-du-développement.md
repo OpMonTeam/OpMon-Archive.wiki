@@ -10,7 +10,10 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------novembre-2016-------">Novembre 2016</a><br/>
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/>
 
-<h2>Entrées du journal</h2>7
+<h2>Entrées du journal</h2>
+<h3>30 Mai 2017</h3>
+<ul><li>Amelioration de l'animation de l'entrée du nom</li>
+<li>Ajout d'arbres supplementaires sur les bords</li></ul>
 <h3>25 - 29 Mai 2017</h3>
 <ul><li>Ajout de la possibilité de redimensioner la fenetre</li>
 <li>Correction du bug du scrolling</li>
