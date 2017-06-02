@@ -1,6 +1,7 @@
 
 <h1>Journal du développement</h1>
 Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout ou modifications sera noté, dans la mesure du possible. Il y a parfois des periodes eclipsées, du fait du manque d'ajouts, ou de travail, ou encore d'oublis. Vous pourrez retrouver un récapitulatif des tous ces ajouts dans les Bilans Mensuels.<br/>
+- <a href="#-------juin-2017-------">Juin 2017</a><br/>
 - <a href="#-------mai-2017-------">Mai 2017</a><br/>
 - <a href="#-------avril-2017-------">Avril 2017</a><br/>
 - <a href="#-------mars-2017-------">Mars 2017</a><br/>
@@ -11,6 +12,9 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/>
 
 <h2>Entrées du journal</h2>
+<h3>1 - 3 Juin 2017</h3>
+<ul><li>Amelioration du village de Fauxbourg Euvi (maisons et labo)</li></ul>
+<h3>-------Juin 2017-------</h3>
 <h3>31 Mai 2017</h3>
 <ul><li>Ajout d'un .deb pour installer le jeu sur Linux</li>
 <li>PASSAGE EN ALPHA 0.1 avec le menu options et le redimenssionnement de la fenetre ou encore des corrections de bugs</li></ul>
