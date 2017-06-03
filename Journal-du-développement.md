@@ -14,7 +14,9 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 <h2>Entrées du journal</h2>
 <h3>1 - 3 Juin 2017</h3>
 <ul><li>Amelioration du village de Fauxbourg Euvi (maisons et labo)</li>
-<li>Ajout de la possibilité de plein écran dans les options</li></ul>
+<li>Ajout de la possibilité de plein écran dans les options</li>
+<li>Ajout de l'OpMon Titbraise</li>
+<li>Amelioration de l'installateur Linux .deb pour que le jeu soit disponible dans le menu du système</li></ul>
 <h3>-------Juin 2017-------</h3>
 <h3>31 Mai 2017</h3>
 <ul><li>Ajout d'un .deb pour installer le jeu sur Linux</li>
