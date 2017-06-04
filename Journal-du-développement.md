@@ -14,7 +14,8 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 <h2>Entrées du journal</h2>
 <h3>4 Juin 2017</h3>
 <ul><li>Ajout de l'animation de la porte des maisons dans les ressources</li>
-<li>Ajout de l'OpMon "Chagnon"</li></ul>
+<li>Ajout de l'OpMon "Chagnon"</li>
+<li>Ajout de l'OpMon "Coassdethé"</li></ul>
 <h3>1 - 3 Juin 2017</h3>
 <ul><li>Amelioration du village de Fauxbourg Euvi (maisons et labo)</li>
 <li>Ajout de la possibilité de plein écran dans les options</li>
