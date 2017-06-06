@@ -13,7 +13,9 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 
 <h2>Entrées du journal</h2>
 <h3>5 - 6 Juin 2017</h3>
-<ul><li>Ajout de nouvelles musiques</li></ul>
+<ul><li>Ajout de nouvelles musiques</li>
+<li>Correction de bugs</li>
+<li>Ajout du laboratoire OPMon de Fauxbourg Euvi (en image, pas encore fonctionnel en jeu)</li></ul>
 <h3>4 Juin 2017</h3>
 <ul><li>Ajout de l'animation de la porte des maisons dans les ressources</li>
 <li>Ajout de l'OpMon "Chagnon"</li>
