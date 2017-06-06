@@ -12,6 +12,8 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/>
 
 <h2>Entrées du journal</h2>
+<h3>5 - 6 Juin 2017</h3>
+<ul><li>Ajout de nouvelles musiques</li></ul>
 <h3>4 Juin 2017</h3>
 <ul><li>Ajout de l'animation de la porte des maisons dans les ressources</li>
 <li>Ajout de l'OpMon "Chagnon"</li>
