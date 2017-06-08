@@ -5,7 +5,7 @@
  <TH>  Version</TH> 
  <TH> Estimation </TH> 
  <TH> Sortie </TH> 
- <TH>Changelog de la version (nouveautes et corrections) </TH> 
+ <TH>Résumé des changements de la version </TH> 
  
   </TR> 
 <TR> 
