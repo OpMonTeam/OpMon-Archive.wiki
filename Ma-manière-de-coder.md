@@ -5,7 +5,6 @@ Je ne vous oblige pas à la suivre, mais c'est surtout pour que vous compreniez 
 <li>Les getters retournant un booléen s'appellent le plus souvent isNomDeLaVariable et non pas getNomDeLaVariable</li>
 <li>Je n'utilise pas de setters de booléens. Si j'ai besoin de modifier un booléen, je le met public, car les booléens n'ont que très peu besoin d'être vérifies (Je ne met des setters uniquement si c'est vraiment nécessaire dans le cas des booléens UNIQUEMENT, les autres types ont bien des setters tout le temps (sauf flemme temporaire))</li>
 <li>Pour être en accord avec les deux règles précédentes, les boolean ont des getteurs dès qu'ils ne doivent pas être modifiés, mais n'en ont pas si ils doivent l'être.</li>
-<li>Je trie rarement mes méthodes (Je devrais)</li>
 <li>J'utilise la convention camelCase (Je ne mets pas d'underscore ( _ ), excepté dans les variables déclarées const et les defines, je crois savoir que ça se fait beaucoup en C++ pourtant, mais c'est pas grave)</li>
 <li>J'ai un format de commentaire dérivé des annotations et de la Javadoc en Java (Pas très utile en C++ mais cela me permet de me repérer). Les commentaires /** */ sont réserves a la doc de méthodes, de classes ou de variables (voire même de macros). Les commentaires /* */ peuvent être partout sinon. Les commentaires //-> sont les équivalents des annotations en Java, juste pour me repérer.</li>
 <li>Les "annotations" que j'utilise sont :<ul>
@@ -25,7 +24,7 @@ Je ne vous oblige pas à la suivre, mais c'est surtout pour que vous compreniez 
 <li>Parfois j'ai besoin de methodes ou de variables dans chaque élément d'une énumération, dans ce cas je crée une classe qui sera le type de l'énumération. Dans ce cas, il y aura une annotation EnumClass devant la classe.</li>
 <li>Toutes mes variables dans des classes d'énumérations sont public, mais sont constantes. (Donc pas de getters)</li>
 <li>Quand je veux créer une chaine de caractère par rapport a une variable déjà crée, cette chaine s'appelle souvent "nomDeLaVariableS".</li>
-<li>J'essaie de créer des macros pour les créations d'objets répétitifs, pour permettre de le faire plus vite</li>
+<li>J'essaie de créer des macros pour les créations d'objets répétitifs, pour permettre de le faire plus vite. Je crée BEAUCOUP de macros (peut-être même un peu trop)</li>
 <li>J'utilise l'extention .h pour les headers en C, l'extention .hpp pour les headers en C++ et l'extention .hxx pour les headers qui ne contiennent que des directives de préprocesseur.</li>
 <li>Je ne documente les constructeurs dans le code que lorsque c'est vraiment utile. J'essaye de les rendre explicites. Je ne documente pas non plus dans le code les noms de variables ou de methodes/fonctions explicites</li>
 </ul>
