@@ -10,25 +10,25 @@
   </TR> 
 <TR> 
  <TD> alpha 0.07 </TD> 
- <TD> Decembre 2016</TD> 
+ <TD> Version sortie</TD> 
  <TD> 26 Novembre 2016 </TD> 
  <TD> Corrections des bugs d'accents, gestion des items en combats,annonce des niveaux en debut de combats, gestions des dresseurs en console (Java) </TD>
   </TR> 
   <TR> 
  <TD> alpha 0.08 </TD> 
- <TD> Fevrier 2017</TD> 
+ <TD> Version sortie</TD> 
  <TD> 16 Fevrier 2017 </TD> 
  <TD> Passage en GUI et début de scene d'intro avec un début de dialogue </TD>
   </TR> 
  <TR> 
  <TD> alpha 0.09 </TD> 
- <TD> Mars 2017</TD> 
+ <TD>Version sortie</TD> 
  <TD> 29 Mars 2017 </TD> 
  <TD> Ajout du speech de départ. Ajout d'un écran titre et du début de la map (sans entrées possibles dans les maisons)</TD>
   </TR> 
  <TR> 
  <TD> alpha 0.1 </TD> 
- <TD> Juin 2017</TD> 
+ <TD>Version sortie</TD> 
  <TD> 30 Mai 2017 </TD> 
  <TD>Ajout de la map de la première ville, sans events, et un menu "Options"</TD>
   </TR> 
