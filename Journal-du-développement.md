@@ -12,8 +12,9 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/>
 
 <h2>Entrées du journal</h2>
-<h3>7 Juin 2017</h3>
-<ul><li>Debut du code de l'interieur des maisons</li></ul>
+<h3>7 - 8 Juin 2017</h3>
+<ul><li>Ajout de la possibilité de rentrer dans la maison du PP avec F2</li>
+<li>Ajout d'un ecran de chargement du jeu</li></ul>
 <h3>5 - 6 Juin 2017</h3>
 <ul><li>Ajout de nouvelles musiques</li>
 <li>Correction de bugs</li>
