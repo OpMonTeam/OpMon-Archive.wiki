@@ -9,7 +9,6 @@ Jlppc, créateur du projet OpMon. <br/>
 
 <h1>Le mot du programmeur : Infos sur le jeu</h1>
 Le jeu a finalement changé de moteur graphique!<br/>
-Le jeu va bientôt avoir un package deb pour l'installer!<br/>
 Le projet n'en n'est qu'a ses débuts. Pour l'instant, le jeu permet l'introduction, les menus, le deplacement du personnage et c'est tout, mais ça va s'ameliorer<br/></br>
 
 <h1>Le mot du graphiste</h1>
