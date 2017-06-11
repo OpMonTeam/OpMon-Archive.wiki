@@ -13,7 +13,7 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 
 <h2>Entrées du journal</h2>
 <h3>9 - 11 Juin 2017</h3>
-<ul><li>Ajout de rochers, panneaux solaires et eoliennes dans Fauxbourg Euvi</li>
+<ul><li>Ajout de rochers, panneaux solaires et eoliennes dans Fauxbourg Euvi</li></ul>
 <h3>7 - 8 Juin 2017</h3>
 <ul><li>Ajout de la possibilité de rentrer dans la maison du PP avec F2 et de revenir sur la map principale avec F1</li>
 <li>Ajout d'un logo alternatif</li>
