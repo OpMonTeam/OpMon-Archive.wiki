@@ -13,7 +13,8 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 
 <h2>Entrées du journal</h2>
 <h3>12 - 18 Juin 2017</h3>
-<ul><li>Ajout du labo dans le jeu (F3)</li></ul>
+<ul><li>Ajout du labo dans le jeu (F3)</li>
+<li>Debut du travail sur les evenements</li></ul>
 <h3>9 - 11 Juin 2017</h3>
 <ul><li>Ajout de rochers, panneaux solaires et eoliennes dans Fauxbourg Euvi</li></ul>
 <h3>7 - 8 Juin 2017</h3>
