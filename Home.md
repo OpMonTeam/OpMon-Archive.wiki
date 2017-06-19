@@ -6,7 +6,7 @@ Have a good time!
 <br/>
 Jlppc, OpMon's project creator.<br/>
 <br/>
-If you have any questions, you can go and modify the Q&A page!
+If you have any questions, you can go and modify the <a href="https://github.com/jlppc/OpMon/wiki/Q&A">Q&A page</a>!
 <h1>News about the game</h1>
 Le jeu a finalement changé de moteur graphique!<br/>
 Le projet n'en n'est qu'a ses débuts. Pour l'instant, le jeu permet l'introduction, les menus, le deplacement du personnage et c'est tout, mais ça va s'ameliorer<br/></br>
