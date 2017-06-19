@@ -1,23 +1,19 @@
 
 <h1>Bienvenue sur le Wiki d'OPMon</h1>
-OPMon est un projet qui vise à proposer gratuitement et librement un clone de la célébre license de Nintendo, ce projet dérive d'un fan-game débuté en septembre 2016 et imaginé en 2012. OPMon est totalement open-source, ce qui permet aux plus grands fans de venir réaliser leurs rêves les plus fous! Vous pouvez ajouter des OPMon, des attaques, des talents (si on les ajoute ^^"), et autres! Vous n'avez qu'a nous proposer vos modifications et nous les ajouterons peut-être au programme. Et si vous me proposez beaucoup de bonnes modifications, et qu'elles sont acceptées, vous deviendrez peut-être collaborateur! Les fichiers du projet Code::Blocks sont dans le dépôt, vous pourrez donc utiliser Code::Blocks très facilement. Un makefile généré à partir du projet codeblocks est aussi a votre disposition, un pour Windows et un pour Linux. Si vous cherchez la documentation, elle est la : <a href="http://opmon-game.ga/pages/doc/">ICI</a> (Elle n'est pas encore remplie, désolé, mais vous pouvez participer a la remplir d'après les commentaires du code <a href="https://github.com/jlppc/Site-OpMon">ICI</a>). Ce wiki sert d'information sur l'avancement du projet et non d'un guide du jeu. Sur ce, bonne visite!<br/>
+OpMon is a project wich have for purpose to propose freely a game inspired of the Nintendo's famous license Pokémon. This project come from a fan game started in September 2016 and imaginated in 2012. OpMon is totally free and open source. This allows the biggers fans to realize their most crazy dreams. You can propose OpMons, attacks, items, and many other things! You have just to propose your modifications to us and maybe we will accept them and add them to the game. The Code::Blocks project file is in the repository, so you can use Code::Blocks with the source files very easily. A makefile generated from the Code::Blocks project is present too, one for Window, one for Linux. If you are searching for the documentation, it is here : <a href="http://opmon-game.ga/pages/doc/">ICI</a> (Sorry, it isn't complete now but you can help to complete it with the commentaries presents in the code : <a href="https://github.com/jlppc/Site-OpMon">ICI</a>). This wiki is used to have information on the project, not for create a game's guide.<br/>
+Sorry if there is some english errors, this is not our native language, we do our best!<br/>
+Have a good time!
 <br/>
-Jlppc, créateur du projet OpMon. <br/>
+Jlppc, OpMon's project creator.<br/>
 <br/>
 
-<strong>La suite de cette page contient des questions que vous pourriez vous poser, et leurs réponses.</strong>
-
-<h1>Le mot du programmeur : Infos sur le jeu</h1>
+<h1>News about the game</h1>
 Le jeu a finalement changé de moteur graphique!<br/>
 Le projet n'en n'est qu'a ses débuts. Pour l'instant, le jeu permet l'introduction, les menus, le deplacement du personnage et c'est tout, mais ça va s'ameliorer<br/></br>
 
-<h1>Le mot du graphiste</h1>
-Salut ! En ce qui me concerne, j'ai aidé Jlppc sur le projet depuis ses débuts, en 2012.
-Aujourd'hui, j'aide Jlppc sur le projet depuis Octobre, je m'occupe de toute la partie Graphisme, vous pouvez voir mon avancement <a href="https://github.com/jlppc/OpMon/tree/master/Ressources">ici</a>.
-Si vous voulez m'aider sur le projet ou plus généralement nous aider, n’hésitez pas a me contacter : evandib@gmail.com
-ET SURTOUT N’HÉSITEZ PAS A CRÉER DE NOUVEAUX OPMONS!
-
-<h2>A quoi sert ce wiki ?</h2>
-
-Le wiki sert a expliquer quelques petites choses, comme ma manière de gérer les versions, de programmer ou autre, ou de donner des actualités sur le développement du jeu.
-
+<h1>Who are you?</h1>
+On this project, we are three principal creators :<ul>
+<li>Jlppc, the creator of the project, programmer, game designer, and many other things</li>
+<li>Navet56, the graphic designer, who have help the project since his beginning</li>
+<li>Aerzia, the most important collaborator, who do the annoying and repetitive work, and without him we couldn't progress that quickly.</li></ul>
+But we are many other on this project, you can see the full list <a href="https://github.com/jlppc/OpMon/blob/master/Credits.md">here</a>. If you participate to the project, your name will be added here if you want!
