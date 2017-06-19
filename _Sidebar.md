@@ -1,5 +1,5 @@
 <h1><a href="https://github.com/jlppc/OpMon/wiki">Home</a></h1>
-<h1><a href="https://github.com/jlppc/OpMon/wiki/Gestion-des-versions">Gestion des versions</a></h1>
+<h1><a href="https://github.com/jlppc/OpMon/wiki/My-way-to-manage-the-versions">My way to manage the versions</a></h1>
 <h1><a href="https://github.com/jlppc/OpMon/wiki/Bilans-Mensuels">Bilans mensuels</a></h1>
 <h1><a href="https://github.com/jlppc/OpMon/wiki/Journal-du-développement">Journal du développement</a></h1>
 <h1><a href="https://github.com/jlppc/OpMon/wiki/FAQ">F.A.Q</a></h1>
