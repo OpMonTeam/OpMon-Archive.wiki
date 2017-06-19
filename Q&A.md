@@ -4,7 +4,7 @@ If you need help on anything, don't hesitate to modify this page with your quest
 Answer
 
 <h2>Ask your questions from here!</h2>
-<h3>How can I modify this page</h3>
+<h3>How can I modify this page?</h3>
 To modify this page, click on the "Edit" button. This page is in HTML (and Markdown). f you don't know HTML, don't worry! Just copy and paste the example given and delete "Answer" and replace "Question?" by your question. Nothing more easy!
 <h3>Do I have other ways to ask you something?</h3>
 Yes, if you really don't want to ask your question in public, you can write your question by email at jlppcprog@gmail.com.
