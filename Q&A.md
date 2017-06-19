@@ -1,4 +1,4 @@
-<h1>F.A.Q</h1>
+<h1>Q&A</h1>
 Si vous avez besoin d'aide sur le programme ou quoi que ce soit qui a un rapport, n'hésitez pas a modifier cette page avec votre question sous le format qui suit : 
 
 <h3>Question?</h3><!--Si vous ne savez pas faire de l'HTML, ce n'est pas grave, copiez collez juste celle ligne en bas en changeant "Question?" par votre question!-->
