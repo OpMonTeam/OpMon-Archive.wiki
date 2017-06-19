@@ -1,5 +1,9 @@
-Cette page regroupe les bilans de developpement mensuels
+Cette page regroupe les bilans de developpement mensuels  
+This page gather the monthly reports.
 <br/>
+<h2>[SPECIAL REPORT - BILAN SPECIAL] 19th June - 19 Juin</h2>
+[EN] - From today, the monthly reports will be in english in addition of the french.  
+[FR] - Désormais, les bilans mensuels seronts en anglais en plus du français. 
 <h2>[BILAN DE FIN DE MOIS] du 02 au 30 Mai</h2>
 Durant cette periode, peu de changements ont eu lieu mais cela à été des changements très importants.
 <h3>Résumé du travail accompli</h3>
