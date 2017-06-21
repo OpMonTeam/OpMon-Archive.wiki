@@ -4,7 +4,7 @@
   <TR> 
  <TH>  Version</TH> 
  <TH> Estimation </TH> 
- <TH> Sortie </TH> 
+ <TH> Release </TH> 
  <TH>Changelog </TH> 
  
   </TR> 
