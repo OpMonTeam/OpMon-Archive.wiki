@@ -1,48 +1,48 @@
-/!\ : Cette roadmap est très vague et absolument pas précise. Les dates indiquées sont la a titre uniquement indicatif, et ne peuvent en aucun cas être pris comme les dates exactes de sortie. Aussi, les nouveautées indiquées peuvent changer selon l'avancement du travail.
+
 <TABLE BORDER="1"> 
   <CAPTION> ROADMAP </CAPTION> 
   <TR> 
  <TH>  Version</TH> 
  <TH> Estimation </TH> 
  <TH> Sortie </TH> 
- <TH>Résumé des changements de la version </TH> 
+ <TH>Changelog </TH> 
  
   </TR> 
 <TR> 
  <TD> alpha 0.07 </TD> 
- <TD> Version sortie</TD> 
- <TD> 26 Novembre 2016 </TD> 
- <TD> Corrections des bugs d'accents, gestion des items en combats,annonce des niveaux en debut de combats, gestions des dresseurs en console (Java) </TD>
+ <TD> Released</TD> 
+ <TD> 11/26/16 </TD> 
+ <TD> Bug fixes and player gestion </TD>
   </TR> 
   <TR> 
  <TD> alpha 0.08 </TD> 
- <TD> Version sortie</TD> 
- <TD> 16 Fevrier 2017 </TD> 
- <TD> Passage en GUI et début de scene d'intro avec un début de dialogue </TD>
+ <TD> Released</TD> 
+ <TD> 02/16/17 </TD> 
+ <TD> Switching to GUI and introduction scene + professor dialog </TD>
   </TR> 
  <TR> 
  <TD> alpha 0.09 </TD> 
- <TD>Version sortie</TD> 
- <TD> 29 Mars 2017 </TD> 
- <TD> Ajout du speech de départ. Ajout d'un écran titre et du début de la map (sans entrées possibles dans les maisons)</TD>
+ <TD>Released</TD> 
+ <TD> 03/29/17 </TD> 
+ <TD> End of the work on the intro scene. Adding a title screen and early of the map (without insides houses)</TD>
   </TR> 
  <TR> 
  <TD> alpha 0.1 </TD> 
- <TD>Version sortie</TD> 
- <TD> 30 Mai 2017 </TD> 
- <TD>Ajout de la map de la première ville, sans events, et un menu "Options"</TD>
+ <TD>Released</TD> 
+ <TD> 05/30/17 </TD> 
+ <TD>Adding the starter city map, without events, and a "Options" menu</TD>
   </TR> 
  <TR> 
  <TD> alpha 0.2 </TD> 
- <TD> Fin 2017/Debut 2018</TD> 
+ <TD> Winter 2017/2018</TD> 
  <TD> ? </TD> 
- <TD> Fin du travail sur la première ville, avec events. Ajout du début du scenario/evenements et début du travail sur les combats, ajout de la route 1</TD>
+ <TD> End of the work of the starting city, with events. Adding the beginning of the scenario and the road 1</TD>
   </TR> 
  <TR> 
  <TD> alpha 0.3 </TD> 
  <TD> ?</TD> 
  <TD> ? </TD> 
- <TD> Fin du travail sur toute l'île Euvi, avec combat contre dresseurs, forêt d'Euvi et première arène</TD>
+ <TD> End of the work on the Euv'Island, with monster fighting, Euvi Forest and the first trial trainer</TD>
   </TR> 
  <TR> 
  <TD> alpha 0.4 </TD> 
