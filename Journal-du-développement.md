@@ -12,6 +12,9 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/>
 
 <h2>Entrées du journal</h2>
+<h3>19 - 22 Juin 2017</h3>
+<ul><li>Anglinisation du dépot</li>
+<li>Travail sur les evenements</li></ul>
 <h3>12 - 18 Juin 2017</h3>
 <ul><li>Ajout du labo dans le jeu (F3)</li>
 <li>Debut du travail sur les evenements</li></ul>
