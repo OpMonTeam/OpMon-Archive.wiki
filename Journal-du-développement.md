@@ -14,7 +14,9 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 <h2>Entrées du journal</h2>
 <h3>27 Juin 2017</h3>
 <ul><li>Ajout des sprites finaux du professeur Kiwai</li>
-<li></li></ul>
+<li>Amelioration du potager de Fauxbourg Euvi</li>
+<li>Ajout du theme des combats d'épreuves (beta)</li>
+<li>AJout de l'interieur de la maison du rival</li></ul>
 <h3>26 Juin 2017</h3>
 <ul><li>Ajout de l'evenement du panneau de Fauxbourg Euvi</li>
 <li>Ajout d'un potager dans Fauxbourg-Euvi</li></ul>
