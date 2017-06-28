@@ -13,7 +13,7 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 
 <h2>Entrées du journal</h2>
 <h3>28 Juin 2017</h3>
-<ul><li>Passage en version Alpha 0.1n les nouveautés : Mode Plein Ecran, amelioration de Fauxbourg Euvi, possibilité de visiter les interieurs des batiments du village avec les touches "F*" (ex : Maison du Perso Principal touche F2) et possibilité de lire le panneau du haut du village</li></ul>
+<ul><li>Passage en version Alpha 0.11 les nouveautés : Mode Plein Ecran, amelioration de Fauxbourg Euvi, possibilité de visiter les interieurs des batiments du village avec les touches "F*" (ex : Maison du Perso Principal touche F2) et possibilité de lire le panneau du haut du village</li></ul>
 <h3>27 Juin 2017</h3>
 <ul><li>Ajout des sprites finaux du professeur Kiwai</li>
 <li>Amelioration du potager de Fauxbourg Euvi</li>
