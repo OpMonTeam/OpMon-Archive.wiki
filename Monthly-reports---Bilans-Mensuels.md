@@ -1,9 +1,29 @@
 Cette page regroupe les bilans de developpement mensuels  
-This page gather the monthly reports.
+This page gathers the monthly reports.
 <br/>
+<h2>[MONTHLY REPORT - BILAN MENSUEL] from 30th May to 30th June</h2>
+[EN] - The 0.11 is out!
+<h3>Accomplished work</h3>
+During this month, we worked on several big new features. The full screen is now fully functional. No in-game menu but I worked on the first event : the sign in the top of Euvi-town (or Fauxbourg Euvi, call it how you want). The houses' interiors is available too, you can enter it by pressing F1 to F6. We worked on the 0.11 all the month.<br/>
+On the repository, we have changed the language for everybody, like you I suppose, which don't understand French. Because English is not our native language, we can do some errors. Don't hesitate to make us know by creating an issue or sending us an e-mail at the e-mail addresses in the readme on the homepage.<br/>
+We have create a Youtube channel <a href="https://www.youtube.com/channel/UCcAW70kcQi3I-H49LfB76Gg">here</a>. We will post a video the week after the release of a new version to show the changes and the new features.<br/>
+Finally, the .deb has been improved.
+<h3>To do next</h3>
+During the next month, we will work on the events, adding doors and characters.
+<h3>Dev news</h3>
+In France, the next two months, July and August are holidays. So the work speed will probably increase. I will work less often the second part of July, I will have other work to do.<br/>_________________________________________<br/>
+[FR] - La 0.11 est sortie!
+<h3>Résumé du travail accompli</h3>
+Durant ce mois, il y a eu quelques grosses nouveautées. Déjà, le plein écran est désormais completement fonctionnel. Pas encore de menu in-game, mais le premier event! En effet, le panneau en haut de Fauxbourg Euvi est fonctionnel! Aussi, l'interieur des maisons est disponible, en appuyant sur les touches de F1 a F6. Tout le mois a servi donc a developper les fonctionnalitées de la 0.11.<br/>
+Sur le dépot, nous avons changé la langue. Nous avons décidé de faire nos commits en anglais et un peu tout, histoire de toucher le plus grand public possible, pour nous permettre de nous developper plus vite. Une vidéo est aussi sortie sur Youtube pour la 0.1. Une vidéo sera publiée la semaine qui suit la sortie que chaque version pour présenter les nouveautées. <a href="https://www.youtube.com/channel/UCcAW70kcQi3I-H49LfB76Gg">Chaine youtube</a>.<br/>
+Enfin, le deb d'installation a été amélioré.
+<h3>A faire ensuite</h3>
+Le prochain mois va surtout être celui des events. Je vais developper des personnages et les portes.
+<h3>Le mot du dev</h3>
+Les deux mois d'été arrivent! Le travail va surement s'accelerer et je ne sais absolument pas ou j'en serai a la fin des vacances. Par contre, ce qui est sur, c'est que je vais moins travailler durant la deuxième moité du juillet, je serai occupé a autre chose.
 <h2>[SPECIAL REPORT - BILAN SPECIAL] 19th June - 19 Juin</h2>
-[EN] - From today, the monthly reports will be in english in addition of the french.  
-[FR] - Désormais, les bilans mensuels seronts en anglais en plus du français. 
+[EN] - From today, the monthly reports will be in english in addition of the french.<br/>
+[FR] - Désormais, les bilans mensuels seront en anglais en plus du français. 
 <h2>[BILAN DE FIN DE MOIS] du 02 au 30 Mai</h2>
 Durant cette periode, peu de changements ont eu lieu mais cela à été des changements très importants.
 <h3>Résumé du travail accompli</h3>
