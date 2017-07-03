@@ -13,9 +13,11 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/>
 
 <h2>Entrées du journal</h2>
-<h3>3 Juillet 2017</h3>
+<h3> 1 - 3 Juillet 2017</h3>
 <ul><li>Correction de la compilation a0.11 pour Windows</li>
-<li>Légère correction de sprites du personnage principal</li></ul>
+<li>Légère correction de sprites du personnage principal</li>
+<li>Ajout de sprites provisoires pour la mère du PP</li>
+<li>Ajout d'un paquet DEB de compilation par les sources (pour les sytèmes Debian avec des dependances plus recentes que Ubuntu 16.04)</li></ul>
 <h3>-------Juillet 2017-------</h3>
 <h3>28 - 29 Juin 2017</h3>
 <ul><li>Passage en version Alpha 0.11 les nouveautés : Mode Plein Ecran, amelioration de Fauxbourg Euvi, possibilité de visiter les interieurs des batiments du village avec les touches "F*" (ex : Maison du Perso Principal touche F2) et possibilité de lire le panneau du haut du village</li></ul>
