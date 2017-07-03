@@ -1,6 +1,7 @@
 
 <h1>Journal du développement (FR)</h1>
 Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout ou modifications sera noté, dans la mesure du possible. Il y a parfois des periodes eclipsées, du fait du manque d'ajouts, ou de travail, ou encore d'oublis. Vous pourrez retrouver un récapitulatif des tous ces ajouts dans les Bilans Mensuels.<br/>
+- <a href="#-------juillet-2017-------">Juillet 2017</a><br/>
 - <a href="#-------juin-2017-------">Juin 2017</a><br/>
 - <a href="#-------mai-2017-------">Mai 2017</a><br/>
 - <a href="#-------avril-2017-------">Avril 2017</a><br/>
@@ -12,7 +13,11 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/>
 
 <h2>Entrées du journal</h2>
-<h3>28 Juin 2017</h3>
+<h3>3 Juillet 2017</h3>
+<ul><li>Correction de la compilation a0.11 pour Windows</li>
+<li>Légère correction de sprites du personnage principal</li></ul>
+<h3>-------Juillet 2017-------</h3>
+<h3>28 - 29 Juin 2017</h3>
 <ul><li>Passage en version Alpha 0.11 les nouveautés : Mode Plein Ecran, amelioration de Fauxbourg Euvi, possibilité de visiter les interieurs des batiments du village avec les touches "F*" (ex : Maison du Perso Principal touche F2) et possibilité de lire le panneau du haut du village</li></ul>
 <h3>27 Juin 2017</h3>
 <ul><li>Ajout des sprites finaux du professeur Kiwai</li>
