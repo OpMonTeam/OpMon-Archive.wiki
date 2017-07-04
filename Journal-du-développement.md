@@ -13,7 +13,7 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/>
 
 <h2>Entrées du journal</h2>
-<h3> 1 - 3 Juillet 2017</h3>
+<h3> 1 - 4 Juillet 2017</h3>
 <ul><li>Correction de la compilation a0.11 pour Windows</li>
 <li>Légère correction de sprites du personnage principal</li>
 <li>Ajout de sprites provisoires pour la mère du PP</li>
