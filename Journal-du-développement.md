@@ -1,5 +1,6 @@
 
 <h1>Journal du développement (FR)</h1>
+Sorry english people, this part is in french. Maybe we will translate it in english one day? Anyway, you can always use Google Translate! ;-)<br/>
 Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout ou modifications sera noté, dans la mesure du possible. Il y a parfois des periodes eclipsées, du fait du manque d'ajouts, ou de travail, ou encore d'oublis. Vous pourrez retrouver un récapitulatif des tous ces ajouts dans les Bilans Mensuels.<br/>
 - <a href="#-------juillet-2017-------">Juillet 2017</a><br/>
 - <a href="#-------juin-2017-------">Juin 2017</a><br/>
