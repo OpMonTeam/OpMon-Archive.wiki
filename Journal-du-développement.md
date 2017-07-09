@@ -14,6 +14,9 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/>
 
 <h2>Entrées du journal</h2>
+<h3> 8 - 10 Juillet 2017</h3>
+<ul><li>Ajout de l'animation de l'eolienne de Fauxbourg Euvi</li>
+<li>Travail sur les portes</li></ul>
 <h3> 5 - 7 Juillet 2017</h3>
 <ul><li>Ajout des evenements de lecture des boites aux lettres de Fauxbourg Euvi</li>
 <li>Debut du travail sur les animations en jeu</li></ul>
