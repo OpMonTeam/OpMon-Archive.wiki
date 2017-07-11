@@ -14,6 +14,9 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/>
 
 <h2>Entrées du journal</h2>
+<h3> 11 Juillet 2017</h3>
+<ul><li>Ajout de la possibilité de rentrée dans les maisons par les portes</li>
+<li>Ajout du sprite du sapin dans les Tilesets</li></ul>
 <h3> 8 - 10 Juillet 2017</h3>
 <ul><li>Ajout de l'animation de l'eolienne de Fauxbourg Euvi</li>
 <li>Travail sur les portes</li></ul>
