@@ -17,7 +17,7 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 <h3> 12 Juillet 2017</h3>
 <ul><li>Ajout de plusieurs animations (eau, fondu au noir, cheminée)</li>
 <li>Grande amelioration de la maison du personnage principal</li>
-<li>Ajout de la possibilité de lire un nouveau panneau (près du labo)</li>
+<li>Ajout de la possibilité de lire un nouveau panneau (près du labo)</li></ul>
 <h3> 11 Juillet 2017</h3>
 <ul><li>Ajout de la possibilité de rentrer dans les maisons par les portes</li>
 <li>Ajout du sprite du sapin dans les Tilesets</li></ul>
