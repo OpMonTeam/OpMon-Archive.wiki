@@ -14,6 +14,10 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/>
 
 <h2>Entrées du journal</h2>
+<h3> 14 Juillet 2017</h3>
+<ul><li>Amelioration du village de Fauxbourg Euvi</li>
+<li>Le personnage principal est mainteantn directement dans sa chambre après la scène d'intro avec le Prof</li>
+<li>Travail sur le rival du personnage principal</li>
 <h3> 12 - 13 Juillet 2017</h3>
 <ul><li>Ajout de plusieurs animations (fondu au noir, cheminée)</li>
 <li>Grande amelioration de la maison du personnage principal</li>
