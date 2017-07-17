@@ -14,6 +14,8 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/>
 
 <h2>Entrées du journal</h2>
+<h3> 15 - 18 Juillet 2017</h3>
+<ul><li>Preparation de la sortie de la version ALpha 0.12 : dernieres ameliorations et ajout du paquet deb de la version</li></ul>
 <h3> 14 Juillet 2017</h3>
 <ul><li>Amelioration du village de Fauxbourg Euvi</li>
 <li>Le personnage principal est mainteantn directement dans sa chambre après la scène d'intro avec le Prof</li>
