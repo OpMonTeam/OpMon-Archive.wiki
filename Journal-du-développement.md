@@ -16,6 +16,9 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 
 <h2>Entrées du journal</h2>
 <h3> 1 Aout 2017</h3>
+<li>Amelioration des dialogues</li>
+<li>AJout des sprites du rival : Skullk</li>
+<li>Amelioration du design de la boite de dialogue</li></ul>
 <h3>-------Aout 2017-------</h3>
 <h3> 19 - 31 Juillet 2017</h3>
 <ul><li>PAUSE DES VACANCES ! </li></ul>
