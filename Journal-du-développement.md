@@ -16,7 +16,9 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 
 <h2>Entrées du journal</h2>
 <h3> 2 - 9 Aout 2017</h3>
-<li>Ajout des sprites du gamin</li></ul>
+<li>Ajout des sprites du gamin</li>
+<li>Amelioration de l'ecran titre</li>
+<li>Amelioration des OPMons</li></ul>
 <h3> 1 Aout 2017</h3>
 <li>Amelioration des dialogues</li>
 <li>AJout des sprites du rival : Skullk</li>
