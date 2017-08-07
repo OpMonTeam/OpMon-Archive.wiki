@@ -16,6 +16,8 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 
 <h2>Entrées du journal</h2>
 <h3> 2 - 9 Aout 2017</h3>
+<li>Optimisation du code</li>
+<li>Reduction du temps de chargement du jeu</li>
 <li>Ajout des sprites du gamin</li>
 <li>Amelioration de l'ecran titre</li>
 <li>Amelioration des OPMons</li></ul>
