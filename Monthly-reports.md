@@ -1,6 +1,15 @@
-Cette page regroupe les bilans de developpement mensuels  
 This page gathers the monthly reports.
 <br/>
+<h2>[MONTHLY REPORT] from 30th June to 8th August</h2>
+The 0.12 and even the 0.12.1 are out!  <br/>
+Now the monthly reports are only in english.<br/>
+Désormais, les bilans mensuels sont uniquement en anglais. Désolé ;-)
+<h3>Accomplished work</h3>
+During the first part of July we have worked on the 0.12, which bring some new features. There is now doors and all signs! There is map animations too, adding some life in the village. Finally, there have been many improvements in the game's code, reducing the loading time and adding more stability. Many graphical improvements have been made too, like the main menu and the player's house.
+<h3>To do next</h3>
+The important next feature is THE NPCs! I will work on it during August. This will surely be a lot of work, and I hope I will be able to do this quite quickly.
+<h3>Dev news</h3>
+Like I said in the last monthly report, there was many new things in the first part of July, less in the second part, and now the development is restarting! The development will return to his original rhythm in the end of August, because the studies are back!
 <h2>[MONTHLY REPORT - BILAN MENSUEL] from 30th May to 30th June</h2>
 [EN] - The 0.11 is out!
 <h3>Accomplished work</h3>
