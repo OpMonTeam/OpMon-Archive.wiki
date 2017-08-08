@@ -1,5 +1,5 @@
 # Developpement log
-This is the "Journal de developpement" which is in french, translated by google. Feel free to correct google translation errors!<br/><br/>
+This is the "Journal de developpement" which is in french, translated by google. Feel free to correct google translation errors and add html or markdown tags(because google traduction don't want to translate them)! If you want a good presentation, go <a href="https://translate.googleusercontent.com/translate_c?act=url&depth=1&hl=fr&ie=UTF8&prev=_t&rurl=translate.google.fr&sl=fr&sp=nmt4&tl=en&u=https://github.com/jlppc/OpMon/wiki/Journal-du-d%25C3%25A9veloppement&usg=ALkJrhihWa923ZGYedQWWMD33jxWH-vxWw">here</a>!<br/><br/>
 Here is the development log of the game from 20/10/2016. Each addition or modification will be noted, to the extent possible. There are sometimes eclipsed periods, due to the lack of additions, or work, or oversights. You can find a summary of all these additions in the Monthly Balance Sheets.
 - August 2017
 - July 2017
