@@ -34,7 +34,7 @@
   </TR> 
  <TR> 
  <TD> alpha 0.2 </TD> 
- <TD> Winter 2017/2018</TD> 
+ <TD> 2018</TD> 
  <TD> ? </TD> 
  <TD> End of the work of the starting city, with events. Adding the beginning of the scenario and the road 1</TD>
   </TR> 
