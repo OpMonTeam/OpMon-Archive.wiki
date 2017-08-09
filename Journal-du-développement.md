@@ -1,6 +1,6 @@
 
 <h1>Journal du développement (FR)</h1>
-Sorry english people, this part is in french. Maybe we will translate it in english one day? Anyway, you can always use Google Translate! ;-)<br/>
+
 Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout ou modifications sera noté, dans la mesure du possible. Il y a parfois des periodes eclipsées, du fait du manque d'ajouts, ou de travail, ou encore d'oublis. Vous pourrez retrouver un récapitulatif des tous ces ajouts dans les Bilans Mensuels.<br/>
 - <a href="#-------aout-2017-------">Aout 2017</a><br/>
 - <a href="#-------juillet-2017-------">Juillet 2017</a><br/>
@@ -16,7 +16,7 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 
 <h2>Entrées du journal</h2>
 <h3> 2 - 8 Aout 2017</h3>
-<li>Sortie de la version Alpha 0.12.1 avec comme changements notables, une vitesse d'execution plus rapide, des ameliorations visuelles et des optimisations et corrections de bugs</li>
+<ul><li>Sortie de la version Alpha 0.12.1 avec comme changements notables, une vitesse d'execution plus rapide, des ameliorations visuelles et des optimisations et corrections de bugs</li>
 <li>Optimisation du code</li>
 <li>Reduction du temps de chargement du jeu</li>
 <li>Ajout des sprites du gamin</li>
