@@ -15,7 +15,7 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/>
 
 <h2>Entrées du journal</h2>
-<h3> 2 - 8 Aout 2017</h3>
+<h3> 9 - 10 Aout 2017</h3>
 <ul><li>Ajout d'un fichier PKGBUILD pour demarrer OpMon sur Arch LInux et dérivés</li></ul>
 <h3> 2 - 8 Aout 2017</h3>
 <ul><li>Sortie de la version Alpha 0.12.1 avec comme changements notables, une vitesse d'execution plus rapide, des ameliorations visuelles et des optimisations et corrections de bugs</li>
