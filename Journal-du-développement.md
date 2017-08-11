@@ -16,7 +16,8 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 
 <h2>Entrées du journal</h2>
 <h3> 11 Aout 2017</h3>
-<ul><li>Ajout d'un nouveau logo, et donc changement de tout les écran qui affichait ce logo (site, ecran titre, ecran de chargement...)</li></ul>
+<ul><li>Ajout des sprites du fermier</li>
+<li>Ajout d'un nouveau logo, et donc changement de tout les écran qui affichait ce logo (site, ecran titre, ecran de chargement...)</li></ul>
 <h3> 9 - 10 Aout 2017</h3>
 <ul><li>Ajout d'un fichier PKGBUILD pour demarrer OpMon sur Arch LInux et dérivés</li></ul>
 <h3> 2 - 8 Aout 2017</h3>
