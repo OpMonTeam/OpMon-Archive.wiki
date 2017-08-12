@@ -21,7 +21,7 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 <li>Ajout des sprites du pécheur</li>
 <li>Ameliorer les sprites de la mère</li>
 <li>Améliorer le design des portes</li>
-<li>Ajout du son des portes collissantes (labo)</li><br/><br/>
+<li>Ajout du son des portes collissantes (labo)</li></ul><br/><br/>
 <h2>Entrées du journal</h2>
 <h3> 11 Aout 2017</h3>
 <ul><li>Ajout du squelette de la map d'Euville</li>
