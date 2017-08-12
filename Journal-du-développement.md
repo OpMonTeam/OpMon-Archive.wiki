@@ -12,8 +12,16 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------janvier-2017-------">Janvier 2017</a><br/>
 - <a href="#-------decembre-2016-------">Decembre 2016</a><br/>
 - <a href="#-------novembre-2016-------">Novembre 2016</a><br/>
-- <a href="#-------octobre-2016-------">Octobre 2016</a><br/>
-
+- <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
+<h2>Choses à faire</h2>
+<ul><li>Ajout des PNJ</li>
+<li>Débugger le PKGBUILD</li>
+<li>Ameliorer la map d'Euville</li>
+<li>Ajout de la route 1</li>
+<li>Ajout des sprites du pécheur</li>
+<li>Ameliorer les sprites de la mère</li>
+<li>Améliorer le design des portes</li>
+<li>Ajout du son des portes collissantes (labo)</li><br/><br/>
 <h2>Entrées du journal</h2>
 <h3> 11 Aout 2017</h3>
 <ul><li>Ajout du squelette de la map d'Euville</li>
