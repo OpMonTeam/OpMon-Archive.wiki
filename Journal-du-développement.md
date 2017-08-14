@@ -23,6 +23,8 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 <li>Améliorer le design des portes</li>
 <li>Ajout du son des portes collissantes (labo)</li></ul><br/>
 <h2>Entrées du journal</h2>
+<h3> 12 - 14 Aout 2017</h3>
+<ul><li>Grande amelioration interne du site, reorganisation et mise ajour globale avec ajout de Javascript pour facilité le changement de version par exemple</li></ul>
 <h3> 11 Aout 2017</h3>
 <ul><li>Ajout du squelette de la map d'Euville</li>
 <li>Ajout des sprites du fermier</li>
