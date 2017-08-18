@@ -24,6 +24,7 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 <h2>Entrées du journal</h2>
 <h3> 15 - 18 Aout 2017</h3>
 <ul><li>Ajout de l'écran "Crédits" dans les options</li>
+<li>Internationalisation du code [francais --) anglais]</li>
 <li>Amelioration de l'animation de la porte</li></ul>
 <h3> 12 - 14 Aout 2017</h3>
 <ul><li>Grande amelioration interne du site, reorganisation et mise ajour globale avec ajout de Javascript pour facilité le changement de version par exemple</li></ul>
