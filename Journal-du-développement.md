@@ -22,6 +22,10 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 <li>Ameliorer les sprites de la mère</li>
 <li>Ajout du son des portes collissantes (labo)</li></ul><br/>
 <h2>Entrées du journal</h2>
+<h3> 19 Aout 2017</h3>
+<ul><li>Nouveau contributeur : Atxtechcrew</li>
+<li>Amelioration du README</li>
+<li>Ajout de la section "Liens" sur le site</li>
 <h3> 15 - 18 Aout 2017</h3>
 <ul><li>Ajout de l'écran "Crédits" dans les options</li>
 <li>Internationalisation du code [francais --) anglais]</li>
