@@ -22,7 +22,10 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 <li>Ameliorer les sprites de la mère</li>
 <li>Ajout du son des portes collissantes (labo)</li></ul><br/>
 <h2>Entrées du journal</h2>
-<h3> 26 - 28 Aout 2017</h3>
+<h3> 28 Aout 2017</h3>
+<ul><li>Travail sur les PNJs terminé</li>
+<li>Amelioration de la vitesse de chargement du jeu (chargement des collisions amélioré)</li></ul>
+<h3> 26 - 27 Aout 2017</h3>
 <ul><li>Travail sur les PNJs</li></ul>
 <h3> 20 - 25 Aout 2017</h3>
 <ul><li>Début de l'ajout des PNJs</li>
