@@ -2,6 +2,7 @@
 <h1>Journal du développement (FR)</h1>
 
 Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout ou modifications sera noté, dans la mesure du possible. Il y a parfois des periodes eclipsées, du fait du manque d'ajouts, ou de travail, ou encore d'oublis. Vous pourrez retrouver un récapitulatif des tous ces ajouts dans les Bilans Mensuels.<br/>
+- <a href="#-------septembre-2017-------">Septembre 2017</a><br/>
 - <a href="#-------aout-2017-------">Aout 2017</a><br/>
 - <a href="#-------juillet-2017-------">Juillet 2017</a><br/>
 - <a href="#-------juin-2017-------">Juin 2017</a><br/>
@@ -22,6 +23,13 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 <li>Ameliorer les sprites de la mère</li>
 <li>Ajout du son des portes collissantes (labo)</li></ul><br/>
 <h2>Entrées du journal</h2>
+<h3> 1 Septembre 2017</h3>
+<ul><li>Optimisation du code</li>
+<li>Reorganisation du dépot</li>
+<li>Début de changement du systeme de maps pour ameliorer la vitesse de charge</li></ul>
+<h3>-------Septembre 2017-------</h3>
+<ul><li>Travail sur les PNJs terminé</li>
+<li>Amelioration de la vitesse de chargement du jeu (chargement des collisions amélioré)</li></ul>
 <h3> 28 Aout 2017</h3>
 <ul><li>Travail sur les PNJs terminé</li>
 <li>Amelioration de la vitesse de chargement du jeu (chargement des collisions amélioré)</li></ul>
