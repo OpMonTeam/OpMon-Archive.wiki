@@ -28,8 +28,6 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 <li>Reorganisation du dépot</li>
 <li>Début de changement du systeme de maps pour ameliorer la vitesse de charge</li></ul>
 <h3>-------Septembre 2017-------</h3>
-<ul><li>Travail sur les PNJs terminé</li>
-<li>Amelioration de la vitesse de chargement du jeu (chargement des collisions amélioré)</li></ul>
 <h3> 28 Aout 2017</h3>
 <ul><li>Travail sur les PNJs terminé</li>
 <li>Amelioration de la vitesse de chargement du jeu (chargement des collisions amélioré)</li></ul>
