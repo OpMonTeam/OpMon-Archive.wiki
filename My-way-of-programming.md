@@ -1,6 +1,7 @@
 <h2>My way of programming</h2>
 
 I don't force you to follow it, but I write here my way to program, so you will be able to understand some things in my code. If you want to participate to the game, it's better for me that you follow theses rules, but I don't force you. It is just for me. Because I don't know the way of programming of other programmers, I could have written some generalities. I hope you won't hold it against me.<br/><ul>
+<li>Sorry for the purists, but I mix C and C++. It allows me to have more features, and some other things. I use the C++ more like a improvement of the C than a real new language (Even if I know that the C++ is a real new language)</li>
 <li>The strings that appears on the screen are saved in a files that will be read by the namespace StringKeys, this allows a translation of the game.</li>
 <li>The getters returning a boolean are called more ofter isVarName and not getVarName.</li>
 <li>I practically never use boolean setters. If I need to modify a boolean, I put in in public, because, in my opinions, the booleans don't need to be verified. For all other types of variables, I use setters if I need to modify them.</li>
