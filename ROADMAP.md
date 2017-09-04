@@ -48,42 +48,42 @@
  <TD> alpha 0.40 </TD> 
  <TD> ?</TD> 
  <TD> ? </TD> 
- <TD> Arrivée a Atlancia </TD>
+ <TD> Work on Atlancia </TD>
   </TR> 
  <TR> 
  <TD> alpha 0.50 </TD> 
  <TD> ?</TD> 
  <TD> ? </TD> 
- <TD> Ajout jusqu'a Insectice </TD>
+ <TD> Work on Insectice </TD>
   </TR> 
  <TR> 
  <TD> alpha 0.60 </TD> 
  <TD> ?</TD> 
  <TD> ? </TD> 
- <TD> Ajout jusqu'a Aquarella voire Posur </TD>
+ <TD> Work on Aquarella or Posur </TD>
   </TR> 
  <TR> 
  <TD> alpha 0.70 </TD> 
  <TD> ?</TD> 
  <TD> ? </TD> 
- <TD> Travail jusqu'au QG team mystare</TD>
+ <TD> Work on Mystare HQ</TD>
   </TR> 
  <TR> 
  <TD> alpha 0.80 </TD> 
  <TD>  ?</TD> 
  <TD> ? </TD> 
- <TD> Travail jusqu'au début de la route victoire </TD>
+ <TD>Work on Victory Road</TD>
   </TR> 
  <TR> 
  <TD> alpha 0.90 </TD> 
  <TD> ?</TD> 
  <TD> ? </TD> 
- <TD> Début du travail sur la ligue </TD>
+ <TD>Work on OpMon League</TD>
   </TR> 
 <TR>
 <TD> bêta 1.0 </TD>
 <TD> ? </TD>
 <TD> ? </TD>
-<TD> Corrections de bugs, travail sur la ligue terminé, crédits de fin </TD>
+<TD>Full game</TD>
 </TR>
 </TABLE> 
