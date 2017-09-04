@@ -9,19 +9,19 @@
  
   </TR> 
 <TR> 
- <TD> alpha 0.07 </TD> 
+ <TD> alpha 0.7 </TD> 
  <TD> Released</TD> 
  <TD> 11/26/16 </TD> 
  <TD> Bug fixes and player gestion </TD>
   </TR> 
   <TR> 
- <TD> alpha 0.08 </TD> 
+ <TD> alpha 0.8 </TD> 
  <TD> Released</TD> 
  <TD> 02/16/17 </TD> 
  <TD> Switching to GUI and introduction scene + professor dialog </TD>
   </TR> 
  <TR> 
- <TD> alpha 0.09 </TD> 
+ <TD> alpha 0.9 </TD> 
  <TD>Released</TD> 
  <TD> 03/29/17 </TD> 
  <TD> End of the work on the intro scene. Adding a title screen and early of the map (without insides houses)</TD>
