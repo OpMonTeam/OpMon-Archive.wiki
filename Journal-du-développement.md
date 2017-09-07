@@ -16,7 +16,6 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
 <h2>Choses à faire</h2>
 <ul><li>Ajout des PNJ</li>
-<li>Débugger le PKGBUILD</li>
 <li>Ameliorer la map d'Euville</li>
 <li>Ajout de la route 1</li>
 <li>Ajout des sprites du pécheur</li>
