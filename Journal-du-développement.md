@@ -22,8 +22,8 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 <li>Ameliorer les sprites de la mère</li>
 <li>Ajout du son des portes collissantes (labo)</li></ul><br/>
 <h2>Entrées du journal</h2>
-<h3> 2 - 8 Septembre 2017</h3>
-<ul><li>Travail sur le systeme de maps</li></ul>
+<h3> 2 - 12 Septembre 2017</h3>
+<ul><li>Travail sur le nouveau systeme de maps</li></ul>
 <h3> 1 Septembre 2017</h3>
 <ul><li>Optimisation du code</li>
 <li>Reorganisation du dépot</li>
