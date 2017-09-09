@@ -12,5 +12,5 @@ If you have any questions, you can go and modify the <a href="https://github.com
 On this project, we are three principal creators :<ul>
 <li>Jlppc, the creator of the project, programmer, game designer, and many other things</li>
 <li>Navet56, the graphic designer, who have help the project since his beginning</li>
-<li>Aerzia, the most important collaborator, who do the annoying and repetitive work, and without him we couldn't progress that quickly.</li></ul>
+<li>Aerzia, the most important collaborator, doing some annoying and repetitive work, and without him we couldn't progress that quickly.</li></ul>
 But we are many other on this project, you can see the full list <a href="https://github.com/jlppc/OpMon/blob/master/Credits.md">here</a>. If you participate to the project, your name will be added here if you want!
