@@ -1,5 +1,14 @@
 This page gathers the monthly reports.
 <br/>
+<h2>[MONTHLY REPORT] from 8th August to 9th September</h2>
+No new versions... Except the 0.12.1s, which is special.
+<h3>Accomplished work</h3>
+During the august month, we have done many things, but we havn't released new versions. We have worked on npcs, and now there is a fully functionnal npc in the map. We are actually working on a new map system to make the program lighter. Speaking of lighter, we have recreated the repository. Now, all the issues and pull requests have gone but the repository have a weight of 180 Mio instead of 500. Much better! I have documented the code too, not entirely, but some things have been done. The documentation have a brand new look! Finally, we have created a discord server! You can join it by clicking on the discord link on the website. The new version 0.12.1s is a special version used to create a version for the new repository, to make the downloads links working. The linux version isn't in the downloads now, but I will add it soon. There is absolutely no changes between the 0.12.1s except the source code packges, because the tag is placed after the 0.12.1.
+<h3>To do next</h3>
+The 0.13 should be released soon after the new map system. After, we will be working on the first parts of the story, with the npcs.
+<h3>Dev news</h3>
+The studies are back for us, and the development is now slower. But we don't stop developping, and we will be working until the end! However, I can tell that in may and june, the developpement will be slower than ever due to exams. But I absolutely don't know how the development will be advanced in may. We will see!<br/>
+Thank you for following the OpMon development!
 <h2>[MONTHLY REPORT] from 30th June to 8th August</h2>
 The 0.12 and even the 0.12.1 are out!  <br/>
 Now the monthly reports are only in english.<br/>
