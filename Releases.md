@@ -1,9 +1,7 @@
 # RELEASES CHANGELOGS
 
 <br/>
-
     Java versions :
-
 <br/>
 
 * Alpha 0.1 (september 2016): Fighting system base creation
@@ -14,7 +12,6 @@
 
 <br/>
      C++ versions : 
-
 <br/>
 
 * Alpha 0.8 (february 2017): Switching to GUI and introduction scene + professor dialog 
