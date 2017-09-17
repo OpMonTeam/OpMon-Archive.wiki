@@ -5,3 +5,4 @@
 <h1><a href="https://github.com/jlppc/OpMon/wiki/FAQ">FAQ</a></h1>
 <h1><a href="https://github.com/jlppc/OpMon/wiki/ROADMAP">ROADMAP</a></h1>
 <h1><a href="https://github.com/jlppc/OpMon/wiki/My-way-of-programming">My way of programming</a></h1>
+<h1><a href="https://github.com/jlppc/OpMon/wiki/Releases">Releases</a></h1>
