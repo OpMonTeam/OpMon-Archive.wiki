@@ -1,15 +1,15 @@
 # RELEASES CHANGELOGS
-
+<br>
     Java versions :
-
+<br>
 * Alpha 0.1 (september 2016): Fighting system base creation
 * Alpha 0.2 (october 2016): Add statues and types
 * Alpha 0.3 (november 2016): Update fighting system
 * Alpha 0.4 (november 2016): Add double type gestion
 * Alpha 0.7 (december 2016): Bug fixes and player gestion
-
+<br>
      C++ versions : 
-
+<br>
 * Alpha 0.8 (february 2017): Switching to GUI and introduction scene + professor dialog 
 * Alpha 0.9 (march 2017): End of the work on the intro scene. Adding a title screen and early of the map (without insides houses)
 * Alpha 0.10 (may 2017): Adding the starter city map, without events, and a "Options" menu
