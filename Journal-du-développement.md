@@ -24,6 +24,7 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 <h2>Entrées du journal</h2>
 <h3>13 - 22  Septembre 2017</h3>
 <ul><li>Corrections de bugs et amelioration du code</li>
+<li>Ajout de nouveaux sprites dans la tileset</li>
 <li>Factorisations du code (notamment pour les dialogues) par BAKFr (nouveau contributeur !)</li>
 <li>Travail sur le systeme de maps</li>
 <li>Mise a jour du 1er script</li></ul>
