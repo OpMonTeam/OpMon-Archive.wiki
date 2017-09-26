@@ -19,11 +19,11 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 <li>Ameliorer la map d'Euville</li>
 <li>Ajout de la route 1</li>
 <li>Ajout des sprites du pécheur</li>
-<li>Ameliorer les sprites de la mère</li>
 <li>Ajout du son des portes collissantes (labo)</li></ul><br/>
 <h2>Entrées du journal</h2>
-<h3>24  Septembre 2017</h3>
-<ul><li>Ajout de l'OpMon Gouachtiti (sprite, ecran titre et code)</li></ul>
+<h3>24 - 26  Septembre 2017</h3>
+<ul><li>Ajout de l'OpMon Gouachtiti (sprite, ecran titre et code)</li>
+<li>Amelioration des sprites de la mère du personnage principal (@Aerzia)</li></ul>
 <h3>13 - 23  Septembre 2017</h3>
 <ul><li>Corrections de bugs et amelioration du code</li>
 <li>Ajout de nouveaux sprites dans la tileset</li>
