@@ -15,11 +15,15 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------novembre-2016-------">Novembre 2016</a><br/>
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
 <h2>Choses à faire</h2>
-<ul><li>Ajout des PNJ</li>
-<li>Ameliorer la map d'Euville</li>
-<li>Ajout de la route 1</li>
-<li>Ajout des sprites du pécheur</li>
-<li>Ajout du son des portes collissantes (labo)</li></ul><br/>
+<ul><li>Ajout des PNJ (Jlppc, Navet56, Aerzia) Urgence 3/3</li>
+<li>Ameliorer la map d'Euville (Navet56) Urgence 1/3</li>
+<li>Ajout de la route 1(Jlppc) Urgence 1/3</li>
+<li>Ajout des sprites du pécheur(Navet56) Urgence 3/3</li>
+<li>Ajout du son des portes collissantes pour le labo (Jlppc) Urgence 1/3</li>
+<li>Ajout du sprite de la mère du perso principal pour le dos (Aerzia) Urgence 2/3</li>
+<li>Améliorer la traduction espagnole (Aerzia) Urgence 2/3</li>
+<li>Créer des OPMons (Navet56, Aerzia, Silvermoon) Urgence 1/3</li>
+<li>Améliorer l'animation de la fumée de cheminée(Navet56) Urgence 1/3</li></ul><br/>
 <h2>Entrées du journal</h2>
 <h3>24 - 26  Septembre 2017</h3>
 <ul><li>Ajout de l'OpMon Gouachtiti (sprite, ecran titre et code)</li>
