@@ -20,7 +20,7 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 <li>Ameliorer la map d'Euville (Navet56) Urgence 1/3</li>
 <li>Ajout de la route 1(Jlppc) Urgence 1/3</li>
 <li>Ajout des sprites du pécheur(Navet56) Urgence 3/3</li>
-<li>Ajout du son des portes collissantes pour le labo (Jlppc) Urgence 1/3</li>
+<li>Ajout du son des portes collissantes pour le labo (Jlppc) Urgence 3/3</li>
 <li>Améliorer la traduction espagnole (Aerzia) Urgence 2/3</li>
 <li>Créer des OPMons (Navet56, Aerzia, Silvermoon) Urgence 1/3</li>
 <li>Améliorer l'animation de la fumée de cheminée(Navet56) Urgence 1/3</li></ul><br/>
