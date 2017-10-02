@@ -1,5 +1,5 @@
 
-<h1>Journal du développement (FR)</h1>
+### Journal du développement (FR)
 
 Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout ou modifications sera noté, dans la mesure du possible. Il y a parfois des periodes eclipsées, du fait du manque d'ajouts, ou de travail, ou encore d'oublis. Vous pourrez retrouver un récapitulatif des tous ces ajouts dans les Bilans Mensuels.<br/>
 - <a href="#-------octobre-2017-------">Octobre 2017</a><br/>
