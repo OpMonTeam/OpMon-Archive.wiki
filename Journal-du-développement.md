@@ -20,11 +20,13 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 <li>Ajout de la route 1(Jlppc) Urgence 1/3</li>
 <li>Ajout des sprites du pécheur(Navet56) Urgence 3/3</li>
 <li>Ajout du son des portes collissantes pour le labo (Jlppc) Urgence 1/3</li>
-<li>Ajout du sprite de la mère du perso principal pour le dos (Aerzia) Urgence 2/3</li>
 <li>Améliorer la traduction espagnole (Aerzia) Urgence 2/3</li>
 <li>Créer des OPMons (Navet56, Aerzia, Silvermoon) Urgence 1/3</li>
 <li>Améliorer l'animation de la fumée de cheminée(Navet56) Urgence 1/3</li></ul><br/>
 <h2>Entrées du journal</h2>
+<h3>1 -3  Octobre 2017</h3>
+<ul><li>Ajout du sprite de dos de la nouvelle mère du pp</li>
+<li>Correction du bug de déplacement du personnage</li></ul>
 <h3>24 - 30  Septembre 2017</h3>
 <ul><li>Ajout de l'OpMon Gouachtiti (sprite, ecran titre et code)</li>
 <li>Grande mise à jour de la scène d'intro : corrections des dialogues, amélioration des fonds</li>
