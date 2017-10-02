@@ -26,7 +26,8 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 <h2>Entrées du journal</h2>
 <h3>1 -3  Octobre 2017</h3>
 <ul><li>Ajout du sprite de dos de la nouvelle mère du pp</li>
-<li>Correction du bug de déplacement du personnage</li></ul>
+<li>Correction du bug de déplacement du personnage</li>
+<li>Préparation à la sortie de la version 0.13</li></ul>
 <h3>24 - 30  Septembre 2017</h3>
 <ul><li>Ajout de l'OpMon Gouachtiti (sprite, ecran titre et code)</li>
 <li>Grande mise à jour de la scène d'intro : corrections des dialogues, amélioration des fonds</li>
