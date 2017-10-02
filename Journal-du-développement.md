@@ -31,9 +31,9 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 <li>Préparation à la sortie de la version 0.13</li></ul>
 <h3>-------Octobre 2017-------</h3>
 <h3>24 - 30  Septembre 2017</h3>
-* Ajout de l'OpMon Gouachtiti (sprite, ecran titre et code)
-* Grande mise à jour de la scène d'intro : corrections des dialogues, amélioration des fonds
-* Amelioration des sprites de la mère du personnage principal (@Aerzia)
+<ul><li> Ajout de l'OpMon Gouachtiti (sprite, ecran titre et code)</li>
+<li>Grande mise à jour de la scène d'intro : corrections des dialogues, amélioration des fonds</li>
+<li>Amelioration des sprites de la mère du personnage principal (@Aerzia)</li></ul>
 <h3>13 - 23  Septembre 2017</h3>
 <ul><li>Corrections de bugs et amelioration du code</li>
 <li>Ajout de nouveaux sprites dans la tileset</li>
