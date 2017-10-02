@@ -1,5 +1,5 @@
 
-### Journal du développement (FR)
+# Journal du développement (FR)
 
 Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout ou modifications sera noté, dans la mesure du possible. Il y a parfois des periodes eclipsées, du fait du manque d'ajouts, ou de travail, ou encore d'oublis. Vous pourrez retrouver un récapitulatif des tous ces ajouts dans les Bilans Mensuels.<br/>
 - <a href="#-------octobre-2017-------">Octobre 2017</a><br/>
@@ -15,7 +15,7 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------decembre-2016-------">Decembre 2016</a><br/>
 - <a href="#-------novembre-2016-------">Novembre 2016</a><br/>
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
-<h2>Choses à faire</h2>
+## Choses à faire
 <ul><li>Ajout des PNJ (Jlppc, Navet56, Aerzia) Urgence 3/3</li>
 <li>Ameliorer la map d'Euville (Navet56) Urgence 1/3</li>
 <li>Ajout de la route 1(Jlppc) Urgence 1/3</li>
@@ -29,10 +29,9 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 <ul><li>Ajout du sprite de dos de la nouvelle mère du pp</li>
 <li>Correction du bug de déplacement du personnage</li>
 <li>Préparation à la sortie de la version 0.13</li></ul>
-<h3>-------Octobre
- 2017-------</h3>
+<h3>-------Octobre 2017-------</h3>
 <h3>24 - 30  Septembre 2017</h3>
-<ul><li>Ajout de l'OpMon Gouachtiti (sprite, ecran titre et code)</li>
+* Ajout de l'OpMon Gouachtiti (sprite, ecran titre et code)
 <li>Grande mise à jour de la scène d'intro : corrections des dialogues, amélioration des fonds</li>
 <li>Amelioration des sprites de la mère du personnage principal (@Aerzia)</li></ul>
 <h3>13 - 23  Septembre 2017</h3>
