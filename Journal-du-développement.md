@@ -16,7 +16,7 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------novembre-2016-------">Novembre 2016</a><br/>
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
 ## Choses à faire
-<ul><li>Ajout des PNJ (Jlppc, Navet56, Aerzia) Urgence 3/3</li>
+<ul>
 <li>Ameliorer la map d'Euville (Navet56) Urgence 1/3</li>
 <li>Ajout de la route 1(Jlppc) Urgence 1/3</li>
 <li>Ajout des sprites du pécheur(Navet56) Urgence 3/3</li>
