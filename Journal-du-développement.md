@@ -27,6 +27,7 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 <h2>Entrées du journal</h2>
 <h3>1 - 5  Octobre 2017</h3>
 <ul><li>Ajout du professeur dans son labo, il peut parler en pressant "Entrée"</li>
+<li>Optimisation du code (separations des fichiers main.cpp et log.cpp et suppressions de fichiers)</li>
 <li>Ajout du sprite de dos de la nouvelle mère du pp</li>
 <li>Ajout des sprites du personnage "Beta"</li>
 <li>Correction du bug de déplacement du personnage et autres bugs</li>
