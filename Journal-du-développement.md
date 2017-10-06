@@ -20,10 +20,11 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 <li>Ameliorer la map d'Euville (Navet56) Urgence 1/3</li>
 <li>Ajout de la route 1(Jlppc) Urgence 1/3</li>
 <li>Ajout des sprites du pécheur(Navet56) Urgence 3/3</li>
-<li>Ajout du son des portes collissantes pour le labo (Jlppc) Urgence 3/3</li>
 <li>Améliorer la traduction espagnole (Aerzia) Urgence 2/3</li>
 <li>Créer des OPMons (Navet56, Aerzia, Silvermoon) Urgence 1/3</li>
-<li>Améliorer l'animation de la fumée de cheminée(Navet56) Urgence 1/3</li></ul><br/>
+<li>Améliorer l'animation de la fumée de cheminée(Navet56) Urgence 1/3</li>
+<li>Faire les maps des maisons avecle nouveau systeme de maps (Navet56, Jlppc) Urgence 2/3</li>
+<li>Alpha tester la version 0.13 (Aerzia, BAKFR, tout autres contributeurs) Urgence 3/3</li></ul><br/>
 <h2>Entrées du journal</h2>
 <h3>6  Octobre 2017</h3>
 <ul><li>Corrections de plusieurs bugs en vue d'une version 0.13.1 (Accents, CRedits, HTML dans le code du jeu et son de la porte du labo)</li></ul>
