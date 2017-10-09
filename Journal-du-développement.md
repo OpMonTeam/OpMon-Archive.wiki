@@ -26,8 +26,11 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 <li>Faire les maps des maisons avecle nouveau systeme de maps (Navet56, Jlppc) Urgence 2/3</li>
 <li>Alpha tester la version 0.13 (Aerzia, BAKFR, tout autres contributeurs) Urgence 3/3</li></ul><br/>
 <h2>Entrées du journal</h2>
-<h3>6  Octobre 2017</h3>
-<ul><li>Corrections de plusieurs bugs en vue d'une version 0.13.1 (Accents, CRedits, HTML dans le code du jeu et son de la porte du labo)</li></ul>
+<h3>6 - 9 Octobre 2017</h3>
+<ul>
+<li>Correction d'une erreur de segmentation</li>
+<li>Ajout d'une version BETA de nouvelle version de la maison du PP</li>
+<li>Corrections de plusieurs bugs en vue d'une version 0.13.1 (Accents, CRedits, HTML dans le code du jeu et son de la porte du labo)</li></ul>
 <h3>1 - 5  Octobre 2017</h3>
 <ul><li>Sortie de la version Alpha 0.13 : Ajout de PNJs (le prof et le gamin) et amelioration du code et corrections de bugs</li>
 <li>Ajout du professeur dans son labo, il peut parler en pressant "Entrée"</li>
