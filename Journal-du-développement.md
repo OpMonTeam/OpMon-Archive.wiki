@@ -23,7 +23,7 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 <li>Améliorer la traduction espagnole (Aerzia) Urgence 2/3</li>
 <li>Créer des OPMons (Navet56, Aerzia, Silvermoon) Urgence 1/3</li>
 <li>Améliorer l'animation de la fumée de cheminée(Navet56) Urgence 1/3</li>
-<li>Faire les maps des maisons avecle nouveau systeme de maps (Navet56, Jlppc) Urgence 2/3</li>
+<li>Faire les maps des maisons avec le nouveau systeme de maps (Navet56, Jlppc, Aerzia) Urgence 2/3</li>
 <li>Alpha tester la version 0.13 (Aerzia, BAKFR, tout autres contributeurs) Urgence 3/3</li></ul><br/>
 <h2>Entrées du journal</h2>
 <h3>6 - 9 Octobre 2017</h3>
