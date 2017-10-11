@@ -20,12 +20,15 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 <li>Ameliorer la map d'Euville (Navet56) Urgence 1/3</li>
 <li>Ajout de la route 1(Jlppc) Urgence 1/3</li>
 <li>Ajout des sprites du pécheur(Navet56) Urgence 3/3</li>
-<li>Améliorer la traduction espagnole (Aerzia) Urgence 2/3</li>
+<li>Améliorer la traduction espagnole (Aerzia, Ezaron) Urgence 2/3</li>
 <li>Créer des OPMons (Navet56, Aerzia, Silvermoon) Urgence 1/3</li>
 <li>Améliorer l'animation de la fumée de cheminée(Navet56) Urgence 1/3</li>
 <li>Faire les maps des maisons avec le nouveau systeme de maps (Navet56, Jlppc, Aerzia) Urgence 2/3</li>
 <li>Alpha tester la version 0.13 (Aerzia, BAKFR, tout autres contributeurs) Urgence 3/3</li></ul><br/>
 <h2>Entrées du journal</h2>
+<h3>10 - 13 Octobre 2017</h3>
+<ul>
+<li>Début du travail sur les combats (Création de la branche, actualisation du code, création de sprites pour l'interface etc...)</li></ul>
 <h3>6 - 9 Octobre 2017</h3>
 <ul>
 <li>Correction d'une erreur de segmentation</li>
