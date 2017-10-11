@@ -28,7 +28,8 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 <h2>Entrées du journal</h2>
 <h3>10 - 13 Octobre 2017</h3>
 <ul>
-<li>Début du travail sur les combats (Création de la branche, actualisation du code, création de sprites pour l'interface etc...)</li></ul>
+<li>Début du travail sur les combats (Création de la branche, actualisation du code, création de sprites pour l'interface etc...)</li>
+<li>Correction de nombreuses issues et bugs</li></ul>
 <h3>6 - 9 Octobre 2017</h3>
 <ul>
 <li>Correction d'une erreur de segmentation</li>
