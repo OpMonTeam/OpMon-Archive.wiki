@@ -29,6 +29,8 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 <h3>10 - 13 Octobre 2017</h3>
 <ul>
 <li>Début du travail sur les combats (Création de la branche, actualisation du code, création de sprites pour l'interface etc...)</li>
+<li>Mise a jour de l'histoire et renommage d'anciens fichiers (de l'époque Project Regimys)</li>
+<li>Ajout de la possibilité de voir les FPS dans le Debug Mode</li>
 <li>Correction de nombreuses issues et bugs</li></ul>
 <h3>6 - 9 Octobre 2017</h3>
 <ul>
