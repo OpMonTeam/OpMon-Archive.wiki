@@ -5,7 +5,8 @@ The 0.13 is finally out!
 <h3>Accomplished work</h3>
 During this month, I had some personals problems, which slowed down the development a bit. But now the 0.13 is out, with the NPCs!
 <h3>To do next</h3>
-A 0.13.1 is planned, to fix some problems and issues. I have started to work on the OpMon fight system, in a separated branch. The first version of the fight system will be released in the 0.14 as soon as possible. If I work more often on the fight than on the bugfixes, the 0.13.1 might not exist and the bugs will be fixed in the 0.14.
+A 0.13.1 is planned, to fix some problems and issues. I have started to work on the OpMon fight system, in a separated branch. The first version of the fight system will be released in the 0.14 as soon as possible. If I work more often on the fight than on the bugfixes, the 0.13.1 might not exist and the bugs will be fixed in the 0.14.<br/>
+<b>EDIT 14/10/17</b> : After a discussion with some programmers, they advised me to reorganize my source code, and I will do, so the fight system will be delayed. Sorry for the players (Even if they are not many.)
 <h3>Dev news</h3>
 Thanks to everyone to follow the OpMon Project! Nothing new this month, but since I started working on the fights, the development will be faster and the game fill finally be fun! (Because walking in a little town can be fun, but quickly it became quite boring...).
 <h2>[MONTHLY REPORT] from 8th August to 9th September</h2>
