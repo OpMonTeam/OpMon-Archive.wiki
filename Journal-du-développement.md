@@ -26,6 +26,9 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 <li>Faire les maps des maisons avec le nouveau systeme de maps (Navet56, Jlppc, Aerzia) Urgence 2/3</li>
 <li>Alpha tester la version 0.13 (Aerzia, BAKFR, tout autres contributeurs) Urgence 3/3</li></ul><br/>
 <h2>Entrées du journal</h2>
+<h3>14 Octobre 2017</h3>
+<ul>
+<li>Ajout des tableaux de map de la maison du rival, et des chambres du PP et de sa mère</li></ul>
 <h3>10 - 13 Octobre 2017</h3>
 <ul>
 <li>Début du travail sur les combats (Création de la branche, actualisation du code, création de sprites pour l'interface etc...)</li>
