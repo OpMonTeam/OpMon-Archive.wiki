@@ -28,7 +28,8 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 <h3>14 - 18  Octobre 2017</h3>
 <ul><li>Preparation du changement d'organisation du code (merge de la branche battle)</li>
 <li>Changement complet du système de map terminé, dorenavant, tout ce fait dans le code a partir d'une tileset générale</li>
-<li>Brainstorming sur l'organisation du code</ul>
+<li>Ajout d'un CMake pour la compilation</li>
+<li>Brainstorming sur l'organisation du code, création de la branche code reorganization</ul>
 <h3>10 - 13 Octobre 2017</h3>
 <ul>
 <li>Début du travail sur les combats (Création de la branche, actualisation du code, création de sprites pour l'interface etc...)</li>
