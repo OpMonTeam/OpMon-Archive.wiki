@@ -26,7 +26,7 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 <li>Alpha tester la version 0.13 (Aerzia, BAKFR, tout autres contributeurs) Urgence 3/3</li></ul><br/>
 <h2>Entrées du journal</h2>
 <h3>14 - 17  Octobre 2017</h3>
-<ul>
+<ul><li>Preparation du changement d'organisation du code (merge de la branche battle)</li>
 <li>Changement complet du système de map terminé, dorenavant, tout ce fait dans le code a partir d'une tileset générale</li>
 <li>Brainstorming sur l'organisation du code</ul>
 <h3>10 - 13 Octobre 2017</h3>
