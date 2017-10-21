@@ -27,6 +27,7 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 <h2>Entrées du journal</h2>
 <h3>20  Octobre 2017</h3>
 <ul><li>Joyeux anniversaire le journal ! Déjà 1 an ! </li>
+<li>Début de la reorganisation du code</li>
 <li>Ajout de la map finale de la route 1 pour ajout prochain dans le jeu</li></ul>
 <h3>14 - 18  Octobre 2017</h3>
 <ul><li>Preparation du changement d'organisation du code (merge de la branche battle)</li>
