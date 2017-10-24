@@ -25,6 +25,10 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 <li>Améliorer l'animation de la fumée de cheminée(Navet56) Urgence 1/3</li>
 <li>Alpha tester la version 0.13 (Aerzia, BAKFR, tout autres contributeurs) Urgence 3/3</li></ul><br/>
 <h2>Entrées du journal</h2>
+<h3>23 - 25 Octobre 2017</h3>
+<ul>
+<li>Ajout de la route 14 (collions bugués)</li>
+<li>Amelioration du code dans le cadre de la reorganisation du code</li></ul>
 <h3>20 - 22 Octobre 2017</h3>
 <ul>
 <li>Corrections des derniers bugs lié au nouveau système de map</li>
