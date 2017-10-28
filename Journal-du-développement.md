@@ -27,6 +27,7 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 <h3>26 - 28 Octobre 2017</h3>
 <ul>
 <li>Changement du système d'énumerations</li>
+<li>Ajout du package opmon v0.13 pour Arch Linux et dérivés (enfin)</li>
 </ul>
 <h3>23 - 25 Octobre 2017</h3>
 <ul>
