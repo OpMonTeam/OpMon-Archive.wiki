@@ -22,10 +22,11 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 <li>Améliorer la traduction espagnole (Aerzia, Ezaron) Urgence 2/3</li>
 <li>Créer des OPMons (Navet56, Aerzia, Silvermoon) Urgence 1/3</li>
 <li>Améliorer l'animation de la fumée de cheminée(Navet56) Urgence 1/3</li>
-<li>Alpha tester la version 0.13 (Aerzia, BAKFR, tout autres contributeurs) Urgence 3/3</li></ul><br/>
+</ul><br/>
 <h2>Entrées du journal</h2>
 <h3>26 - 28 Octobre 2017</h3>
 <ul>
+<li>Mise à jour des dossiers Resources et Data</li>
 <li>Changement du système d'énumerations</li>
 <li>Ajout du package opmon v0.13 pour Arch Linux et dérivés (enfin)</li>
 </ul>
