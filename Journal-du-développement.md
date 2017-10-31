@@ -26,8 +26,10 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 <h2>Entrées du journal</h2>
 <h3>29 - 31 Octobre 2017</h3>
 <ul>
+<li>Nouveau contributeur : gberthou ! </li>
 <li>Suppression de tout les macros dans le code</li>
 <li>Correction des bugs d'accents</li>
+<li>Amelioration du code (pour le conformer aux normes du c++17 par ex)</li>
 <li>Commencement du travail sur Euville</li></ul>
 <h3>26 - 28 Octobre 2017</h3>
 <ul>
