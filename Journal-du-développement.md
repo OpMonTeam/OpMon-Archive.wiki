@@ -27,7 +27,8 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 <h3>1 -  4 Novembre 2017</h3>
 <ul><li>Continuation de la reorganisation du code</li>
 <li>Amelioration de la texture de l'eau et de la fontaine</li>
-<li>Amelioration de la traduction espagnole du site et du jeu</li></ul>
+<li>Amelioration de la traduction espagnole du site et du jeu</li>
+<li>Ajout des sprites de 3 OPMons (design provisoires) verpomme, terrapatte et millepaterre</li></ul>
 <h3>-------Novembre 2017-------</h3>
 <h3>29 - 31 Octobre 2017</h3>
 <ul>
