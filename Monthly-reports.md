@@ -1,5 +1,15 @@
 This page gathers the monthly reports.
 <br/>
+<h2>[MONTHLY REPORT] from 11th October to 13th November</h3>
+//Yes, I'm late.<br/>
+During this month, some things happened.
+<h3>Accomplished work</h3>
+I have started to completely reorganized the code. Completely. First, I have started to change some containers, and now I am reorganizing the code, splitting some classes, creating new parts and some others things. But, in the playable game, no news. Sorry!
+<h3>To do next</h3>
+As soon as the reorganization is over, I will release the 0.14, "Aldebaran" (I will start to give names to the versions, just for fun. And it will be space-related or element-related names). The 0.13.1 will never exist, all the bugs found in the 0.13 have been fixed.
+<h3>Dev news</h3>
+We are searching for creative people! In the Discord, you can send OpMons, Items, Attacks or anything you want to us. If you have any ideas, don't hesitate!<br/>
+And as always, thank you for following the OpMon's development.
 <h2>[MONTHLY REPORT] from 10th September to 10th October</h2>
 The 0.13 is finally out!
 <h3>Accomplished work</h3>
