@@ -1,6 +1,6 @@
 This page gathers the monthly reports.
 <br/>
-<h2>[MONTHLY REPORT] from 11th October to 13th November</h3>
+<h2>[MONTHLY REPORT] from 11th October to 13th November</h2>
 //Yes, I'm late.<br/>
 During this month, some things happened.
 <h3>Accomplished work</h3>
