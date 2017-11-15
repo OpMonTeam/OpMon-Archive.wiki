@@ -25,9 +25,11 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 <li>Animer l'eau en combinant les textures dans tileset.png et animations/water(Navet56) Urgence 1/3</li>
 </ul><br/>
 <h2>Entrées du journal</h2>
-<h3>9 - 13 Novembre 2017</h3>
+<h3>9 - 15 Novembre 2017</h3>
 <ul><li>Ajout des themes musicaux des combats et des combats d'épreuves</li>
-<li>AJout du .deb pour la version 0.13</li></ul>
+<li>Les versions auront désormais des noms, 0.13 : Photon, pour la 0.14 ce sera Helium</li>
+<li>Précision des licenses pour le domaine artistique</li>
+<li>Ajout du .deb pour la version 0.13</li></ul>
 <h3>1 -  8 Novembre 2017</h3>
 <ul><li>Continuation de la reorganisation du code</li>
 <li>Amelioration de la texture de l'eau et de la fontaine</li>
