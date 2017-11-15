@@ -29,7 +29,8 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 <ul><li>Ajout des themes musicaux des combats et des combats d'épreuves</li>
 <li>Les versions auront désormais des noms, 0.13 : Photon, pour la 0.14 ce sera Helium</li>
 <li>Précision des licenses pour le domaine artistique</li>
-<li>Ajout du .deb pour la version 0.13</li></ul>
+<li>Ajout du .deb pour la version 0.13</li>
+<li>Ajout de 2 nouveaux OpMons</li></ul>
 <h3>1 -  8 Novembre 2017</h3>
 <ul><li>Continuation de la reorganisation du code</li>
 <li>Amelioration de la texture de l'eau et de la fontaine</li>
