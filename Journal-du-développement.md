@@ -25,6 +25,9 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 <li>Animer l'eau en combinant les textures dans tileset.png et animations/water(Navet56) Urgence 1/3</li>
 </ul><br/>
 <h2>Entrées du journal</h2>
+<h3>20 - 23 Novembre 2017</h3>
+<ul><li>Gros changement : le createur, developpeur principal et programmeur du jeu va reduire drastiquement son travail sur le jeu pour raisons personnelles</li>
+<li>Amelioration du sprite de Toxiris et ajout de sa version de dos</li>
 <h3>9 - 19 Novembre 2017</h3>
 <ul><li>Ajout des themes musicaux des combats et des combats d'épreuves</li>
 <li>Les versions auront désormais des noms, 0.13 : Photon, pour la 0.14 ce sera Helium</li>
