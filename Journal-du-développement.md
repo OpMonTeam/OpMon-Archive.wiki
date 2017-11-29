@@ -25,11 +25,11 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 <li>Animer l'eau en combinant les textures dans tileset.png et animations/water(Navet56) Urgence 1/3</li>
 </ul><br/>
 <h2>Entrées du journal</h2>
-<h3>20 - 23 Novembre 2017</h3>
+<h3>20 - 30 Novembre 2017</h3>
 <ul><li>Gros changement : le createur, developpeur principal et programmeur du jeu, Jlppc, va reduire drastiquement son travail sur le jeu pour raisons personnelles</li>
-<li>Amelioration du sprite de Toxiris et ajout de sa version de dos</li>
+<li>Amelioration du sprite de Nanolphin et Toxiris (et ajout de sa version de dos)</li>
 <li>Travail sur la reorganisation du code</li>
-<li>AJout du sprite de l'OPMon Magmortis</li>
+<li>AJout du sprite de l'OPMon Magmortis et Deaulfin</li>
 <li>Ajout du fond de combats dans les grottes (alpha)</li></ul>
 <h3>9 - 19 Novembre 2017</h3>
 <ul><li>Ajout des themes musicaux des combats et des combats d'épreuves</li>
