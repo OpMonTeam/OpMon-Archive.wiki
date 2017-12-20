@@ -1,5 +1,14 @@
 This page gathers the monthly reports.
 <br/>
+<h2>[MONTHLY REPORT] from 13th November to 20th December</h2>
+Sorry, I'm late!
+<h3>Accomplished work</h3>
+Anyway, there is not a lot to say about this month. I continued working on the code reorganization, I think I will finish it before February, at least I hope. A lot of OpMons have been designed.
+<h3>To do next</h3>
+Finish the reorganization. It is the last thing before the release of the alpha 0.14.
+<h3>Dev news</h3>
+I, Jlppc, started to slow my work on OpMon to focus my time on my studies. But don't worry, I will never stop the project, and even if it takes 10 years, I will finish it. But don't be surprised if the progress is slower than usual.<br/>
+Happy christmas for everyone who celebrate it, happy new year for the others, and if you don't fit into any of these two categories, I wish you a happy life.
 <h2>[MONTHLY REPORT] from 11th October to 13th November</h2>
 During this month, some things happened.
 <h3>Accomplished work</h3>
