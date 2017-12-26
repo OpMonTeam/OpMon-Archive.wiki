@@ -26,7 +26,7 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 <li>Animer l'eau en combinant les textures dans tileset.png et animations/water(Navet56) Urgence 1/3</li>
 </ul><br/>
 <h2>Entrées du journal</h2>
-<h3>15 - 20 Decembre 2017</h3>
+<h3>15 - 27 Decembre 2017</h3>
 <ul><li>Reogranisation du menu principal et de la scène d'introduction avec le Prof</li></ul>
 <h3>1 - 14 Decembre 2017</h3>
 <ul>
