@@ -1,5 +1,15 @@
 This page gathers the monthly reports.
 <br/>
+<h2>[BILAN DE L'ANNÉE / YEARLY REPORT] 2017</h2>
+<h3>FR</h3>
+Nous allons retracer l'aventure de cette année 2017 sur le projet de jeu vidéo libre Pokemon-like et des projections du travail à accomplir par la suite :
+Nous avons débuté le code du jeu en février 2017, avant, le projet était en texte et en java.
+La première version GUI est sortie dans la foulé, en Février et peu après nous avons entamé la refonte du site pour avoir le design que vous connaissez aujourd'hui. De versions en versions nous avancions assez rapidement jusqu'à la sortie de la version stable 0.1, qui posait les bases : le professeur parle, demande le nom du personnage, le premier village avec le personnage qui marche et un menu principal. Avec cette version est sortie une vidéo sur une chaîne youtube créer pour l'occasion : OPMon Team. Cette vidéo compte aujourd'hui près de 1k vues. Ensuite le développement c'est fait pendant l'été dans un rythme assez dense. À la fin de l'été, la notoriété du jeu va vraiment augmenter, elle était de 0. Navet56, le game designer à poster sur OpenClasseroom un post pour recruter des développeurs, cela à plutôt bien fonctionner.(édité)
+Pour accueillir les potentiels contributeurs, nous avons créer un discord. Des conseils nous on été donné, et une grande réorganisation du code pour une meilleur clarté à été entrepris par Jlppc. Pendant ce même temps, un article publié sur un site espagnol est sortie sur le jeu, ce qui a amené des centaines de personnes à découvrir le jeu, on a essayé de contacter cette personne pour la remercier et lui dire que peut être était-ce trop tôt pour sortir un article.... Soit, c'est ainsi, nous sommes aujourd'hui à ce stade : près de 1k vues sur la vidéo, des dizaines de contributeurs, 25 stars sur GitHub, des centaines de visiteurs sur le site. On peut conclure que ce jeu attire des gens, qu'il y a de potentiel joueurs. Nous continuerons donc avec enthousiasme le développement pour cette année 2018, qui nous l'espérons aboutira à la possibilité de combattre des dresseurs, avoir un menu in-game, un début d'histoire et même peut être la possibilité le sauvegarder, c'est le but de cette année. Merci de suivre le jeu OPMon.
+
+OPMon Team
+<h3>ENG</h3>
+WORK IN PROGRESS
 <h2>[MONTHLY REPORT] from 13th November to 20th December</h2>
 Sorry, I'm late!
 <h3>Accomplished work</h3>
