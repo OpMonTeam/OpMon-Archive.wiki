@@ -2,7 +2,7 @@ This page gathers the monthly reports.
 <br/>
 <h2>[BILAN DE L'ANNÉE / YEARLY REPORT] 2017</h2>
 <h3>ENG</h3>
-We will trace 2017's adventure on the free Pokémon-like video game project and projections of the work to accomplish thereafter:
+We will summarize the 2017's adventure on the free Pokémon-like video game project and projections of the work to accomplish thereafter:
 <br/>
 We started to program the game in February 2017. Before, the project was in text and coded in the java language. The first GUI version came out in February, and soon after we've started redesigning the site to have the design you know today. From versions to versions we have advanced quite quickly until the release of version alpha 0.1, which laid the basics : the professor speaks, asks for the character's name, and the first village with the character who walks and a main menu are done. With this version, there is a video on our YouTube channel created for the occasion: OPMon Team. This video currently has almost 1k views. Then the development became quicker during the summer. Navet56, the game designer, has posted a post on OpenClasseroom, a french forum, with the goal of recruiting developers, and it has worked quite well.<br/>
 To accommodate the potential contributors, we have created a discord. Some people have given advices, and Jlppc have begun to work on a great code reorganization for better clarity. Meanwhile, an article published on a Spanish website about the game has caused many people to discover the game. We will continue the development for this year 2018, and we hope that you will be able fight trainers, have a menu in the game, a beginning of history and even the possibility of saving your progression.<br/>
