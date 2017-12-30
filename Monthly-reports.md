@@ -11,7 +11,13 @@ Merci de suivre le jeu OPMon.
 <br/><br/>
 OPMon Team
 <h3>ENG</h3>
-WORK IN PROGRESS
+We will trace the adventure of this year 2017 on the project of free video game Pokémon-like and projections of the work to accomplish thereafter:
+<br/>
+We started the game code in February 2017, before, the project was in text and java. The first GUI version came out in February, and soon after we started redesigning the site to have the design you know today. Versions in versions we advanced quite quickly until the release of stable version 0.1, which laid the foundation: the teacher speaks, asks for the name of the character, the first village with the character who walks and a main menu. With this version is a video on a YouTube channel create for the occasion: OPMon Team. This video now has almost 1k views. Then the development is done during the summer in a fairly dense rhythm. At the end of the summer, the notoriety of the game really increased, it was 0. Navet56, the game designer to post on OpenClasseroom a post to recruit developers, this to rather work well.<br/>
+To accommodate the potential contributors, we created a discord. Advice has been given to us, and a great reorganization of the code for better clarity has been worked by Jlppc. Meanwhile, an article published on a site in Spanish is about the game, which has caused hundreds of people to discover the game, about someone to contact that person to thank her and that maybe it was That's how we are today: almost 1k video views, dozens of contributors, 25 stars on GitHub, hundreds of visitors to the site. We can conclude that this game of people, that there are potential players. We will continue with the development for this year 2018, which offers us the opportunity to fight trainers, have a menu in the game, a beginning of history and even may be the possibility of backing it up, this is the year's maid.<br/>
+Thank you for following the OPMon game.
+<br/><br/>
+The OPMon team
 <h2>[MONTHLY REPORT] from 13th November to 20th December</h2>
 Sorry, I'm late!
 <h3>Accomplished work</h3>
