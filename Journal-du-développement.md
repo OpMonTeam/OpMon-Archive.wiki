@@ -2,6 +2,7 @@
 # Journal du développement (FR)
 
 Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout ou modifications sera noté, dans la mesure du possible. Il y a parfois des periodes eclipsées, du fait du manque d'ajouts, ou de travail, ou encore d'oublis. Vous pourrez retrouver un récapitulatif des tous ces ajouts dans les Bilans Mensuels.<br/>
+- <a href="#-------janvier-2018-------">Janvier 2018</a><br/>
 - <a href="#-------decembre-2017-------">Decembre 2017</a><br/>
 - <a href="#-------novembre-2017-------">Novembre 2017</a><br/>
 - <a href="#-------octobre-2017-------">Octobre 2017</a><br/>
@@ -26,7 +27,11 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 <li>Animer l'eau en combinant les textures dans tileset.png et animations/water(Navet56) Urgence 1/3</li>
 </ul><br/>
 <h2>Entrées du journal</h2>
-<h3>15 - 27 Decembre 2017</h3>
+<h3>1 - 3 Janvier 2018 </h3>
+<ul><li>Début des corrections d'erreurs de compilations du nouveau code d'OpMon</li>
+<li>Ajout des sprites et du code de Philynx et de Tétaflore(designs par Silvermoon, sprites par Navet56)</li></ul>
+<h3>-------Janvier 2018-------</h3>
+<h3>15 - 31 Decembre 2017</h3>
 <ul><li>Reogranisation du menu principal et de la scène d'introduction avec le Prof</li></ul>
 <h3>1 - 14 Decembre 2017</h3>
 <ul>
