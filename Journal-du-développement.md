@@ -28,9 +28,9 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 </ul><br/>
 <h2>Entrées du journal</h2>
 <h3>4 Janvier 2018 </h3>
-<ul><li>Ajout du sprite de Calcinours</li>
+<ul><li>Ajout du sprite de Calcinours et d'Ornitaupe</li>
 <li>Corrections d'erreurs de compilations</li>
-<li>Amelioration du sprite de Coassdethé</li></ul>
+<li>Amélioration du sprite de Coassdethé</li></ul>
 <h3>1 - 3 Janvier 2018 </h3>
 <ul><li>Début des corrections d'erreurs de compilations du nouveau code d'OpMon</li>
 <li>Ajout des sprites et du code de Philynx et de Tétaflore(designs par Silvermoon, sprites par Navet56)</li></ul>
