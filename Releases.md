@@ -22,3 +22,4 @@
 * Alpha 0.11 (june 2017): Update Options menu (add full screen mode) and add the first event
 * Alpha 0.12 (august 2017): Add many events (Talking, Doors etc..)
 * Alpha 0.13 (october 2017): Add the first NPC (The professor Kiwai) and many code improvements
+//*Alpha 0.14 (march 2018): Code reorganization, new map system and many improvements and bug fixes
