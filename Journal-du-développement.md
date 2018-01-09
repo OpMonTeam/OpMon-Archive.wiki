@@ -18,17 +18,10 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------decembre-2016-------">Decembre 2016</a><br/>
 - <a href="#-------novembre-2016-------">Novembre 2016</a><br/>
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
-## Choses à faire
-<ul>
-<li>Ameliorer la map d'Euville (Navet56) Urgence 1/3</li>
-<li>Ajout des sprites du pécheur(Navet56) Urgence 3/3</li>
-<li>Créer des OPMons (Navet56, Aerzia, Silvermoon) Urgence 1/3</li>
-<li>Améliorer l'animation de la fumée de cheminée(Navet56) Urgence 1/3</li>
-<li>Animer l'eau en combinant les textures dans tileset.png et animations/water(Navet56) Urgence 1/3</li>
-</ul><br/>
-<h2>Entrées du journal</h2>
-<h3>4 Janvier 2018 </h3>
+<br/>
+<h3>4 - 10 Janvier 2018 </h3>
 <ul><li>Ajout du sprite de Calcinours et d'Ornitaupe</li>
+<li>Reorganisation du code (travail sur Gameloop, les controllers et les views)</li>
 <li>Corrections d'erreurs de compilations</li>
 <li>Amélioration du sprite de Coassdethé</li></ul>
 <h3>1 - 3 Janvier 2018 </h3>
