@@ -19,8 +19,9 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------novembre-2016-------">Novembre 2016</a><br/>
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
 <br/>
-<h3>4 - 10 Janvier 2018 </h3>
-<ul><li>Ajout du sprite de Calcinours et d'Ornitaupe</li>
+<h3>4 - 12 Janvier 2018 </h3>
+<ul>><li>Traduction en anglais de nombreux commentaires dans le code</li>
+<li>Ajout du sprite de Calcinours et d'Ornitaupe</li>
 <li>Reorganisation du code (travail sur Gameloop, les controllers et les views)</li>
 <li>Corrections d'erreurs de compilations</li>
 <li>Amélioration du sprite de Coassdethé</li></ul>
