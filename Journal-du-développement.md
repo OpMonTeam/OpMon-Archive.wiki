@@ -19,8 +19,10 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------novembre-2016-------">Novembre 2016</a><br/>
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
 <br/>
-<h3>13 - 15 Janvier 2018 </h3>
-<ul><li>Ajout de nouvelles images sur la page d'accueil du site d'OPMon</li>
+<h3>13 - 16 Janvier 2018 </h3>
+<ul><li>2 nouveaux contributeurs : rjphares et Stelyus</li>
+<li>Amelioration de la traduction anglaise (par rjphares</li>
+<li>Ajout de nouvelles images sur la page d'accueil du site d'OPMon</li>
 <li>Corrections d'erreurs de compilations</li>
 <li>Changements dans le système de traduction avec l'utilisation du standard i18n</li></ul>
 <h3>4 - 12 Janvier 2018 </h3>
