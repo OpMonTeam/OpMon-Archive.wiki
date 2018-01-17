@@ -20,7 +20,8 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
 <br/>
 <h3>17 Janvier 2018 </h3>
-<ul><li>Les erreurs de compilations ont toutes été corrigés en live ! Merci à Cyrion et BAKfr pour leur travail !</li></ul>
+<ul><li>Les erreurs de compilations ont toutes été corrigés en live ! Merci à Cyrion et BAKfr pour leur travail !</li>
+<li>Corrections de bugs</li></ul>
 <h3>13 - 16 Janvier 2018 </h3>
 <ul><li>2 nouveaux contributeurs : rjphares et Stelyus</li>
 <li>Amelioration de la traduction anglaise (par rjphares)</li>
