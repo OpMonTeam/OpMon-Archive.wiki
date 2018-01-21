@@ -39,6 +39,12 @@
  <TD> Code reorganisation, new map system and new route </TD>
   </TR> 
  <TR> 
+<TD> alpha 0.15 </TD> 
+ <TD> Fin 2018</TD> 
+ <TD> ? </TD> 
+ <TD> adding the first opmon fight  </TD>
+  </TR> 
+ <TR> 
  <TD> alpha 0.20 </TD> 
  <TD> 2018 ~ 2019</TD> 
  <TD> ? </TD> 
