@@ -19,6 +19,9 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------novembre-2016-------">Novembre 2016</a><br/>
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
 <br/>
+<h3>21 - 22 Janvier 2018 </h3>
+<ul>
+<li>Reajout de la touche "P" pour passer la scene d'intro</li></ul>
 <h3>17 - 20 Janvier 2018 </h3>
 <ul><li>Les erreurs de compilations ont toutes été corrigés en live ! Merci à Cyrion et BAKfr pour leur travail !</li>
 <li>Ajout d'une Jukebox pour la gestion globale de la musique, corrections des bugs au niveau musicale</li>
