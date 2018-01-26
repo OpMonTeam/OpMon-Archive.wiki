@@ -22,6 +22,7 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 <h3>21 - 27 Janvier 2018 </h3>
 <ul>
 <li>Reajout de la touche "P" pour passer la scene d'intro</li>
+<li>Ajout de Boxali</li>
 <li>Corrections d'erreurs de compilations</li>
 <li>Travail sur le nouveau système de collisions, par tileset et plus par maps</li></ul>
 <h3>17 - 20 Janvier 2018 </h3>
