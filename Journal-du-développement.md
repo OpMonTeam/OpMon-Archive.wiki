@@ -19,6 +19,9 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------novembre-2016-------">Novembre 2016</a><br/>
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
 <br/>
+<h3>28 - 31 Janvier 2018 </h3>
+<ul>
+<li>Corrections diverses (collisions, tiles, events, animations ...)</li></ul>
 <h3>21 - 27 Janvier 2018 </h3>
 <ul>
 <li>Reajout du debug mode et de la touche "P" pour passer la scene d'intro</li>
