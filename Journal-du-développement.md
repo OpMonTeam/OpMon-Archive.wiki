@@ -21,7 +21,9 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 <br/>
 <h3>28 - 31 Janvier 2018 </h3>
 <ul>
-<li>Corrections diverses (collisions, tiles, events, animations ...)</li></ul>
+<li>Nouveaux contributeur : Rixem, qui a amelioré la traduction anglaise</li>
+<li>Corrections diverses (collisions, tiles, events, animations ...)</li>
+<li>Preaparation à la sortie de l'Alpha 0.14 pre_1, une version de test pour la prochaine version l'Alpha 0.14</li></ul>
 <h3>21 - 27 Janvier 2018 </h3>
 <ul>
 <li>Reajout du debug mode et de la touche "P" pour passer la scene d'intro</li>
