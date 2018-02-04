@@ -20,11 +20,15 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------novembre-2016-------">Novembre 2016</a><br/>
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
 <br/>
+<h3>4 - 7 Fevrier 2018 </h3>
+<ul>
+<li>Sortie d'une pré-version de la 0.14</li>
+</ul>
 <h3>1 - 3 Fevrier 2018 </h3>
 <ul>
 <li>Amélioration du Debug Mode (activation/desactivation des collisions, affichage de la position...)</li>
-<li>Dernières corrections des maps</li>
-<li>Sortie d'une pré-version de la 0.14</li></ul>
+<li>Dernières corrections</li>
+</ul>
 <h3>-------Fevrier 2018-------</h3>
 <h3>28 - 31 Janvier 2018 </h3>
 <ul>
