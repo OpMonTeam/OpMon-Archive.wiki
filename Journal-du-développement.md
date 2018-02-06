@@ -20,7 +20,7 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------novembre-2016-------">Novembre 2016</a><br/>
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
 <br/>
-<h3>4 - 7 Fevrier 2018 </h3>
+<h3>4 - 12 Fevrier 2018 </h3>
 <ul>
 <li>Sortie d'une pré-version de la 0.14</li>
 </ul>
