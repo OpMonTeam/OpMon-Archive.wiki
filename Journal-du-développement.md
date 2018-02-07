@@ -22,12 +22,14 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 <br/>
 <h3>4 - 12 Fevrier 2018 </h3>
 <ul>
-<li>Sortie d'une pré-version de la 0.14</li>
+<li>Changement du style de programmation (indentation etc)</li>
+<li>Documentation du nouveau code</li>
+<li>Internationalisation de quelques bout de codes</li>
 </ul>
 <h3>1 - 3 Fevrier 2018 </h3>
 <ul>
 <li>Amélioration du Debug Mode (activation/desactivation des collisions, affichage de la position...)</li>
-<li>Dernières corrections</li>
+<li>Diverses corrections</li>
 </ul>
 <h3>-------Fevrier 2018-------</h3>
 <h3>28 - 31 Janvier 2018 </h3>
