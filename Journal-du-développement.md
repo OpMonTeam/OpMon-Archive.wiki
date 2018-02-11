@@ -22,9 +22,12 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 <br/>
 <h3>4 - 12 Fevrier 2018 </h3>
 <ul>
+<li>Le plein écran est maintenant instantanné, pas besoin de redémarrer le jeu</li>
+<li>Corrections des bugs de PNJs</li>
 <li>Changement du style de programmation (indentation etc)</li>
 <li>Documentation du nouveau code</li>
 <li>Internationalisation de quelques bout de codes</li>
+<li>Sortie d'une version pre1 de la 0.14 pour le beta test, des retours ont été donnés, des bugs sont déjà rescensés</li>
 </ul>
 <h3>1 - 3 Fevrier 2018 </h3>
 <ul>
