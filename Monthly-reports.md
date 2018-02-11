@@ -2,7 +2,7 @@ This page gathers the monthly reports.
 <br/>
 <h2>[MONTHLY REPORT] from 21th December to 12th February</h2>
 <h3>Accomplished work</h3>
-The reorganization is fully completed, a test version is out to find the latest bugs before the release of version 0.14 towards the end of February<br/>
+The reorganization is fully completed, a test version is out to find the latest bugs before the release of the 0.14 version around February's end<br/>
 <h3>To do next</h3>
 Correct the latest bugs and release version 0.14, when that's done, we'll start fighting<br/>
 <h3>Dev news</h3>
