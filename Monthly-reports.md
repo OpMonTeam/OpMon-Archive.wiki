@@ -6,7 +6,7 @@ The reorganization is fully completed, a test version is out to find the latest 
 <h3>To do next</h3>
 Correct the latest bugs and release version 0.14, when that's done, we'll start fighting<br/>
 <h3>Dev news</h3>
-We are motivated since the beginning of the year, the development should continue normally<br/>
+We are motivated since the end of the reorganization, the development should continue normally. Sorry for the lack of montly report, I skipped one month.<br/>
 
 <h2>[BILAN DE L'ANNÉE / YEARLY REPORT] 2017</h2>
 <h3>ENG</h3>
