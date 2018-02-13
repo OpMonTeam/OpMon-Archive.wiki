@@ -20,6 +20,11 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------novembre-2016-------">Novembre 2016</a><br/>
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
 <br/>
+<h3>13 - 20 Fevrier 2018 </h3>
+<ul>
+<li>Prise en compte des retours de la version 0.14pre_1</li>
+<li>Ajout de la touche "M" pour revenir au menu</li>
+<li>Amelioration de l'animation de l'éolienne dans Fauxbourg Euvi</li></ul>
 <h3>4 - 12 Fevrier 2018 </h3>
 <ul>
 <li>Le plein écran est maintenant instantanné, pas besoin de redémarrer le jeu</li>
