@@ -6,7 +6,10 @@ Have a good time!
 <br/>
 Cyrion, OpMon's project creator.<br/>
 <br/>
-If you have any questions, you can go and modify the <a href="https://github.com/cyrioncentori/OpMon/wiki/Q&A">Q&A page</a>!
+If you have any questions, you can ask them on our <a href="https://discord.gg/vBBTQMd">discord server</a>!
+
+<h1>Dev news</h1>
+The 0.14 version pre-1 is avilable for bêta-testing on discord!
 
 <h1>Who are you?</h1>
 On this project, we are three principal creators :<ul>
