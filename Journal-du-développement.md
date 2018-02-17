@@ -22,6 +22,7 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 <br/>
 <h3>13 - 20 Fevrier 2018 </h3>
 <ul>
+<li>Ajout de controles modifiables</li>
 <li>Prise en compte des retours de la version 0.14pre_1</li>
 <li>Ajout de la touche "M" pour revenir au menu</li>
 <li>Amelioration de l'animation de l'éolienne dans Fauxbourg Euvi</li></ul>
