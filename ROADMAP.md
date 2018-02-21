@@ -34,8 +34,8 @@
   </TR> 
 <TR> 
  <TD> alpha 0.14 </TD> 
- <TD> March 2018</TD> 
- <TD> ? </TD> 
+ <TD> Released</TD> 
+ <TD> 21/02/2018 </TD> 
  <TD> Code reorganisation, new map system and new route </TD>
   </TR> 
  <TR> 
