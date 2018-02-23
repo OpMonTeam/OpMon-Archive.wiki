@@ -40,7 +40,7 @@
   </TR> 
  <TR> 
 <TD> alpha 0.15 </TD> 
- <TD> Fin 2018</TD> 
+ <TD> May/June 2018</TD> 
  <TD> ? </TD> 
  <TD> adding the first opmon fight  </TD>
   </TR> 
