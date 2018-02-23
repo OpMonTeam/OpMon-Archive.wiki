@@ -4,7 +4,7 @@
   <TR> 
  <TH>  Version</TH> 
  <TH> Estimation </TH> 
- <TH> Release </TH> 
+ <TH> Release (american date format) </TH> 
  <TH>Changelog </TH> 
  
   </TR> 
@@ -35,7 +35,7 @@
 <TR> 
  <TD> alpha 0.14 </TD> 
  <TD> Released</TD> 
- <TD> 21/02/2018 </TD> 
+ <TD> 02/21/18 </TD> 
  <TD> Code reorganisation, new map system and new route </TD>
   </TR> 
  <TR> 
