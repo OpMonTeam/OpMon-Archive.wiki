@@ -22,7 +22,10 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 <br/>
 
 <h3>22 - 25 Fevrier 2018 </h3>
-<ul><li>AJout de la mère du Player dans le salon</li>
+<ul><li>Ajout de la mère du Player dans le salon</li>
+<li>Nouveau contributeur : Bircoum !</li>
+<li>Correction de typos</li>
+<li>Ajout d'une ébauche d'OPMon Center</li>
 <li>Ajout de la possibilité de dormir dans le lit</li>
 <li>Ajout de diverses dialogues avec des objets</li>
 <li>Ajout d'un pécheur dans Faubourg Euvi</ul>
