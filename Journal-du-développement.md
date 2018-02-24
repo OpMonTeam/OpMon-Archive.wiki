@@ -21,6 +21,11 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
 <br/>
 
+<h3>22 - 25 Fevrier 2018 </h3>
+<ul><li>AJout de la mère du Player dans le salon</li>
+<li>Ajout de la possibilité de dormir dans le lit</li>
+<li>Ajout de diverses dialogues avec des objets</li>
+<li>Ajout d'un pécheur dans Faubourg Euvi</ul>
 <h3>21 Fevrier 2018 </h3>
 <ul><li>Sortie de la version Alpha 0.14 avec comme nouveautées majeures : reorganisation du code, nouveau systeme de maps et collisions et de nombreuses ameliorations</li></ul>
 <h3>13 - 20 Fevrier 2018 </h3>
