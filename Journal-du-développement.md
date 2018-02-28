@@ -21,7 +21,7 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
 <br/>
 
-<h3>22 - 25 Fevrier 2018 </h3>
+<h3>22 - 28 Fevrier 2018 </h3>
 <ul><li>Ajout de la mère du Player dans le salon</li>
 <li>Nouveau contributeur : Bircoum !</li>
 <li>Correction de typos</li>
