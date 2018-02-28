@@ -25,6 +25,6 @@
 `make` <br/>
 `cp -r data bin/Release/`<br/>
 `cd bin/Release` <br/>
-`./OpMon` <br/>
+`./opmon` <br/>
 If there is a problem :
 We answer 24 hours a day on this [discord](https://discord.gg/XwyKFzh)
