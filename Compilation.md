@@ -1,0 +1,24 @@
+## Windows
+* Download SFML [here](https://www.sfml-dev.org/download.php) (Take the GCC 6 32 bits version)
+* Extract in a folder
+* Add `lib` folder in the Windows path
+---------------------------------------------------------------------
+* Download MinGW (with a link below in the SFML download page)
+* Extract
+* Add the `bin` folder of MinGW in the Windows path
+----------------------------------------------------------------------
+* Download and install cmake
+* In the cmake installation, don't forget to check "Add cmake in the path"
+* Go to the OpMon folder
+* Open CMD in this folder and type :
+* `cmake . -G "MinGW Makefiles"`
+* `mingw32-make`
+
+## GNU/Linux
+* Install the dependencies according to your GNU/Linux system [click here]() to show the dependencies
+* Download the [OpMon repository](https://github.com/cyrioncentori/OpMon/archive/master.zip)
+* Extract
+* Open a terminal in the `OpMon-master` folder and type :
+* `./build-and-run.sh
+
+We answer 24 hours a day on this [discord](https://discord.gg/XwyKFzh)
