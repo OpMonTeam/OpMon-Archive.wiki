@@ -20,10 +20,10 @@
 * Extract
 * Open a terminal in the `OpMon-master` folder and type :
 * `./build-and-run.sh`
- or <br/>
+ If it doesn't work, type :<br/>
 `cmake .` <br/>
 `make` <br/>
 `cd bin/Release` <br/>
 `./OpMon` <br/>
-
+If there is a problem :
 We answer 24 hours a day on this [discord](https://discord.gg/XwyKFzh)
