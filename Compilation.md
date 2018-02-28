@@ -23,6 +23,7 @@
  If it doesn't work, type :<br/>
 `cmake .` <br/>
 `make` <br/>
+`cp -r data bin/Release/`<br/>
 `cd bin/Release` <br/>
 `./OpMon` <br/>
 If there is a problem :
