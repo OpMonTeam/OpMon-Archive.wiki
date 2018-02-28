@@ -19,6 +19,11 @@
 * Download the [OpMon repository](https://github.com/cyrioncentori/OpMon/archive/master.zip)
 * Extract
 * Open a terminal in the `OpMon-master` folder and type :
-* `./build-and-run.sh
+* `./build-and-run.sh`
+ or 
+`cmake .`
+`make`
+`cd bin/Release`
+`./OpMon`
 
 We answer 24 hours a day on this [discord](https://discord.gg/XwyKFzh)
