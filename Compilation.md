@@ -13,7 +13,7 @@
 * Open CMD in this folder and type :
 * `cmake . -G "MinGW Makefiles"`
 * `mingw32-make`
-
+### You do not want to? Versions are compiled every week for you [here](https://raw.githubusercontent.com/cyrioncentori/Site-OpMon/master/opmon-unstable/opmon-unstable.zip)
 ## GNU/Linux
 * Install the dependencies according to your GNU/Linux system, [click here](https://github.com/cyrioncentori/OpMon/wiki/Dependencies) to show the dependencies
 * Download the [OpMon repository](https://github.com/cyrioncentori/OpMon/archive/master.zip)
