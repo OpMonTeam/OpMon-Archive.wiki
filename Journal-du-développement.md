@@ -2,6 +2,7 @@
 # Journal du développement (FR)
 
 Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout ou modifications sera noté, dans la mesure du possible. Il y a parfois des periodes eclipsées, du fait du manque d'ajouts, ou de travail, ou encore d'oublis. Vous pourrez retrouver un récapitulatif des tous ces ajouts dans les Bilans Mensuels.<br/>
+- <a href="#-------mars-2018-------">Mars 2018</a><br/>
 - <a href="#-------fevrier-2018-------">Fevrier 2018</a><br/>
 - <a href="#-------janvier-2018-------">Janvier 2018</a><br/>
 - <a href="#-------decembre-2017-------">Decembre 2017</a><br/>
@@ -20,7 +21,12 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------novembre-2016-------">Novembre 2016</a><br/>
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
 <br/>
-
+<h3>1 - 3 Mars 2018 </h3>
+<ul>
+<li>Travail sur les combats</li>
+<li>Ajout de la musique de la Route 14</li>
+</ul>
+<h3>-------Mars 2018-------</h3>
 <h3>22 - 28 Fevrier 2018 </h3>
 <ul><li>Ajout de la mère du Player dans le salon</li>
 <li>Nouveau contributeur : Bircoum !</li>
