@@ -25,6 +25,7 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 <ul>
 <li>Travail sur les combats</li>
 <li>Ajout de la musique de la Route 14</li>
+<li>Corrections de certaines choses sur la route 14</li>
 </ul>
 <h3>-------Mars 2018-------</h3>
 <h3>22 - 28 Fevrier 2018 </h3>
