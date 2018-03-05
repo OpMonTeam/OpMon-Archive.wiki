@@ -11,6 +11,8 @@
 ----------------------------------------------------------------------
 * Download and install cmake
 * In the cmake installation, don't forget to check "Add cmake in the path"
+* Download OpMon [here](https://github.com/cyrioncentori/OpMon/archive/master.zip)
+* Extract
 * Go to the OpMon folder
 * Open CMD in this folder and type :
 * `cmake . -G "MinGW Makefiles"`
