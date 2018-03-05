@@ -10,7 +10,7 @@
 `set PATH=%PATH%;MinGW\bin`
 ----------------------------------------------------------------------
 * Download and install cmake
-* In the cmake installation, don't forget to check "Add cmake in the path"
+* In the cmake installation, don't forget to check "Add CMake to the system PATH"
 * Download OpMon [here](https://github.com/cyrioncentori/OpMon/archive/master.zip)
 * Extract
 * Go to the OpMon folder
