@@ -12,7 +12,7 @@ We need to have :
 * New OpMons (enjoy yourself !)
 * And many others ! To know what to do urgently, contact us on the [discord](https://discord.gg/XwyKFzh)
 ## Musicians
-We don't have musicians, all our music was made by Navet56 and Cyrion, they are not very good qualities, we really need music for the game, make the music you want, but you have to it is in .ogg, it does not exceed 1 minute 30 and the music a loop.
+We don't have musicians, all our music was made by Navet56 and Cyrion, they are not very good qualities, we really need music for the game, make the music you want, but you have to it is in .ogg, it does not exceed 1 minute 30 and the music must be a loop.
 The music may not be too modern and remember the 16-bit era.<br/>
 All the music of the game are available [here](https://github.com/cyrioncentori/OpMon/tree/master/Resources/Musics)
 
