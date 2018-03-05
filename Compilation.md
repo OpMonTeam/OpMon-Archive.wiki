@@ -6,7 +6,7 @@
 ---------------------------------------------------------------------
 * Download MinGW (with a link below in the SFML download page)
 * Extract
-* Add the `bin` folder of MinGW in the Windows path
+* Add the `bin` folder of MinGW in the Windows path :
 `set PATH=%PATH%;MinGW\bin`
 ----------------------------------------------------------------------
 * Download and install cmake
