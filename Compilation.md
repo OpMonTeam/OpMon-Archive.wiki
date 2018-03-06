@@ -1,8 +1,9 @@
 ## Windows
 * Download SFML [here](https://www.sfml-dev.org/download.php) (Take the GCC 6 32 bits version)
 * Extract in a folder
-* Add `lib` folder of SFML in the Windows path :<br/>
+* Add `lib` and `include` folder of SFML in the Windows path :<br/>
 `set PATH=%PATH%;C:\_where_is_the_folder\SFML\lib` <br/>
+`set PATH=%PATH%;C:\_where_is_the_folder\SFML\include`<br/>
 To see if the folder is in the Path, type in CMD : `path`
 ---------------------------------------------------------------------
 * Download MinGW (with a link below in the SFML download page)
