@@ -37,3 +37,5 @@ To see if the folder is in the Path, type in CMD : `path`
 `./opmon` <br/>
 If there is a problem :
 We answer 24 hours a day on this [discord](https://discord.gg/XwyKFzh)
+## Mac OS
+_______________Work in progress__________
