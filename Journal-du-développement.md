@@ -21,9 +21,10 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------novembre-2016-------">Novembre 2016</a><br/>
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
 <br/>
-<h3>4 Mars 2018 </h3>
+<h3>4 - 7 Mars 2018 </h3>
 <ul>
-<li> Amelioration du projet de la map d'Euville</li></ul>
+<li> Amelioration du projet de la map d'Euville</li>
+<li>Travail sur les combats OPMons</li></ul>
 <h3>1 - 3 Mars 2018 </h3>
 <ul>
 <li>Travail sur les combats</li>
