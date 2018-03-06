@@ -16,6 +16,8 @@ To see if the folder is in the Path, type in CMD : `path`
 * Download OpMon [here](https://github.com/cyrioncentori/OpMon/archive/master.zip)
 * Extract
 * Go to the OpMon folder
+* Copy what you can find in `installers/windows` in `bin/Release`
+* Copy the `data` folder in `bin/Release`
 * Open CMD in this folder and type :
 * `cmake . -G "MinGW Makefiles"`
 * `mingw32-make`
