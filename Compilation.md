@@ -13,6 +13,7 @@ To see if the folder is in the Path, type in CMD : `path`
 ----------------------------------------------------------------------
 * Download and install cmake
 * In the cmake installation, don't forget to check "Add CMake to the system PATH"
+*If this is not work, type in CMD: `set PATH=%PATH%;C:\Program Files\CMake\bin`
 * Download OpMon [here](https://github.com/cyrioncentori/OpMon/archive/master.zip)
 * Extract
 * Go to the OpMon folder
