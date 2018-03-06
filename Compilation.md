@@ -1,13 +1,13 @@
 ## Windows
 * Download SFML [here](https://www.sfml-dev.org/download.php) (Take the GCC 6 32 bits version)
 * Extract in a folder
-* Add `lib` folder of SFML in the Windows path :
+* Add `lib` folder of SFML in the Windows path :<br/>
 `set PATH=%PATH%;C:\_where_is_the_folder\SFML\lib` <br/>
 To see if the folder is in the Path, type in CMD : `path`
 ---------------------------------------------------------------------
 * Download MinGW (with a link below in the SFML download page)
 * Extract
-* Add the `bin` folder of MinGW in the Windows path :
+* Add the `bin` folder of MinGW in the Windows path :<br/>
 `set PATH=%PATH%;C:\where_is_the_folder\mingw32\bin`
 ----------------------------------------------------------------------
 * Download and install cmake
@@ -18,7 +18,7 @@ To see if the folder is in the Path, type in CMD : `path`
 * Open CMD in this folder and type :
 * `cmake . -G "MinGW Makefiles"`
 * `mingw32-make`
-### You do not want to compile ? Versions are compiled every week for you [here](https://raw.githubusercontent.com/cyrioncentori/Site-OpMon/master/opmon-unstable/opmon-unstable.zip)
+### You do not want to compile ? Versions are compiled every week for you [here](https://github.com/cyrioncentori/Site-OpMon/tree/master/opmon-unstable)
 ## GNU/Linux
 * Install the dependencies according to your GNU/Linux system, [click here](https://github.com/cyrioncentori/OpMon/wiki/Dependencies) to show the dependencies
 * Download the [OpMon repository](https://github.com/cyrioncentori/OpMon/archive/master.zip)
