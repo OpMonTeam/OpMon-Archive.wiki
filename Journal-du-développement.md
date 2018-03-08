@@ -21,9 +21,12 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------novembre-2016-------">Novembre 2016</a><br/>
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
 <br/>
-<h3>4 - 7 Mars 2018 </h3>
+<h3>4 - 8 Mars 2018 </h3>
 <ul>
 <li> Amelioration du projet de la map d'Euville</li>
+<li> Nouveauté : OpMon unstable, des versions proposés réguliérement pour tester les nouveautés</li>
+<li>Ajout de nouveaux tiles (puit, immeuble, pont, champis) et corrections de certaines tiles</li>
+<li>Corrections de bugs (path.cpp, collisions)</li>
 <li>Travail sur les combats OPMons</li></ul>
 <h3>1 - 3 Mars 2018 </h3>
 <ul>
