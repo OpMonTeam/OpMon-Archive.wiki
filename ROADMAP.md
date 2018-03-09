@@ -48,7 +48,7 @@
  <TD> alpha 0.20 </TD> 
  <TD> 2018 ~ 2019</TD> 
  <TD> ? </TD> 
- <TD> End of the work of the starting city, with events. Adding the beginning of the scenario and the road 1</TD>
+ <TD> End of the work of the starting city, with events. Adding the beginning of the scenario and the road 14</TD>
   </TR> 
  <TR> 
  <TD> alpha 0.30 </TD> 
@@ -90,10 +90,10 @@
  <TD> alpha 0.90 </TD> 
  <TD> ?</TD> 
  <TD> ? </TD> 
- <TD>Work on OpMon League</TD>
+ <TD>Work on Regimys League</TD>
   </TR> 
 <TR>
-<TD> bêta 1.0 </TD>
+<TD> beta 1.0 </TD>
 <TD> ? </TD>
 <TD> ? </TD>
 <TD>Full game</TD>
