@@ -10,7 +10,7 @@ But on Linux, they must be installed.
 -------------------------------------------------------------------------------------------------------
 
 ## On Debian/Ubuntu based system :
-`sudo apt install libsfml-dev gcc libstdc++6 libsmpeg-dev cmake`
+`sudo apt install libsfml-dev gcc libstdc++6 libsmpeg0 cmake`
 
 ----------------------------------------------------------------------------------------------------------
 
