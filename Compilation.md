@@ -39,6 +39,7 @@ If there is a problem :
 We answer 24 hours a day on this [discord](https://discord.gg/XwyKFzh)
 ## Mac OS
 * Install SFML and CMake for macOS
+* Install OpMon dependancies (gcc, libstdc++, smpeg librairy)
 * Download OpMon [here](https://github.com/cyrioncentori/OpMon/archive/master.zip)
 * Don't use Xcode, generate a Makefile to compile
 * Compile OpMon
