@@ -38,4 +38,9 @@ To see if the folder is in the Path, type in CMD : `path`
 If there is a problem :
 We answer 24 hours a day on this [discord](https://discord.gg/XwyKFzh)
 ## Mac OS
-_______________Work in progress__________
+* Install SFML and CMake for macOS
+* Download OpMon [here](https://github.com/cyrioncentori/OpMon/archive/master.zip)
+* Don't use Xcode, generate a Makefile to compile
+* Compile OpMon
+* Copy the `data` folder where the `opmon` executable file is
+* Start OpMon
