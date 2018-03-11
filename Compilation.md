@@ -41,7 +41,7 @@ We answer 24 hours a day on this [discord](https://discord.gg/XwyKFzh)
 * Install [SFML](https://www.sfml-dev.org/download.php) (click on SFML 2.x.x  then on Download in the mac section) and  [CMake](https://www.youtube.com/watch?v=sK4sVg4SRsg) for macOS
 * Install OpMon dependancies (gcc, libstdc++, [smpeg librairy](https://brewinstall.org/Install-smpeg-on-Mac-with-Brew/))
 * Download OpMon [here](https://github.com/cyrioncentori/OpMon/archive/master.zip)
-* Don't use Xcode, generate a Makefile to compile
+* Generate a Makefile to compile
 * Compile OpMon
 * Copy the `data` folder where the `opmon` executable file is
 * Start OpMon
