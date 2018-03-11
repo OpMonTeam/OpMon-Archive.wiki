@@ -38,6 +38,7 @@ To see if the folder is in the Path, type in CMD : `path`
 If there is a problem :
 We answer 24 hours a day on this [discord](https://discord.gg/XwyKFzh)
 ## Mac OS
+#### Please fix me ! (we propose your modifications on the [discord](https://discord.gg/XwyKFzh) )
 * Install [SFML](https://www.sfml-dev.org/download.php) (click on SFML 2.x.x  then on Download in the mac section) and  [CMake](https://www.youtube.com/watch?v=sK4sVg4SRsg) for macOS
 * Install OpMon dependancies (gcc, libstdc++, [smpeg librairy](https://brewinstall.org/Install-smpeg-on-Mac-with-Brew/))
 * Download OpMon [here](https://github.com/cyrioncentori/OpMon/archive/master.zip)
