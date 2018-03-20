@@ -21,8 +21,10 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------novembre-2016-------">Novembre 2016</a><br/>
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
 <br/>
-<h3>12 - 18 Mars 2018</h3>
-<ul><li>Documentation</li></ul>
+<h3>12 - 22 Mars 2018</h3>
+<ul><li>Documentation</li>
+<li>Correction de bugs dans la branche battle</li>
+<li>Amelioration de certains PNJs</li></ul>
 <h3>4 - 11 Mars 2018 </h3>
 <ul>
 <li> Amelioration du projet de la map d'Euville</li>
