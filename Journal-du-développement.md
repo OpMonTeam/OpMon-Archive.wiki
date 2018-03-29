@@ -23,6 +23,8 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 <br/>
 <h3>23 - 31 Mars 2018</h3>
 <ul><li>Ajout de nouveaux sprites dans la tileset</li>
+<li>Passage du site en HTTPS pour plus de sécurité</li>
+<li>Correction d'erreurs de compilations (branche battle)</ul>
 <li>Amelioration de la map d'Euville et ajout d'un projet de map de la forêt d'Euvi</li></ul>
 <h3>12 - 22 Mars 2018</h3>
 <ul><li>Documentation</li>
