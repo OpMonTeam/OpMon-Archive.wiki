@@ -21,6 +21,14 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------novembre-2016-------">Novembre 2016</a><br/>
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
 <br/>
+<h3>1 Avril 2018</h3>
+<ul><li>Nouveau contributeur : Samurai413x !</li>
+<li>La compilation avec Visual Studio est maintenant documentée</li>
+<li>Nouvelle musique : Challenge Cave, par Cyrion, rearrangé par Navet56</li>
+<li>Le projet Tuxemon a créé une page sur notre jeu, avec documentation de quelques OPMons</li>
+<li>Clarification de tableaux de type (combats)</li>
+</ul>
+<h3>-------Avril 2018-------</h3>
 <h3>23 - 31 Mars 2018</h3>
 <ul><li>Ajout de nouveaux sprites dans la tileset</li>
 <li>Passage du site en HTTPS pour plus de sécurité</li>
