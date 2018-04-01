@@ -12,7 +12,7 @@
 10. On the Specify Debug Configuration Settings screen, don't change anything, and click Next again
 11. On the Specify Release Configuration Settings screen, don't change anything, and click Finish
 12. Go to Project > Re-target Solution and then click OK
-13. Follow the instructions in this video to properly include and link SFML: 
+13. Follow the instructions in this video to properly include and link SFML: [SFML Tuto Video](https://www.youtube.com/watch?v=_9yem5dJt2E)
 	* Note: In one of the final steps, he pastes several dll files.  Note that they should be pasted into your top level repo directory, not next to your main.cpp.
 14. Change #include "config.hpp" to #include "../../../config.hpp"
 15. Add header #define  _CRT_SECURE_NO_WARNINGS to path.cpp
@@ -21,4 +21,5 @@
 18. In main.cpp, comment out the WinMain method
 
 (Steps 14-16 adapted from https://github.com/rjphares/OpMon/blob/master/windowsDebugOpMonv0.13.txt)
+<br/>
 _By Samurai413x_
