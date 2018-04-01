@@ -2,6 +2,7 @@
 # Journal du développement (FR)
 
 Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout ou modifications sera noté, dans la mesure du possible. Il y a parfois des periodes eclipsées, du fait du manque d'ajouts, ou de travail, ou encore d'oublis. Vous pourrez retrouver un récapitulatif des tous ces ajouts dans les Bilans Mensuels.<br/>
+- <a href="#-------avril-2018-------">Avril 2018</a><br/>
 - <a href="#-------mars-2018-------">Mars 2018</a><br/>
 - <a href="#-------fevrier-2018-------">Fevrier 2018</a><br/>
 - <a href="#-------janvier-2018-------">Janvier 2018</a><br/>
