@@ -20,6 +20,7 @@
 | ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/rosarin_face.png) | ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/toxiris_face.png) | ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/ninjasmine_face.png) |
 
 * Attacks by levels
+
 | wip         | wip        |
 | ----------- | ---------- |
 | wip         | wip        |
