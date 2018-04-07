@@ -4,8 +4,9 @@
 * Sprites
 ![Rosarin front](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/rosarin_face.png)![Rosarin back](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/rosarin_front.png)
 
-| Height and weight                |   wip                        |
+| Standard                         |   For this OpMon             |
 | -------------------------------- | ---------------------------- |
+| Height and weight                |   wip                        |
 | EVs                              |   wip                        |
 | XP                               | wip, wip                     |
 | Catch rate                       | wip                          |
