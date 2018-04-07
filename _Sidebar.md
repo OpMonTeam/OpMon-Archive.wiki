@@ -7,3 +7,4 @@
 <h1><a href="https://github.com/cyrioncentori/OpMon/wiki/To-contribute">To contribute</a></h1>
 <h1><a href="https://github.com/cyrioncentori/OpMon/wiki/My-way-of-programming">My way of programming</a></h1>
 <h1><a href="https://github.com/cyrioncentori/OpMon/wiki/Releases">Releases</a></h1>
+<h1><a href=https://github.com/cyrioncentori/OpMon/wiki/OpMons-(creatures)>OpMons (creatures)</a></h1>
