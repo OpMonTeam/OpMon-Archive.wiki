@@ -3,7 +3,7 @@
 * Description EN : WIP
 * Description FR : L'amour de cet OpMon est incroyable, il ne demande que d'affection.
 * Type ![Plante](http://www.pokepedia.fr/images/6/66/Miniat_type_plante_6_x.png)
-* Sprites
+### Sprites
 ![Rosarin front](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/rosarin_face.png)![Rosarin back](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/rosarin_front.png)
 
 | Standard                         |   For this OpMon             |
@@ -13,13 +13,13 @@
 | XP                               | 64, 1059860 at the 100th level |
 | Catch rate                       | 45                           |
 
-* Evolution : 
+### Evolution : 
 
 | Rosarin                          |   Toxiris                    |      Ninjasmine         |
 | -------------------------------- | ---------------------------- | ----------------------- |
 | ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/rosarin_face.png) | ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/toxiris_face.png) | ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/ninjasmine_face.png) |
 
-* Attacks by levels
+### Attacks by levels
 
 | Level         | Attack        |
 | ----------- | ---------- |
