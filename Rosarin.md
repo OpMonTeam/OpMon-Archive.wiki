@@ -2,7 +2,7 @@
 * Etymology : Rose 
 * Description EN : WIP
 * Description FR : L'amour de cet OpMon est incroyable, il ne demande que d'affection.
-* Type ![Plante](http://www.pokepedia.fr/images/6/66/Miniat_type_plante_6_x.png)
+* Type ![Plante](https://cdn.bulbagarden.net/upload/7/74/GrassIC_Big.png) <!-- https://bulbapedia.bulbagarden.net/wiki/Electric_(type) RESOURCES LINK-->
 ### Sprites
 ![Rosarin front](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/rosarin_face.png)![Rosarin back](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/rosarin_front.png)
 
