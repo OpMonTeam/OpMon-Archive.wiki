@@ -4,7 +4,7 @@
 * Description FR : Cet OpMon est extrêmemnt puissant, il empoisonne de façon violente tout ce qui passe sur son chemin.
 * Type ![Plante](http://www.pokepedia.fr/images/6/66/Miniat_type_plante_6_x.png)
 ### Sprites
-![Rosarin front](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/rosarin_face.png)![Rosarin back](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/rosarin_front.png)
+![Rosarin front](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/toxiris_face.png)![Rosarin back](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/toxiris_front.png)
 
 ### Stats
 
