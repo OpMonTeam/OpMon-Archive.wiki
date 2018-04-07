@@ -14,9 +14,12 @@
 | EVs                              |   1 * ATKSPE                 |
 | XP                               | 64, 1059860 at the 100th level |
 | Catch rate                       | 45                           |
-|  |  |
-|  |  |
-|  |  |
+| HP |  |
+| ATK |  |
+| DEF |  |
+| ATKSPE |  |
+| DEFSPE |  |
+| SPEED |  |
 
 ### Evolution 
 
