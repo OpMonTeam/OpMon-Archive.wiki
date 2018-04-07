@@ -22,6 +22,8 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------novembre-2016-------">Novembre 2016</a><br/>
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
 <br/>
+<h3>2 - 9 Avril 2018</h3>
+<ul><li>Permuttation des fiches des stats des OpMons du dossier Resources vers la documentation
 <h3>1 Avril 2018</h3>
 <ul><li>Nouveau contributeur : Samurai413x !</li>
 <li>La compilation avec Visual Studio est maintenant documentée</li>
