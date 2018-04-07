@@ -21,6 +21,6 @@
 
 * Attacks by levels
 
-| wip         | wip        |
+| Level         | Attack        |
 | ----------- | ---------- |
-| wip         | wip        |
+| 1         | ?        |
