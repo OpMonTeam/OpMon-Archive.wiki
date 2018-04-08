@@ -4,7 +4,7 @@
 
   * ### [Compilation](https://github.com/cyrioncentori/OpMon/wiki/Compilation)
   * ### [Monthly reports](https://github.com/cyrioncentori/OpMon/wiki/Monthly-reports)
-  * ##" [Journal de développement (FR)](https://github.com/cyrioncentori/OpMon/wiki/Journal-du-développement)
+  * ### [Journal de développement (FR)](https://github.com/cyrioncentori/OpMon/wiki/Journal-du-développement)
 
   * [Developpment log (Google translated)](https://translate.googleusercontent.com/translate_c?act=url&depth=1&hl=fr&ie=UTF8&prev=_t&rurl=translate.google.fr&sl=fr&sp=nmt4&tl=en&u=https://github.com/cyrioncentori/OpMon/wiki/Journal-du-d%25C3%25A9veloppement&usg=ALkJrhihWa923ZGYedQWWMD33jxWH-vxWw)
   * [ROADMAP](https://github.com/cyrioncentori/OpMon/wiki/ROADMAP)
