@@ -5,7 +5,7 @@
 * Description FR : Un si gentil ourson tout feu tout flamme.
 * Type ![Fire](https://cdn.bulbagarden.net/upload/2/26/FireIC_Big.png)
 ### Sprites
-![Rosarin front](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/oursiflamme_face.png)![--back sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/oursiflamme_front.png)
+![Front sprite not available](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/oursiflamme_face.png)![--back sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/oursiflamme_front.png)
 
 ### Stats
 
