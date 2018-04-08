@@ -25,7 +25,7 @@
 
 | Nanolphin                          |   Deaulfin                    |      Roileine         |
 | -------------------------------- | ---------------------------- | ----------------------- |
-| ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/nanolphin_face.png) | ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/deaulfin_face.png) | ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/roileine_face.png) |
+| ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/nanolphin_face.png) --| --> ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/deaulfin_face.png) --|--> ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/roileine_face.png) |
 
 ### Attacks by levels
 
