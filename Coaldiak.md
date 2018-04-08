@@ -1,5 +1,5 @@
 ## OpMon N°6
-* French name : Caclinours (etymolgy: Calcination + Ours)
+* French name : Calcinours (etymology: Calcination + Ours)
 * Etymology : Coal + Kodiak bear
 * Description EN : WIP
 * Description FR : Cet ours serait capable de mettre à feu et à sang n'importe quoi… 
