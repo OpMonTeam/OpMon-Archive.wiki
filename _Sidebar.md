@@ -18,5 +18,5 @@
 
 # Resources
 
-  * [OpMons (creatures)](https://github.com/cyrioncentori/OpMon/wiki/OpMons-(creatures))
+  * ![Logopmon](https://raw.githubcontent.com/cyrioncentori/OpMon/tree/master/Resources/Other/opmon_logo.png)[OpMons (creatures)](https://github.com/cyrioncentori/OpMon/wiki/OpMons-(creatures))
   * [Commonalities and differents with Pokemon](https://github.com/cyrioncentori/OpMon/wiki/Commonalities-and-differences-with-Pokemon)
