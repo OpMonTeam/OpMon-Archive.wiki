@@ -1,4 +1,4 @@
-## OpMon N°7
+## OpMon N°4
 * French name : Oursiflamme (etymolgy: ours + flamme)
 * Etymology : Furnace + ursus 
 * Description EN : Furnurus are friendly, and often forget that their bodies are too hot for others to touch. 
