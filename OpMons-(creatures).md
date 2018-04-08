@@ -8,7 +8,7 @@ _Work in progress !_
 * 3 : [Ninjasmine](https://github.com/cyrioncentori/OpMon/wiki/Ninjasmine)
 * 4 : [Furnurus](https://github.com/cyrioncentori/OpMon/wiki/Furnursus)
 * 5 : [Statursus](https://github.com/cyrioncentori/OpMon/wiki/Statursus)
-* 6 : [Coldiak](https://github.com/cyrioncentori/OpMon/wiki/Coldiak)
+* 6 : [Coaldiak](https://github.com/cyrioncentori/OpMon/wiki/Coaldiak)
 * 7 : [Nanolphin](https://github.com/cyrioncentori/OpMon/wiki/Nanolphin)
 * 8 : [Deaulfin](https://github.com/cyrioncentori/OpMon/wiki/Deaulfin)
 * 9 : [Roileine](https://github.com/cyrioncentori/OpMon/wiki/Roileine)
