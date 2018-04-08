@@ -4,7 +4,7 @@
 * Description FR : Cet OpMon empoisonne ses adversaires rapidement grâce à ses 2 épées de poisons.
 * Type ![Plante](https://cdn.bulbagarden.net/upload/7/74/GrassIC_Big.png)
 ### Sprites
-![Rosarin front](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/ninjasmine_face.png)![Ninjasmine back not available](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/ninjasmine_front.png)
+![Rosarin front](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/ninjasmine_face.png)![--back sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/ninjasmine_front.png)
 
 ### Stats
 
