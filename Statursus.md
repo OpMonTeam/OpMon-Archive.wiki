@@ -1,5 +1,5 @@
 ## OpMon N°5
-* French name : Boudabrun (etymolgy: Bouda + Ours brun)
+* French name : Boudabrun (etymology: Bouda + Ours brun)
 * Etymology : Statue + ursus 
 * Description EN : WIP
 * Description FR : Chhhuuut, il ne faut pas le déranger...
@@ -26,7 +26,7 @@
 
 | Furnursus                          |   Statursus                   |      Coildiak         |
 | -------------------------------- | ---------------------------- | ----------------------- |
-| ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/furnursus_face.png) | ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/statursus_face.png) | ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/coildiak_face.png) |
+| ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/furnursus_face.png) | ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/statursus_face.png) | ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/coaldiak_face.png) |
 
 ### Attacks by levels
 
