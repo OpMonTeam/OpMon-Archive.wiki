@@ -24,7 +24,7 @@
 
 ### Evolution 
 
-| Furnursus                          |   Statursus                   |      Coildiak         |
+| Furnursus                          |   Statursus                   |      Coaldiak         |
 | -------------------------------- | ---------------------------- | ----------------------- |
 | ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/furnursus_face.png) | ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/statursus_face.png) | ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/coildiak_face.png) |
 
