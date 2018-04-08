@@ -2,7 +2,7 @@
 * Etymology : Nano + Dauphin 
 * Description EN : WIP
 * Description FR : Il adore nager en compagnie d'autres Nanolphins.
-* Type ![Water](https://cdn.bulbagarden.net/upload/7/74/GrassIC_Big.png)
+* Type ![Water](https://cdn.bulbagarden.net/upload/5/56/WaterIC_Big.png)
 ### Sprites
 ![Rosarin front](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/nanolphin_face.png)![--back sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/nanolphin_front.png)
 
