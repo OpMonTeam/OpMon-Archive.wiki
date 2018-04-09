@@ -14,3 +14,5 @@ _Work in progress !_
 * 9 : [Roileine](https://github.com/cyrioncentori/OpMon/wiki/Roileine)
 * 10 : [](https://github.com/cyrioncentori/OpMon/wiki/Rosarin)
 * 11 : [](https://github.com/cyrioncentori/OpMon/wiki/Rosarin)
+
+_All OPMons have been designed by Navet56, but some have participated in their creations or modifications, these people will be mentioned at the end of the pages this way._
