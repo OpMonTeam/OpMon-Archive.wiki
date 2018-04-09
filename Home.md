@@ -14,5 +14,5 @@ The 0.14 version pre_1 is avilable for beta-testing on discord!
 On this project, we are three principal creators :<ul>
 <li>Cyrion, the creator of the project, programmer, game designer, and many other things</li>
 <li>Navet56, the graphic designer, who have help the project since his beginning</li>
-<li>Aerzia, the most important collaborator, doing some annoying and repetitive work, and without him we couldn't progress that quickly.</li></ul>
+<li>Aerzia, an ancien big contributor who has quit the project</li></ul>
 But we are many other on this project, you can see the full list <a href="https://github.com/cyrioncentori/OpMon/blob/master/Credits.md">here</a>. If you participate to the project, your name will be added here if you want!
