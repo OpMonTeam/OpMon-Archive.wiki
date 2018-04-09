@@ -24,7 +24,9 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 <br/>
 <h3>2 - 9 Avril 2018</h3>
 <ul><li>Permuttation des fiches des stats des OpMons du dossier Resources vers la documentation</li>
-<li>Reorganisation de toute la documentation (site et wiki)</li></ul>
+<li>Reorganisation de toute la documentation (site et wiki)</li>
+<li>Ajout du chargement des ressources des combats dans Initializer</li>
+</ul>
 <h3>1 Avril 2018</h3>
 <ul><li>Nouveau contributeur : Samurai413x !</li>
 <li>La compilation avec Visual Studio est maintenant documentée</li>
