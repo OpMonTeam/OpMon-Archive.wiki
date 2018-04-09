@@ -26,6 +26,7 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 <ul><li>Permuttation des fiches des stats des OpMons du dossier Resources vers la documentation</li>
 <li>Reorganisation de toute la documentation (site et wiki)</li>
 <li>Ajout du chargement des ressources des combats dans Initializer</li>
+<li>Preparation à l'ajout du premier combat OpMOn (ajout des OpMons dans data, boite de dialogue pour les combats créée...)</li>
 </ul>
 <h3>1 Avril 2018</h3>
 <ul><li>Nouveau contributeur : Samurai413x !</li>
