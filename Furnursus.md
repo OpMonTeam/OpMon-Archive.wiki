@@ -43,4 +43,4 @@
 |  |  |
 |  |  |
 
-_Contributors : Sanglorian (Tuxemon project)_
+_Contributors : Sanglorian (Tuxemon project), Aerzia (OPMon)_
