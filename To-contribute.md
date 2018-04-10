@@ -18,3 +18,9 @@ We don't have musicians, all our music was made by Navet56 and Cyrion, they are 
 The music may not be too modern and remember the 16-bit era.<br/>
 All the music of the game are available [here](https://github.com/cyrioncentori/OpMon/tree/master/Resources/Musics)
 
+## Pokemon strategists
+
+If you know Pokemon strategy, you can help by looking at the OPMons stats [here]. Send your changes by mail rather than directly in the wiki, so that we can discuss, thank you.
+### Mails : 
+* jlppcprog@ntymail.com (Programmer)
+* evandib@gmail.com (Game/Graphic designer)
