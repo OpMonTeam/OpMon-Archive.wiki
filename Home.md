@@ -11,7 +11,7 @@ The commonalities and differences with Pokemon are available <a href="https://gi
 
 # Dev news
 
-*OpMon unstable is available [here] !
+* You can now test the latest game features thanks to [unstable](https://github.com/cyrioncentori/Site-OpMon/opmon-unstable) versions! !
 * The 0.14 version pre_1 is available for beta-testing on discord!
 
 # Who are you?
