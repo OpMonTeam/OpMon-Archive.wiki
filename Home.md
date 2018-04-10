@@ -12,8 +12,8 @@ The commonalities and differences with Pokemon are available [here](https://gith
 
 ## News for the OpMon contributors and developers
 
-* _April 10, 2018_ You can now test the latest game features thanks to [unstable](https://github.com/cyrioncentori/Site-OpMon/tree/master/opmon-unstable) versions! ! 
-* _February 3, 2018_ The 0.14 version pre_1 is available for beta-testing on discord ! 
+* _April 10, 2018_ : You can now test the latest game features thanks to [unstable](https://github.com/cyrioncentori/Site-OpMon/tree/master/opmon-unstable) versions! ! 
+* _February 3, 2018_ : The 0.14 version pre_1 is available for beta-testing on discord ! 
 
 ## Who are you ?
 On this project, we are three principal creators :
