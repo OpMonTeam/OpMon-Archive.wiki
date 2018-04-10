@@ -4,8 +4,7 @@
   <TR> 
  <TH>  Version</TH> 
  <TH> Estimation </TH> 
- <TD> ## Release 
-(MM/DD/YY) </TD> 
+ <TD> <h2>Release</h2> (MM/DD/YY) </TD> 
  <TH> Changelog </TH> 
  
   </TR> 
