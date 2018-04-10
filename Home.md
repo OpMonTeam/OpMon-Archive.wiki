@@ -26,4 +26,4 @@ But we are many other on this project, you can see the full list [here](https://
 
 ## To contribute
 
-You can see all the things to know [here](https://github.com/cyrioncentori/OpMon/wiki/To_contribute)
+You can see all the things to know [here](https://github.com/cyrioncentori/OpMon/wiki/To-contribute)
