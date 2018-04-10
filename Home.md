@@ -10,9 +10,9 @@ Cyrion, OpMon's project creator.<br/>
 If you have any questions, you can ask them on our <a href="https://discord.gg/vBBTQMd">discord server</a>!
 The commonalities and differences with Pokemon are available [here](https://github.com/cyrioncentori/OpMon/wiki/Commonalities-and-differences-with-Pokemon).
 
-# Dev news
+# News for the OpMon contributors and developers
 
-* You can now test the latest game features thanks to [unstable](https://github.com/cyrioncentori/Site-OpMon/tree/master/opmon-unstable) versions! ! _April 10, 2018_
+* _April 10, 2018_ You can now test the latest game features thanks to [unstable](https://github.com/cyrioncentori/Site-OpMon/tree/master/opmon-unstable) versions! ! 
 * The 0.14 version pre_1 is available for beta-testing on discord ! _February 3, 2018_
 
 # Who are you?
