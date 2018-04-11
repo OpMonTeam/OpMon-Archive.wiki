@@ -22,7 +22,14 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------novembre-2016-------">Novembre 2016</a><br/>
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
 <br/>
-<h3>2 - 9 Avril 2018</h3>
+
+### 10 - 15 Avril 2018
+* Nouveau Monthly Report
+* Ajout de nouveaux OpMons dans le wiki
+* Documentation
+* Modifications de descriptions d'OpMons
+
+### 2 - 9 Avril 2018
 <ul><li>Permuttation des fiches des stats des OpMons du dossier Resources vers la documentation</li>
 <li>Reorganisation de toute la documentation (site et wiki)</li>
 <li>Ajout du chargement des ressources des combats dans Initializer</li>
