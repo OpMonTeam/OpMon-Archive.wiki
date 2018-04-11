@@ -14,6 +14,10 @@ _Work in progress !_
 * 9 : [Roileine](https://github.com/cyrioncentori/OpMon/wiki/Roileine)
 * 10 : [Spoilurm](https://github.com/cyrioncentori/OpMon/wiki/Spoilurm)
 * 11 : [Name not defined](https://github.com/cyrioncentori/OpMon/wiki/)
-* 11 : [Name not defined](https://github.com/cyrioncentori/OpMon/wiki/)
+* 12 : [Name not defined](https://github.com/cyrioncentori/OpMon/wiki/)
+* 13 : [Taupypus](https://github.com/cyrioncentori/OpMon/wiki/Taupypus)
+* 14 : [Name not defined](https://github.com/cyrioncentori/OpMon/wiki/)
+* 15 : [Name not defined](https://github.com/cyrioncentori/OpMon/wiki/)
+* 16 : [Name not defined](https://github.com/cyrioncentori/OpMon/wiki/)
 
 _All OPMons have been designed by Navet56, but some have participated in their creations or modifications, these people will be mentioned at the end of the pages this way._
