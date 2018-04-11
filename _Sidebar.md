@@ -11,12 +11,13 @@
   * [To contribute](https://github.com/cyrioncentori/OpMon/wiki/To-contribute)
   * [My way of programming](https://github.com/cyrioncentori/OpMon/wiki/My-way-of-programming)
   * [Releases changelogs](https://github.com/cyrioncentori/OpMon/wiki/Releases)
+
 ## To do
 
   * [Issues](https://github.com/cyrioncentori/OpMon/issues)
   * [Projects](https://github.com/cyrioncentori/OpMon/projects)
   * [ROADMAP](https://github.com/cyrioncentori/OpMon/wiki/ROADMAP)
-  * [To do list](https://github.com/cyrioncentori/OpMon/wiki/TODO)
+  * [TODO List (Game/graphic design)](https://github.com/cyrioncentori/OpMon/wiki/TODO)
 
 # Resources
 
