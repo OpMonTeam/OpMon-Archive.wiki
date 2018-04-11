@@ -17,7 +17,7 @@
   * [Issues](https://github.com/cyrioncentori/OpMon/issues)
   * [Projects](https://github.com/cyrioncentori/OpMon/projects)
   * [ROADMAP](https://github.com/cyrioncentori/OpMon/wiki/ROADMAP)
-  * [TODO List (Game/graphic design)](https://github.com/cyrioncentori/OpMon/wiki/TODO)
+  * [TODO List (Game/graphic design)](https://github.com/cyrioncentori/OpMon/wiki/TODO-(Game-graphic-design))
 
 # Resources
 
