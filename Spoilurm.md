@@ -1,4 +1,4 @@
-## OpMon N°13
+## OpMon N°10
 * Etymology : Spoil + Squirm + Worm
 * French Name : Verpomme, Etymology : Ver + Pomme
 * Description EN : Spoilurm disguise themselves as apples, and wait in trees to eat the (Sautinelles(please fix me!))
