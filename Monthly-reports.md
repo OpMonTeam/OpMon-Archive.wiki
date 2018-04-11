@@ -1,15 +1,24 @@
 This page gathers the monthly reports.
 <br/>
-<h2>[MONTHLY REPORT] from 13th February to 10th March</h2>
+<h2>[MONTHLY REPORT] from 11th March to 11th April</h2>
 <h3>Accomplished work</h3>
-The Alpha 0.14 is out on this month ! <br/>
+I continued to work on the battle, but I don't have much time currently, so the battles are progressing, slowly. Navet56 added some NPCs. A lot of documentation have been done, see it on the website.
+<h3>To do next</h3>
+I will continue working on the battles, the first preview should be out soon. Navet will be adding many OpMons to the repository, and started to list them in the wiki : <a href="https://github.com/cyrioncentori/OpMon/wiki/OpMons-(creatures)">HERE</a>
+<h3>Dev news</h3>
+We are working quite slowly, because we have a lot of work to do, but the situation should be fixed at the end of the month. Also, we will have a break at the end of may.
+
+<h2>[MONTHLY REPORT] from 13th February to 10th March</h2>
+
+<h3>Accomplished work</h3>
+The Alpha 0.14 is out on this month !
 <h3>To do next</h3>
 We work on the battles since the release. There is lot of work to do, GUI for battles, many menu and screens etc<br/>
 <h3>Dev news</h3>
-The website has a big problem : the domain name has expirated, so we have change the domain name to "opmon.ga" provisualy.<br/>
+The website has a big problem : the domain name has expirated, so we have change the domain name to "opmon.ga" provisualy.
 <h2>[MONTHLY REPORT] from 21th December to 12th February</h2>
 <h3>Accomplished work</h3>
-The reorganization is fully completed, a test version is out to find the latest bugs before the release of the 0.14 version around February's end<br/>
+The reorganization is fully completed, a test version is out to find the latest bugs before the release of the 0.14 version around February's end.
 <h3>To do next</h3>
 Correct the latest bugs and release version 0.14, when that's done, we'll start fighting<br/>
 <h3>Dev news</h3>
