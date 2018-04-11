@@ -1,5 +1,6 @@
 ## OpMon N°13
-* Etymology : Nano + Dauphin 
+* Etymology : Taupe + Platypus
+* French Name : Ornitaupe, Etymology : Ornithorynque + Taupe 
 * Description EN : WIP
 * Description FR : Cet OpMon creuse des tunnels à l'aide de sa queue plate, grâce à cela, son espece a developper dans cette queue une grande force.
 * Description FR (around the story end) : Une tradition de ses OpMons est de crever les yeux des petits Ornitaupes à la naissance, pour ne plus être géné par l’entrée de l’eau dans les yeux des enfants. 
@@ -27,7 +28,7 @@
 
 | Taupypus                          |   Name not defined            |      Name not defined         |
 | -------------------------------- | ---------------------------- | ----------------------- |
-| ![Error](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/ornitaupe_face.png) | ![WIP](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/deaulfin_face.png) | ![WIP](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/roileine_face.png) |
+| ![Error](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/ornitaupe_face.png) | ![WIP](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/TODO_face.png) | ![WIP](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/TODO_face.png) |
 
 ### Attacks by levels
 
