@@ -28,6 +28,7 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 * Ajout de nouveaux OpMons dans le wiki
 * Documentation
 * Modifications de descriptions d'OpMons
+* Nouveaux sprites d'OpMons : Sautinelle devant et derrière, Calcinours derrière et d'autres...
 
 ### 2 - 9 Avril 2018
 <ul><li>Permuttation des fiches des stats des OpMons du dossier Resources vers la documentation</li>
