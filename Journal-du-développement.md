@@ -22,7 +22,9 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------novembre-2016-------">Novembre 2016</a><br/>
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
 <br/>
+
 ### 22 Avril 2018
+
 * Il est possible de voir un aperçu de l'interface en combat dans le debug mode en appyant sur B !
 * Mise a jour des stats des OPMons dans le code (Initializer.cpp)
 * Mise a jour de la branche battle (et donc corrections de bugs du au merge)
