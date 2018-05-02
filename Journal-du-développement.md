@@ -2,6 +2,7 @@
 # Journal du développement (FR)
 
 Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout ou modifications sera noté, dans la mesure du possible. Il y a parfois des periodes eclipsées, du fait du manque d'ajouts, ou de travail, ou encore d'oublis. Vous pourrez retrouver un récapitulatif des tous ces ajouts dans les Bilans Mensuels.<br/>
+- <a href="#-------mai-2018-------">Mai 2018</a><br/>
 - <a href="#-------avril-2018-------">Avril 2018</a><br/>
 - <a href="#-------mars-2018-------">Mars 2018</a><br/>
 - <a href="#-------fevrier-2018-------">Fevrier 2018</a><br/>
@@ -23,11 +24,23 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
 <br/>
 
-### 29 Avril 2018
+### 1 - 3 Mai 2018
+
+* Ajout de Silvermoon et Le bordelic dans les credits (ils avaient été oubliés)
+* Ajout du sprite de la boite de choix des attaques
+* Amelioration de la camera, elle est maintenant intelligente
+* Amelioration du code
+* Corrections de bugs
+* Il n'y a dorenavant plus de flash bleu lors d'un TP entre maps
+<h3>-------Mai 2018-------</h3>
+
+### 29 - 30 Avril 2018
 
 * Ajout de l'interface finale des combats 
 * Mise à jour du sprite de Rosarin (de dos)
 * Ajout du curseur dans les combats fonctionnel 
+* Amelioration de la camera, elle bouge uniquement si le PP (personnage principal) est près d'un bord
+* Amelioration du code (notamment les classes d'attaques)
 
 ### 22 - 23 Avril 2018
 
