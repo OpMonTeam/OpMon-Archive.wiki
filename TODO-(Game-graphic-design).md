@@ -10,3 +10,4 @@ We must to do :
 2 opmons in Metal
 2 opmons in Ghost
 1 opmon in Mineral
+* Do the Prof assistant's sprites
