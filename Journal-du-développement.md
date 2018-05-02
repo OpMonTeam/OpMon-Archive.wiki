@@ -32,6 +32,7 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 * Amelioration du code
 * Corrections de bugs
 * Il n'y a dorenavant plus de flash bleu lors d'un TP entre maps
+* Ajout de 2 nouveaux OpMons : (namenotdefined) et (namenotdefined)
 <h3>-------Mai 2018-------</h3>
 
 ### 29 - 30 Avril 2018
