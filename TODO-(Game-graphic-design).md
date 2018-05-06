@@ -4,7 +4,6 @@
 * Create a harmonic graphic design between the interface and the Overworld
 * OpMons :1st_place_medal: 
 We must to do :
-1 opmon in Dragon
 2 opmons in Ground
 2 opmons in Cold
 2 opmons in Metal
