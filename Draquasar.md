@@ -1,13 +1,13 @@
 ## OpMon N°37
 * Etymology : Draco + Quasar
-* French Name : Nébulbe, Etymology : Draco + Quasar
+* French Name : Draquasar, Etymology : Draco + Quasar
 * Description EN : WIP
 * Description FR : WIP
 * Description FR (around the story end) : WIP
 
 * Type ![Magic](https://raw.githubusercontent.com/OpMonTeam/OpMon/battle/data/sprites/battle/types/magic.png) ![Dragon](https://raw.githubusercontent.com/OpMonTeam/OpMon/battle/data/sprites/battle/types/dragon.png)
 ### Sprites
-<--! TODO CHANGE !!!!--!> ![Draquasar front](https://raw.githubusercontent.com/cyrioncentori/OpMon/battle/data/sprites/opmons/37-1.png)![--back sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/37-0.png)
+<!--  TODO CHANGE !!!!--> ![Draquasar front](https://raw.githubusercontent.com/cyrioncentori/OpMon/battle/data/sprites/opmons/37-1.png)![--back sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/37-0.png)
 
 ### Stats
 
