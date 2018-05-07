@@ -1,25 +1,27 @@
 # RELEASES CHANGELOGS
-
-<br/>
-    Java versions :
-<br/>
-
-* Alpha 0.1 (september 2016): Fighting system base creation
-* Alpha 0.2 (october 2016): Add statues and types
-* Alpha 0.3 (october 2016): Update fighting system
-* Alpha 0.4 (november 2016): Add double type gestion
-* Alpha 0.5 (november 2016): Bug fixes
-* Alpha 0.6 (november 2016): Bug fixes
-* Alpha 0.7 (december 2016): Player gestion and items gestion
-
 <br/>
      C++ versions : 
 <br/>
 
-* Alpha 0.8 (february 2017): Switching to GUI and introduction scene + professor dialog 
-* Alpha 0.9 (march 2017): End of the work on the intro scene. Adding a title screen and early of the map (without insides houses)
-* Alpha 0.10 (may 2017): Adding the starter city map, without events, and a "Options" menu
-* Alpha 0.11 (june 2017): Update Options menu (add full screen mode) and add the first event
+* Alpha 0.14 "Helium" (february 2018): Code reorganization, new map system and many improvements and bug fixes
+* Alpha 0.13 "Hydrogen" (october 2017): Add the first NPC (The professor Kiwai) and many code improvements
 * Alpha 0.12 (august 2017): Add many events (Talking, Doors etc..)
-* Alpha 0.13 (october 2017): Add the first NPC (The professor Kiwai) and many code improvements
-* Alpha 0.14 (february 2018): Code reorganization, new map system and many improvements and bug fixes
+* Alpha 0.11 (june 2017): Update Options menu (add full screen mode) and add the first event
+* Alpha 0.10 (may 2017): Adding the starter city map, without events, and a "Options" menu
+* Alpha 0.9 (march 2017): End of the work on the intro scene. Adding a title screen and early of the map (without insides houses)
+* Alpha 0.8 (february 2017): Switching to GUI and introduction scene + professor dialog 
+
+<br/>
+    Java versions (Java versions were just fighting without graphics):
+<br/>
+
+* Alpha 0.7 (december 2016): Player gestion and items gestion
+* Alpha 0.6 (november 2016): Bug fixes
+* Alpha 0.5 (november 2016): Bug fixes
+* Alpha 0.4 (november 2016): Add double type gestion
+* Alpha 0.3 (october 2016): Update fighting system
+* Alpha 0.2 (october 2016): Add statues and types
+* Alpha 0.1 (september 2016): Fighting system base creation
+
+<br/>
+
