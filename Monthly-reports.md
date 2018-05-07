@@ -1,5 +1,13 @@
 This page gathers the monthly reports.
 <br/>
+<h2>[MONTHLY REPORT] from 12th April to 7th May</h2>
+<h3>Accomplished work</h3>
+Work on the battle continue, now the first interface can be showed (In the overworld, in the debug mode (Type the '+' key), type B and the first battle preview will appear). I am currently working on the attacks selection interface. Thanks to BAKfr, the camera have been improved a lot.
+<h3>To do next</h3>
+I hope I will have finished the first battle before the next month, but I won't make promises. After the battle we will have some others things to add to the game, like the volume control, and then we will be able to release the next version.
+<h3>Dev news</h3>
+Nothing particularly new. I just want to recall that we will have a break at the end of the month.
+Thank you for following the OpMon's development! 
 <h2>[MONTHLY REPORT] from 11th March to 11th April</h2>
 <h3>Accomplished work</h3>
 I continued to work on the battle, but I don't have much time currently, so the battles are progressing, slowly. Navet56 added some NPCs. A lot of documentation have been done, see it on the website.
