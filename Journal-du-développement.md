@@ -24,6 +24,13 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
 <br/>
 
+### 4 - 7 Mai 2018
+
+* Ajout de la possiblité de choisir une attaque lors d'un combat OPMon
+* Amélioration de la caméra (Lors d'un TP, la caméra montre moins de cases noires et plus de paysages)
+* Ajout de l'animation de l'attaque charge
+* Amélioration de certains sprites
+
 ### 1 - 3 Mai 2018
 
 * Ajout de Silvermoon et Le bordelic dans les credits (ils avaient été oubliés)
@@ -32,7 +39,7 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 * Amelioration du code
 * Corrections de bugs
 * Il n'y a dorenavant plus de flash bleu lors d'un TP entre maps
-* Ajout de 2 nouveaux OpMons : (namenotdefined) et (namenotdefined)
+* Ajout de 2 nouveaux OpMons : Nébulbe et Draquasar
 <h3>-------Mai 2018-------</h3>
 
 ### 29 - 30 Avril 2018
