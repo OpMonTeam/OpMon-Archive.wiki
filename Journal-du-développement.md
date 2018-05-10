@@ -24,6 +24,13 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
 <br/>
 
+### 8 - 11 Mai 2018
+
+* Ajout de la possibilité d'attaquer (sans animation pour l'instant)
+* Corrections des coordonnées de TP de l'OpCenter
+* Mise à jour du sprite de Cyrion dans l'ecran des Credits
+* Ajout d'une nouvelle animation de la fumée de cheminée (16 framees au lieu de 4 donc plus fluide et de meilleure qualité graphique)
+
 ### 4 - 7 Mai 2018
 
 * Ajout de la possiblité de choisir une attaque lors d'un combat OPMon
