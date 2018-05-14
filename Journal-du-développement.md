@@ -23,8 +23,13 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------novembre-2016-------">Novembre 2016</a><br/>
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
 <br/>
+## 12 - 14 Mai 2018
 
-### 8 - 13 Mai 2018
+* Corrections de bugs lors d'un combat
+* Corrections de mots restés français dans le code
+* Ajout de Asvirius qui a beta testé le jeu et trouvé des bugs
+* Correction d'un bug de calque (lorsqu'on passait devant l'eolienne, un bout était dans le mauvais calque)
+### 8 - 11 Mai 2018
 
 * Ajout de la possibilité d'attaquer (sans animation pour l'instant)
 * Corrections des coordonnées de TP de l'OpCenter
