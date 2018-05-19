@@ -33,6 +33,7 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 * Ajout de Asvirius qui a beta testé le jeu et trouvé des bugs
 * Correction d'un bug de calque (lorsqu'on passait devant l'eolienne, un bout était dans le mauvais calque)
 * Mise a jour de quelques musiques
+* Ajout de 3 nouveaux sprites d'OpMons de dos (Boxali, Fatoro et Gouachtiti)
 
 ### 8 - 11 Mai 2018
 
