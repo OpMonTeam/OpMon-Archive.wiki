@@ -24,7 +24,14 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
 <br/>
 
-### 12 - 20 Mai 2018
+
+### 01 - 04 Juin 2018
+
+* Ajout des dialogues pendant un combat (pas totalement fonctionnel)
+* Ajout du fond pour l'interface du choix des opmons en combat
+* Amélioration de l'interface en combat (infoboxs)
+
+### 12 - 31 Mai 2018
 
 * Ajout des dialogues pendant les combats
 * Correction d'une erreur de compilation (bug Windows)
