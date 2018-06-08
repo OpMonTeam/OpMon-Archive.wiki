@@ -38,6 +38,7 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 * Reformatage du code selon les règles de Clang
 * Correction d'un glitch graphique dans le Labo OpMon de Kiwai
 <h3>-------Juin 2018-------</h3>
+
 ### 12 - 31 Mai 2018
 
 * Ajout des dialogues pendant les combats
