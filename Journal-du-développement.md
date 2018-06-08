@@ -34,6 +34,8 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 * Ajout de la categorie RolePlaying dans le .desktop
 * Suppression de la permission Executer pour le README
 * Correction de details dans certains codes
+* Reformatage du code selon les règles de Clang
+* Correction d'un glitch graphique dans le Labo OpMon de Kiwai
 
 ### 12 - 31 Mai 2018
 
