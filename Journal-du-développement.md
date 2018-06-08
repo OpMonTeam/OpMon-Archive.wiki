@@ -33,6 +33,7 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 * Nouveau contributeur : jubalh !
 * Ajout de la categorie RolePlaying dans le .desktop
 * Suppression de la permission Executer pour le README
+* Correction de details dans certains codes
 
 ### 12 - 31 Mai 2018
 
