@@ -25,11 +25,14 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 <br/>
 
 
-### 01 - 04 Juin 2018
+### 01 - 08 Juin 2018
 
 * Ajout des dialogues pendant un combat (pas totalement fonctionnel)
 * Ajout du fond pour l'interface du choix des opmons en combat
 * Amélioration de l'interface en combat (infoboxs)
+* Nouveau contributeur : jubalh !
+* Ajout de la categorie RolePlaying dans le .desktop
+* Suppression de la permission Executer pour le README
 
 ### 12 - 31 Mai 2018
 
