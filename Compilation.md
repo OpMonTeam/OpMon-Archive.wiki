@@ -16,6 +16,19 @@
 `./opmon` <br/>
 If there is a problem :
 We answer 24 hours a day on this [discord](https://discord.gg/XwyKFzh)
+
+## OpenSUSE Installation
+openSUSE users can add my private repo and install OpMon like this:
+
+`zypper ar -f obs://home:jubalh jubalh
+zypper ref
+zypper in opmon`
+
+The rpms can currently be downloaded here: https://build.opensuse.org/package/binaries/home:jubalh/opmon/openSUSE_Leap_15.0
+
+Here you can see recipe for building the rpm: https://github.com/OpMonTeam/OpMon/blob/master/installers/rpm/opmon.spec
+or [here](https://build.opensuse.org/package/show/home:jubalh/opmon)
+
 ## Mac OS
 #### Please fix me ! (propose us your modifications on the [discord](https://discord.gg/XwyKFzh) )
 * Install [SFML](https://www.sfml-dev.org/download.php) (click on SFML 2.x.x  then on Download in the mac section) and  [CMake](https://www.youtube.com/watch?v=sK4sVg4SRsg) for macOS
