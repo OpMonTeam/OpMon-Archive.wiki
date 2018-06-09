@@ -29,6 +29,7 @@ The rpms can currently be downloaded here: https://build.opensuse.org/package/bi
 
 Here you can see recipe for building the rpm: https://github.com/OpMonTeam/OpMon/blob/master/installers/rpm/opmon.spec
 or [here](https://build.opensuse.org/package/show/home:jubalh/opmon)
+
 _by jubalh_
 
 ## Mac OS
