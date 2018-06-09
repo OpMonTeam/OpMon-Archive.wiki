@@ -25,10 +25,16 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
 <br/>
 
+### 09 - 10 Juin 2018
+
+* Ajout de la traduction allemande du jeu
+* Ajout des infos HP et EXP dans les combats
+* Ajout d'un package OpenSUSE
+* Documentation d'OpMons
 
 ### 01 - 08 Juin 2018
 
-* Ajout des dialogues pendant un combat (pas totalement fonctionnel)
+* Ajout des dialogues pendant un combat
 * Ajout du fond pour l'interface du choix des opmons en combat
 * Amélioration de l'interface en combat (infoboxs)
 * Nouveau contributeur : jubalh !
@@ -37,6 +43,7 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 * Correction de details dans certains codes
 * Reformatage du code selon les règles de Clang
 * Correction d'un glitch graphique dans le Labo OpMon de Kiwai
+
 <h3>-------Juin 2018-------</h3>
 
 ### 12 - 31 Mai 2018
