@@ -28,7 +28,7 @@
 
 | Squind                          |   Name not defined            |      Name not defined         |
 | -------------------------------- | ---------------------------- | ----------------------- |
-| ![Error](https://raw.githubusercontent.com/OpMonTeam/OpMon/master/data/sprites/opmons/18-.png) | ![WIP](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/TODO_face.png) | ![WIP](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/TODO_face.png) |
+| ![Error](https://raw.githubusercontent.com/OpMonTeam/OpMon/master/data/sprites/opmons/18-1.png) | ![WIP]https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/TODO_face.png) | ![WIP](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/TODO_face.png) |
 
 ### Attacks by levels
 
