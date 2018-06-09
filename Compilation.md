@@ -20,9 +20,9 @@ We answer 24 hours a day on this [discord](https://discord.gg/XwyKFzh)
 ## OpenSUSE Installation
 openSUSE users can add my private repo and install OpMon like this:
 
-`zypper ar -f obs://home:jubalh jubalh
-zypper ref
-zypper in opmon`
+`zypper ar -f obs://home:jubalh jubalh`
+`zypper ref`
+`zypper in opmon`
 
 The rpms can currently be downloaded here: https://build.opensuse.org/package/binaries/home:jubalh/opmon/openSUSE_Leap_15.0
 
