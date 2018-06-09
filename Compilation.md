@@ -18,7 +18,8 @@ If there is a problem :
 We answer 24 hours a day on this [discord](https://discord.gg/XwyKFzh)
 
 ## OpenSUSE Installation
-openSUSE users can add my private repo and install OpMon like this:
+
+openSUSE users can add a private repo and install OpMon like this:
 
 `zypper ar -f obs://home:jubalh jubalh` <br/>
 `zypper ref` <br/>
@@ -28,6 +29,7 @@ The rpms can currently be downloaded here: https://build.opensuse.org/package/bi
 
 Here you can see recipe for building the rpm: https://github.com/OpMonTeam/OpMon/blob/master/installers/rpm/opmon.spec
 or [here](https://build.opensuse.org/package/show/home:jubalh/opmon)
+_by jubalh_
 
 ## Mac OS
 #### Please fix me ! (propose us your modifications on the [discord](https://discord.gg/XwyKFzh) )
