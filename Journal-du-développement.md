@@ -25,12 +25,14 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
 <br/>
 
-### 09 - 10 Juin 2018
+### 09 - 14 Juin 2018
 
+* Amélioration du sprite du PNJ "Beta" et ajout de son sprite en combat
 * Ajout de la traduction allemande du jeu
-* Ajout des infos HP et EXP dans les combats
+* Ajout des infos HP dans les combats
 * Ajout d'un package OpenSUSE
 * Documentation d'OpMons
+* Amélioration de certains sprites de PNJs
 
 ### 01 - 08 Juin 2018
 
