@@ -25,7 +25,12 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
 <br/>
 
-### 09 - 14 Juin 2018
+### 16 - 22 juin 2018
+
+* Ajout du curseur dans l'option de son
+* Ajout du sprite de Beta dans Fauxbourg Euvi pour tester facilement les combats
+
+### 09 - 15 Juin 2018
 
 * Amélioration du sprite du PNJ "Beta" et ajout de son sprite en combat
 * Ajout de la traduction allemande du jeu
