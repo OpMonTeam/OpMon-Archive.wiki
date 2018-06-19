@@ -1,6 +1,6 @@
 ## OpMon N°3
 * Etymology : Ninja + Jasmine 
-* Description EN : WIP
+* Description EN : Ninjasmine poisons his opponents quickly using his two poison swords.
 * Description FR : Cet OpMon empoisonne ses adversaires rapidement grâce à ses 2 épées de poisons.
 * Type ![Plante](https://cdn.bulbagarden.net/upload/7/74/GrassIC_Big.png)
 ### Sprites
