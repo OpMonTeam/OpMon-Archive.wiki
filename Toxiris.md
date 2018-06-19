@@ -1,7 +1,7 @@
 ## OpMon N°2
 * Etymology : Toxic + Iris 
-* Description EN : This OpMon is extremely powerful, it violently poisons everything in his way.
-* Description FR : Cet OpMon est extrêmement puissant, il empoisonne de façon violente tout ce qui passe sur son chemin.
+* Description EN : Toxiris is extremely powerful, it violently poisons everything in his way.
+* Description FR : Toxiris est extrêmement puissant, il empoisonne de façon violente tout ce qui passe sur son chemin.
 * Type ![Plante](https://cdn.bulbagarden.net/upload/7/74/GrassIC_Big.png)
 ### Sprites
 ![Rosarin front](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/toxiris_face.png)![Rosarin back](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/toxiris_front.png)
