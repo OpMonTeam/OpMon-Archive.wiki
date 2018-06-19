@@ -1,6 +1,17 @@
 This page gathers the monthly reports.
 <br/>
-<h2>[MONTHLY REPORT] from 12th April to 7th May</h2>
+<h2>[MONTHLY (+half) REPORT] from May 8th to June 19th</h2>
+I'm a little bit late.
+<h3>Accomplished work</h3>
+The battles are now finished... at least the basics. It is just two OpMon, there is no team for now. But the interface is functional. We will create a NPC to make the battle more accessible in the next version.
+The volume control is nearly finished (thanks to Samurai413x, see pull request #50), it just lacks a cursor, but I will add it just after writing this.
+Big thanks to jubalh for adding a German translation to the game, and for having fixed many other little things !
+<h3>To do next</h3>
+Before releasing the 0.15, there is still some little things to do. First, I will clean up the code a little, and I will finish the documentation. Then I will add the battle's NPC, and here we go ! I hope releasing the next version before the next monthly report, but since I'm bad at deadlines, I won't promise anything.
+<h3>Dev news</h3>
+It's summer holidays in France ! We will have more time to work on the project, and that's cool !   <br/>
+Thanks for following OpMon's development !
+<h2>[MONTHLY REPORT] from April 12th to May 7th</h2>
 <h3>Accomplished work</h3>
 Work on the battle continue, now the first interface can be showed (In the overworld, in the debug mode (Type the '+' key), type B and the first battle preview will appear). I am currently working on the attacks selection interface. Thanks to BAKfr, the camera have been improved a lot.
 <h3>To do next</h3>
@@ -8,7 +19,7 @@ I hope I will have finished the first battle before the next month, but I won't 
 <h3>Dev news</h3>
 Nothing particularly new. I just want to recall that we will have a break at the end of the month.
 Thank you for following the OpMon's development! 
-<h2>[MONTHLY REPORT] from 11th March to 11th April</h2>
+<h2>[MONTHLY REPORT] from March 11th to April 11th</h2>
 <h3>Accomplished work</h3>
 I continued to work on the battle, but I don't have much time currently, so the battles are progressing, slowly. Navet56 added some NPCs. A lot of documentation have been done, see it on the website.
 <h3>To do next</h3>
@@ -16,7 +27,7 @@ I will continue working on the battles, the first preview should be out soon. Na
 <h3>Dev news</h3>
 We are working quite slowly, because we have a lot of work to do, but the situation should be fixed at the end of the month. Also, we will have a break at the end of may.
 
-<h2>[MONTHLY REPORT] from 13th February to 10th March</h2>
+<h2>[MONTHLY REPORT] from February 13th to March 10th</h2>
 
 <h3>Accomplished work</h3>
 The Alpha 0.14 is out on this month !
@@ -24,7 +35,7 @@ The Alpha 0.14 is out on this month !
 We work on the battles since the release. There is lot of work to do, GUI for battles, many menu and screens etc<br/>
 <h3>Dev news</h3>
 The website has a big problem : the domain name has expirated, so we have change the domain name to "opmon.ga" provisualy.
-<h2>[MONTHLY REPORT] from 21th December to 12th February</h2>
+<h2>[MONTHLY REPORT] from December 21th to February 12th</h2>
 <h3>Accomplished work</h3>
 The reorganization is fully completed, a test version is out to find the latest bugs before the release of the 0.14 version around February's end.
 <h3>To do next</h3>
@@ -51,7 +62,7 @@ Merci de suivre le jeu OPMon.
 <br/><br/>
 OPMon Team
 
-<h2>[MONTHLY REPORT] from 13th November to 20th December</h2>
+<h2>[MONTHLY REPORT] from November 13th to December 20th</h2>
 Sorry, I'm late!
 <h3>Accomplished work</h3>
 Anyway, there is not a lot to say about this month. I continued working on the code reorganization, I think I will finish it before February, at least I hope. A lot of OpMons have been designed.
@@ -60,7 +71,7 @@ Finish the reorganization. It is the last thing before the release of the alpha 
 <h3>Dev news</h3>
 I, Jlppc, started to slow my work on OpMon to focus my time on my studies. But don't worry, I will never stop the project, and even if it takes 10 years, I will finish it. But don't be surprised if the progress is slower than usual.<br/>
 Happy christmas for everyone who celebrate it, happy new year for the others, and if you don't fit into any of these two categories, I wish you a happy life.
-<h2>[MONTHLY REPORT] from 11th October to 13th November</h2>
+<h2>[MONTHLY REPORT] from October 11th to November 13th</h2>
 During this month, some things happened.
 <h3>Accomplished work</h3>
 I have started to completely reorganized the code. Completely. First, I have started to change some containers, and now I am reorganizing the code, splitting some classes, creating new parts and some others things. <br/>
@@ -70,7 +81,7 @@ As soon as the reorganization is over, I will release the 0.14, "Helium" (I will
 <h3>Dev news</h3>
 We are searching for creative people! In the Discord, you can send OpMons, Items, Attacks or anything you want to us. If you have any ideas, don't hesitate!<br/>
 And as always, thank you for following the OpMon's development.
-<h2>[MONTHLY REPORT] from 10th September to 10th October</h2>
+<h2>[MONTHLY REPORT] from September 10th to October 10th</h2>
 The 0.13 is finally out!
 <h3>Accomplished work</h3>
 During this month, I had some personals problems, which slowed down the development a bit. But now the 0.13 is out, with the NPCs!
@@ -79,7 +90,7 @@ A 0.13.1 is planned, to fix some problems and issues. I have started to work on 
 <b>EDIT 14/10/17</b> : After a discussion with some programmers, they advised me to reorganize my source code, and I will do, so the fight system will be delayed. Sorry for the players (Even if they are not many.)
 <h3>Dev news</h3>
 Thanks to everyone to follow the OpMon Project! Nothing new this month, but since I started working on the fights, the development will be faster and the game fill finally be fun! (Because walking in a little town can be fun, but quickly it became quite boring...).
-<h2>[MONTHLY REPORT] from 8th August to 9th September</h2>
+<h2>[MONTHLY REPORT] from August 8th to September 9th</h2>
 No new versions... Except the 0.12.1s, which is special.
 <h3>Accomplished work</h3>
 During the august month, we have done many things, but we havn't released new versions. We have worked on npcs, and now there is a fully functionnal npc in the map. We are actually working on a new map system to make the program lighter. Speaking of lighter, we have recreated the repository. Now, all the issues and pull requests have gone but the repository have a weight of 180 Mio instead of 500. Much better! I have documented the code too, not entirely, but some things have been done. The documentation have a brand new look! Finally, we have created a discord server! You can join it by clicking on the discord link on the website. The new version 0.12.1s is a special version used to create a version for the new repository, to make the downloads links working. The linux version isn't in the downloads now, but I will add it soon. There is absolutely no changes between the 0.12.1s except the source code packges, because the tag is placed after the 0.12.1.
@@ -88,7 +99,7 @@ The 0.13 should be released soon after the new map system. After, we will be wor
 <h3>Dev news</h3>
 The studies are back for us, and the development is now slower. But we don't stop developping, and we will be working until the end! However, I can tell that in may and june, the developpement will be slower than ever due to exams. But I absolutely don't know how the development will be advanced in may. We will see!<br/>
 Thank you for following the OpMon development!
-<h2>[MONTHLY REPORT] from 30th June to 8th August</h2>
+<h2>[MONTHLY REPORT] from June 30th to August 8th</h2>
 The 0.12 and even the 0.12.1 are out!  <br/>
 Now the monthly reports are only in english.<br/>
 Désormais, les bilans mensuels sont uniquement en anglais. Désolé ;-)
@@ -98,7 +109,7 @@ During the first part of July we have worked on the 0.12, which bring some new f
 The important next feature is THE NPCs! I will work on it during August. This will surely be a lot of work, and I hope I will be able to do this quite quickly.
 <h3>Dev news</h3>
 Like I said in the last monthly report, there was many new things in the first part of July, less in the second part, and now the development is restarting! The development will return to his original rhythm in the end of August, because the studies are back!
-<h2>[MONTHLY REPORT - BILAN MENSUEL] from 30th May to 30th June</h2>
+<h2>[MONTHLY REPORT - BILAN MENSUEL] from May 30th to June 30th</h2>
 [EN] - The 0.11 is out!
 <h3>Accomplished work</h3>
 During this month, we worked on several big new features. The full screen is now fully functional. No in-game menu but I worked on the first event : the sign in the top of Euvi-town (or Fauxbourg Euvi, call it how you want). The houses' interiors is available too, you can enter it by pressing F1 to F6. We worked on the 0.11 all the month.<br/>
@@ -118,7 +129,7 @@ Enfin, le deb d'installation a été amélioré.
 Le prochain mois va surtout être celui des events. Je vais developper des personnages et les portes.
 <h3>Le mot du dev</h3>
 Les deux mois d'été arrivent! Le travail va surement s'accelerer et je ne sais absolument pas ou j'en serai a la fin des vacances. Par contre, ce qui est sur, c'est que je vais moins travailler durant la deuxième moité du juillet, je serai occupé a autre chose.
-<h2>[SPECIAL REPORT - BILAN SPECIAL] 19th June - 19 Juin</h2>
+<h2>[SPECIAL REPORT - BILAN SPECIAL] June 19th - 19 Juin</h2>
 [EN] - From today, the monthly reports will be in english in addition of the french.<br/>
 [FR] - Désormais, les bilans mensuels seront en anglais en plus du français. 
 <h2>[BILAN DE FIN DE MOIS] du 02 au 30 Mai</h2>
