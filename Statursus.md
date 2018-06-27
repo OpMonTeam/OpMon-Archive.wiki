@@ -5,7 +5,7 @@
 * Description FR : Chhhuuut, il ne faut pas le déranger...
 * Type ![Fire](https://cdn.bulbagarden.net/upload/2/26/FireIC_Big.png)
 ### Sprites
-![--Front sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/boudabrun_face.png)![--back sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/statursus_front.png)
+![--Front sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/5-0.png)![--back sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/5-1.png)
 
 ### Stats
 
