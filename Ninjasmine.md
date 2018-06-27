@@ -4,7 +4,7 @@
 * Description FR : Ninjasmine empoisonne ses adversaires rapidement grâce à ses 2 épées de poisons.
 * Type ![Plante](https://cdn.bulbagarden.net/upload/7/74/GrassIC_Big.png)
 ### Sprites
-![Rosarin front](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/ninjasmine_face.png)![--back sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/ninjasmine_front.png)
+![Rosarin front](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/3-0.png)![--back sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/3-1.png)
 
 ### Stats
 
@@ -25,7 +25,7 @@
 
 | Rosarin                          |   Toxiris                    |      Ninjasmine         |
 | -------------------------------- | ---------------------------- | ----------------------- |
-| ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/rosarin_face.png) | ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/toxiris_face.png) | ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/ninjasmine_face.png) |
+| ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/1-1.png) | ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/2-1.png) | ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/3-1.png) |
 
 ### Attacks by levels
 
