@@ -26,7 +26,7 @@
 
 | Furnursus                          |   Statursus                   |      Coildiak         |
 | -------------------------------- | ---------------------------- | ----------------------- |
-| ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/furnursus_face.png) | ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/statursus_face.png) | ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/coaldiak_face.png) |
+| ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/4-1.png) | ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/5-1.png) | ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/6-1.png) |
 
 ### Attacks by levels
 
