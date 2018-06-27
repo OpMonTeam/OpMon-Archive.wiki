@@ -4,7 +4,7 @@
 * Description FR : L'amour de Rosarin est incroyable, il ne demande que de l'affection.
 * Type ![Plante](https://cdn.bulbagarden.net/upload/7/74/GrassIC_Big.png) <!-- https://bulbapedia.bulbagarden.net/wiki/Electric_(type) RESOURCES LINK-->
 ### Sprites
-![Rosarin front](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/rosarin_face.png)![Rosarin back](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/rosarin_front.png)
+![Rosarin front](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/1-0.png)![Rosarin back](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/1-1.png)
 
 ### Stats
 
