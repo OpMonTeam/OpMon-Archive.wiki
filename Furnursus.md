@@ -5,7 +5,7 @@
 * Description FR : Un si gentil ourson tout feu tout flamme.
 * Type ![Fire](https://cdn.bulbagarden.net/upload/2/26/FireIC_Big.png)
 ### Sprites
-![--Front sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/ousirflamme_face.png)![--back sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/ousirflamme_front.png)
+![--Front sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/4-0.png)![--back sprite not available--]https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/4-1.png)
 
 ### Stats
 
@@ -26,7 +26,7 @@
 
 | Furnursus                          |   Statursus                   |      Coaldiak         |
 | -------------------------------- | ---------------------------- | ----------------------- |
-| ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/furnursus_face.png) | ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/statursus_face.png) | ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/coildiak_face.png) |
+| ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/4-1.png) | ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/5-1.png) | ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/6-1.png) |
 
 ### Attacks by levels
 
