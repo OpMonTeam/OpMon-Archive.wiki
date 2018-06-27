@@ -5,7 +5,7 @@
 * Description FR : Un si gentil ourson tout feu tout flamme.
 * Type ![Fire](https://cdn.bulbagarden.net/upload/2/26/FireIC_Big.png)
 ### Sprites
-![--Front sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/4-0.png)![--back sprite not available--]https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/4-1.png)
+![--Front sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/4-0.png)![--back sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/4-1.png)
 
 ### Stats
 
