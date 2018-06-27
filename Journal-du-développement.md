@@ -24,6 +24,7 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------novembre-2016-------">Novembre 2016</a><br/>
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
 <br/>
+
 ### 16 - 28 juin 2018
 
 * Refonte totale du design de Rosarin (qui, entre nous, était franchement laid)
