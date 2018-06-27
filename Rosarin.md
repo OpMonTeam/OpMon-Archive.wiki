@@ -25,7 +25,7 @@
 
 | Rosarin                          |   Toxiris                    |      Ninjasmine         |
 | -------------------------------- | ---------------------------- | ----------------------- |
-| ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/rosarin_face.png) | ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/toxiris_face.png) | ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/ninjasmine_face.png) |
+| ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/1-1.png) | ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/2-1.png) | ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/3-1.png) |
 
 ### Attacks by levels
 
