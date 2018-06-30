@@ -1,5 +1,5 @@
 ## OpMon N°25
-* Etymology : Circe + Elephan
+* Etymology : Circe + Elephant
 * French Name : Circéphant, Etymology : Circé + Éléphant
 * Description EN : WIP
 * Description FR : Circéphant utilise sa queue comme baguette magique, il peut réaliser différents tours sui peuvent être fatale à ses adversaires
