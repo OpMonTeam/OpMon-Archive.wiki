@@ -42,7 +42,19 @@
 <TD> alpha 0.15 </TD> 
  <TD> June/July 2018</TD> 
  <TD> ? </TD> 
- <TD> adding the first opmon fight  </TD>
+ <TD> adding the first OpMon battle  </TD>
+  </TR> 
+ <TR> 
+<TD> alpha 0.15.1 </TD> 
+ <TD> August 2018</TD> 
+ <TD> ? </TD> 
+ <TD> Many code improvements to make the code more "contributor-friendly"  </TD>
+  </TR> 
+ <TR> 
+<TD> alpha 0.16 </TD> 
+ <TD> Winter 2018</TD> 
+ <TD> ? </TD> 
+ <TD> OpMon battle maturation  </TD>
   </TR> 
  <TR> 
  <TD> alpha 0.20 </TD> 
