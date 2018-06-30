@@ -26,9 +26,9 @@
 
 ### Evolution 
 
-| Taupypus                          |   Name not defined            |      Name not defined         |
-| -------------------------------- | ---------------------------- | ----------------------- |
-| ![Error](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/13-1.png) | ![WIP](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/14-1.png) | ![WIP](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/15-1.png) |
+| Taupypus                          |   Name not defined            |
+| -------------------------------- | ---------------------------- |
+| ![Error](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/13-1.png) | ![WIP](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/14-1.png) |
 
 ### Attacks by levels
 
