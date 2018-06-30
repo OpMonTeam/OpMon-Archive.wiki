@@ -28,7 +28,7 @@
 
 | Nebulba                         |   Draquasa            |
 | -------------------------------- | ---------------------------- |
-| ![Error](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/37-1.png) | ![WIP](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/37-1.png)
+| ![Error](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/36-1.png) | ![WIP](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/37-1.png)
 
 ### Attacks by levels
 
