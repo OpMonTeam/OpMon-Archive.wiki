@@ -24,8 +24,13 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------novembre-2016-------">Novembre 2016</a><br/>
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
 <br/>
+### 29 - 30 Juin 2018
 
-### 16 - 28 juin 2018
+* 2 Nouveaux OpMons : Circéphant et Elheka
+* Documentation d'OpMons et MAJ de certaines pages obsolètes
+* Continuation de la suppression des variables globales (voir branche glob_vars)
+
+### 16 - 28 Juin 2018
 
 * Refonte totale du design de Rosarin (qui, entre nous, était franchement laid)
 * Suppression de nombreuses variables globales
