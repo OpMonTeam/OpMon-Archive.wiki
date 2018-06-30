@@ -7,7 +7,7 @@
 
 * Type ![Normal](https://cdn.bulbagarden.net/upload/3/39/NormalIC_Big.png) ![Water](https://cdn.bulbagarden.net/upload/5/56/WaterIC_Big.png)
 ### Sprites
-![Taupypus front](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/ornitaupe_face.png)![--back sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/taupypus_back.png)
+![Taupypus front](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/13-0.png)![--back sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/13-1.png)
 
 ### Stats
 
@@ -28,7 +28,7 @@
 
 | Taupypus                          |   Name not defined            |      Name not defined         |
 | -------------------------------- | ---------------------------- | ----------------------- |
-| ![Error](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/ornitaupe_face.png) | ![WIP](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/TODO_face.png) | ![WIP](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/TODO_face.png) |
+| ![Error](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/13-1.png) | ![WIP](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/14-1.png) | ![WIP](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/15-1.png) |
 
 ### Attacks by levels
 
