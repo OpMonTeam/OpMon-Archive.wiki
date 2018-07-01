@@ -30,6 +30,7 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 * Grosse mise à jour du fond de l'écran titre (avec l'ajout des nouveaux OpMons créer depuis 2 mois + les OpMons améliorés)
 * 2 Nouveaux OpMons : Circéphant et Elheka
 * Documentation d'OpMons et MAJ de certaines pages obsolètes
+* Amélioration des sprites de nombreux OpMons
 * Continuation de la suppression des variables globales (voir branche glob_vars)
 
 ### 16 - 28 Juin 2018
