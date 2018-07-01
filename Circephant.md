@@ -26,9 +26,9 @@
 
 ### Evolution 
 
-| Circephant                       |   Name not defined            |      Name not defined         |
+| Circephant                       |   Elheka            |      Name not defined         |
 | -------------------------------- | ---------------------------- | ----------------------- |
-| ![Error](https://raw.githubusercontent.com/OpMonTeam/OpMon/master/data/sprites/opmons/25-1.png) | ![WIP]https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/TODO_face.png) | ![WIP](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/TODO_face.png) |
+| ![Error](https://raw.githubusercontent.com/OpMonTeam/OpMon/master/data/sprites/opmons/25-1.png) | ![WIP](https://raw.githubusercontent.com/OpMonTeam/OpMon/master/data/sprites/opmons/26-1.png) | ![WIP](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/TODO_face.png) |
 
 ### Attacks by levels
 
