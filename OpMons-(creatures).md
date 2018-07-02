@@ -29,7 +29,7 @@ _Work in progress !_
 * 24 : [Name not defined](https://github.com/cyrioncentori/OpMon/wiki/)
 * 25 : [Circephant](https://github.com/cyrioncentori/OpMon/wiki/Circephant)
 * 26 : [Elheka](https://github.com/cyrioncentori/OpMon/wiki/Elheka)
-* 27 : [Name not defined](https://github.com/cyrioncentori/OpMon/wiki/)
+* 27 : [Ganestar](https://github.com/cyrioncentori/OpMon/wiki/Ganestar)
 * 28 : [Name not defined](https://github.com/cyrioncentori/OpMon/wiki/)
 * 29 : [Name not defined](https://github.com/cyrioncentori/OpMon/wiki/)
 * 30 : [Candurn](https://github.com/cyrioncentori/OpMon/wiki/Candurn)
