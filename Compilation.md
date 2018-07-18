@@ -21,16 +21,16 @@ We answer 24 hours a day on this [discord](https://discord.gg/XwyKFzh)
 
 openSUSE users can add the games repo and install OpMon like this:
 
-`zypper ar -f obs://games games` <br/>
-`zypper ref` <br/>
-`zypper in opmon` <br/>
+   `zypper ar -f obs://games games` <br/>
+   `zypper ref` <br/>
+   `zypper in opmon` <br/>
 
-The rpms can currently be downloaded here: https://build.opensuse.org/package/binaries/games/opmon/openSUSE_Leap_15.0
+   The rpms can currently be downloaded here: https://build.opensuse.org/package/binaries/games/opmon/openSUSE_Leap_15.0
 
-Here you can see recipe for building the rpm: https://github.com/OpMonTeam/OpMon/blob/master/installers/rpm/opmon.spec
-or [here](https://build.opensuse.org/package/show/games/opmon)
+   Here you can see recipe for building the rpm: https://github.com/OpMonTeam/OpMon/blob/master/installers/rpm/opmon.spec
+   or [here](https://build.opensuse.org/package/show/games/opmon)
 
-_by jubalh_
+  _by jubalh_
 
 ## Mac OS
 #### Please fix me ! (propose us your modifications on the [discord](https://discord.gg/XwyKFzh) )
