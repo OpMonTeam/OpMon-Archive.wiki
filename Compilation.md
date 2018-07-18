@@ -3,6 +3,7 @@
 * [With Visual Studio](https://github.com/cyrioncentori/OpMon/wiki/Visual-Studio-Compilation)
 * You do not want to compile ? Versions are compiled every week for you [here](https://github.com/cyrioncentori/Site-OpMon/tree/master/opmon-unstable)
 ## GNU/Linux
+ - ### All GNU/Linux distros
 * Install the dependencies according to your GNU/Linux system, [click here](https://github.com/cyrioncentori/OpMon/wiki/Dependencies) to show the dependencies
 * Download the [OpMon repository](https://github.com/cyrioncentori/OpMon/archive/master.zip)
 * Extract
