@@ -25,6 +25,7 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------novembre-2016-------">Novembre 2016</a><br/>
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
 <br/>
+
 ### 21 - 30 Juillet 2018
 
 * Ajout d'une nouvelle musique pour les combats sauvages et donc l'ancienne musique sera maintenant quand le dresseur s'approche de vous : surprise.ogg
