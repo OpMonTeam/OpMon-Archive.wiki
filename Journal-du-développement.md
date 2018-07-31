@@ -2,6 +2,8 @@
 # Journal du développement (FR)
 
 Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout ou modifications sera noté, dans la mesure du possible. Il y a parfois des periodes eclipsées, du fait du manque d'ajouts, ou de travail, ou encore d'oublis. Vous pourrez retrouver un récapitulatif des tous ces ajouts dans les Bilans Mensuels.<br/>
+
+- <a href="#-------aout-2018-------">Aout 2018</a><br/>
 - <a href="#-------juillet-2018-------">Juillet 2018</a><br/>
 - <a href="#-------juin-2018-------">Juin 2018</a><br/>
 - <a href="#-------mai-2018-------">Mai 2018</a><br/>
@@ -26,11 +28,18 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
 <br/>
 
-### 21 - 30 Juillet 2018
+### 1 - 5 aout 2018
 
-* Ajout d'une nouvelle musique pour les combats sauvages et donc l'ancienne musique sera maintenant quand le dresseur s'approche de vous : surprise.ogg
+*
+<h3>-------Aout 2018-------</h3>
+### 21 - 31 Juillet 2018
+
+* Ajout d'une nouvelle musique pour les combats sauvages et donc l'ancienne musique sera maintenant assignée au moment où le dresseur s'approche de vous : surprise.ogg
 * Indentation
 * Le volume est maintenant enregistré dans le fichier save
+* Nouveau contributeur : torq !
+* Refactorisation  et suppression des warnings à la compilation, par torq
+* Corrections des bugs lié à la branche glob_vars et aux commits de torq
 
 ### 1 - 20 Juillet 2018
 
