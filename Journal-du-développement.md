@@ -30,7 +30,10 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 
 ### 1 - 5 aout 2018
 
-*
+* Ajout de la musique de pré-combat de Skullk
+* Changement de position de Skullk, il est mainetant plus loin sur la Route 14
+* Correction de son nom dans les dialogues
+
 <h3>-------Aout 2018-------</h3>
 
 ### 21 - 31 Juillet 2018
