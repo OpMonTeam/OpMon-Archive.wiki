@@ -1,5 +1,18 @@
 This page gathers the monthly reports.
 <br/>
+
+<h2>[MONTHLY (+other half) REPORT] from June 19th to August 2nd</h2>
+I'm late on purpose.
+<h3>Accomplished work</h3>
+The Trainer Event is finished, and now totally functional ! You can find Beta the NPC on the road 14, go and talk to him to launch a battle.  
+Many global variables have been deleted from the code, making it easier to understand and less heavy in the memory.
+And... except that... not many new things.
+<h3>To do next</h3>
+Only a few steps away from the 0.15 ! The only things left are the cursor for the sound and the music for the battle. Next, I will fix the memory leaks, and release the version. It should be released before mid-August, but if not, it will be released in the first part of September.
+<h3>Dev news</h3>
+I have decided to do a special 0.15.1 version to make the code more contributor-friendly. So the documentation announced by the last monthly report will be in this version, but there will be some other things to. To see what is planned, you can go to the Projects tab.<br/>
+I will take a break from August 18th to September 8th.<br/>
+So, as always, thanks for following the OpMon's development ! See you for the 0.15 !
 <h2>[MONTHLY (+half) REPORT] from May 8th to June 19th</h2>
 I'm a little bit late.
 <h3>Accomplished work</h3>
