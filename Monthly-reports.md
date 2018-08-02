@@ -1,7 +1,7 @@
 This page gathers the monthly reports.
 <br/>
 
-<h2>[MONTHLY (+other half) REPORT] from June 19th to August 2nd</h2>
+<h2>[MONTHLY (+other half) REPORT] from June 20th to August 2nd</h2>
 I'm late on purpose.
 <h3>Accomplished work</h3>
 The Trainer Event is finished, and now totally functional ! You can find Beta the NPC on the road 14, go and talk to him to launch a battle.  
