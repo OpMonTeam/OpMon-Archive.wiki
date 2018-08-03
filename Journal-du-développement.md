@@ -30,6 +30,8 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 
 ### 1 - 5 Aout 2018
 
+* Ajout du PNJ Beta (faisant tester les combats) fonctionnel
+* Corrections de bugs
 * Ajout de la musique de pré-combat de Skullk
 * Changement de position de Skullk, il est mainetant plus loin sur la Route 14
 * Correction de son nom dans les dialogues
