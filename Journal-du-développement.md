@@ -35,6 +35,7 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 * Ajout de la musique de pré-combat de Skullk
 * Changement de position de Skullk, il est mainetant plus loin sur la Route 14
 * Correction de son nom dans les dialogues
+* Amelioration de l'animation de l'éolienne
 
 <h3>-------Aout 2018-------</h3>
 
