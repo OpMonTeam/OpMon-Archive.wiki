@@ -7,7 +7,8 @@
 * Install the dependencies according to your GNU/Linux system, [click here](https://github.com/cyrioncentori/OpMon/wiki/Dependencies) to show the dependencies
 * Download the [OpMon repository](https://github.com/cyrioncentori/OpMon/archive/master.zip)
 * Extract
-* Open a terminal in the `OpMon-master` folder and type :
+* Open a terminal in the `OpMon-master` folder
+* create "bin" folder and in the "bin" folder, create a "Release" folder, and type in a terminal :
 * `./build-and-run.sh`<br/>
  If it doesn't work, type :<br/>
 `cmake .` <br/>
