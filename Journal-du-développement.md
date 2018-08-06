@@ -28,7 +28,16 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
 <br/>
 
-### 1 - 5 Aout 2018
+### 5 - 6 Aout 2018
+
+* Corrections en tout genre en vue de la a0.15
+* Ajout de la musique wildbattle.ogg dans la battle
+* Ajout de sons dans la battle
+* Corrrections de fuites memoires
+* Ameliorations des traductions
+* Passage de version de 0.14 vers 0.15_pre1
+
+### 1 - 4 Aout 2018
 
 * Ajout du PNJ Beta (faisant tester les combats) fonctionnel
 * Corrections de bugs
