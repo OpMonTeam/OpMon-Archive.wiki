@@ -28,6 +28,16 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
 <br/>
 
+### 7 - 13 Aout 2018
+
+* Suppression de vieux code inutilisés
+* Nouveau contributeur : JonnyPtn
+* Ajout de la rétrocompatibilité SFML 2.3
+* Amelioration des infobox des combats
+* Ajout de la config travis
+* Corrections des problemeslors de la compilation
+* Modification d'un packaging Cmake sur macOs
+
 ### 5 - 6 Aout 2018
 
 * Corrections en tout genre en vue de la a0.15
