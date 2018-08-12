@@ -30,7 +30,7 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 
 ### 7 - 13 Aout 2018
 
-* Suppression de vieux code inutilisés
+* Suppression de vieux code inutilisé
 * Nouveau contributeur : JonnyPtn
 * Ajout de la rétrocompatibilité SFML 2.3
 * Amelioration des infobox des combats
