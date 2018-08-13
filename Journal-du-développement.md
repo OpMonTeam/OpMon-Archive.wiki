@@ -28,7 +28,11 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
 <br/>
 
-### 7 - 13 Aout 2018
+### 13 Aout 2018
+
+* Correction d'un bug Windows qui décale le personnage de quelques frames à chaques collisions
+* Sortie de la version Alpha 0.15 qui a pour principale nouveauté l'ajout de la possibilité de lancer un combat OpMon contre un dresseur : Beta.
+### 7 - 12 Aout 2018
 
 * Suppression de vieux code inutilisé
 * Nouveau contributeur : JonnyPtn
