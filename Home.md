@@ -16,7 +16,7 @@ The commonalities and differences with Pokemon are available [here](https://gith
 * _February 3, 2018_ : The 0.14 version pre_1 is available for beta-testing on discord ! 
 
 ## Who are you ?
-On this project, we are three principal creators :
+On this project, we are two principal creators :
 
 * Cyrion, the creator of the project, programmer, game designer, and many other things
 * Navet56, the graphic designer, who have help the project since his beginning
