@@ -28,6 +28,11 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
 <br/>
 
+### 14 - 22 Aout 2018
+
+* Sur macOS, création d'un bundle d'application au lieu de l'exécutable
+* Ajout des sprites de la gamine
+
 ### 13 Aout 2018
 
 * Correction d'un bug Windows qui décale le personnage de quelques frames à chaques collisions
