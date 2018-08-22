@@ -89,7 +89,7 @@
   </TR> 
  <TR> 
 <TD> alpha 0.15 </TD> 
- <TD> ReleaseD</TD> 
+ <TD> Released</TD> 
  <TD> 08/13/18</TD> 
  <TD> Adding the first OpMon battle  </TD>
   </TR> 
