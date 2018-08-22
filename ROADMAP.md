@@ -72,13 +72,13 @@
 <TR> 
  <TD> alpha 0.12.1 </TD> 
  <TD> Released</TD> 
- <TD> 07/18/17 </TD> 
+ <TD> 07/30/17 </TD> 
  <TD> Optimisation and code & graphics improvements</TD>
   </TR>
 <TR> 
  <TD> alpha 0.13 </TD> 
  <TD> Released</TD> 
- <TD> 11/26/16 </TD> 
+ <TD> 11/26/17 </TD> 
  <TD> Add NPCs and many code improvements. </TD>
   </TR>
 <TR> 
