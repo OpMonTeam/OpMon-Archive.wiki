@@ -160,3 +160,6 @@
 <TD>Full game</TD>
 </TR>
 </TABLE> 
+
+# Timeline :
+![Timeline](https://zupimages.net/up/18/34/d83q.png)
