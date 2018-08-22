@@ -9,18 +9,6 @@
  
   </TR>
 <TR> 
- <TD> alpha 0.7 </TD> 
- <TD> Released</TD> 
- <TD> 11/26/16 </TD> 
- <TD> Bug fixes and player gestion </TD>
-  </TR>
-<TR> 
- <TD> alpha 0.7 </TD> 
- <TD> Released</TD> 
- <TD> 11/26/16 </TD> 
- <TD> Bug fixes and player gestion </TD>
-  </TR>
-<TR> 
  <TD> alpha 0.4 </TD> 
  <TD> Released</TD> 
  <TD> 10/20/16 </TD> 
@@ -43,6 +31,13 @@
  <TD> Released</TD> 
  <TD> 11/26/16 </TD> 
  <TD> Bug fixes and player gestion </TD>
+  </TR> 
+  <TR> 
+<TR> 
+ <TD> alpha 0.7.1 </TD> 
+ <TD> Released</TD> 
+ <TD> 01/27/17 </TD> 
+ <TD> Bug fixes </TD>
   </TR> 
   <TR> 
  <TD> alpha 0.8 </TD> 
@@ -73,6 +68,12 @@
  <TD> Released</TD> 
  <TD> 07/18/17 </TD> 
  <TD> New events, animations (wind turbine, chimney smoke) and code improvements </TD>
+  </TR>
+<TR> 
+ <TD> alpha 0.12.1 </TD> 
+ <TD> Released</TD> 
+ <TD> 07/18/17 </TD> 
+ <TD> Optimisation and code & graphics improvements</TD>
   </TR>
 <TR> 
  <TD> alpha 0.13 </TD> 
