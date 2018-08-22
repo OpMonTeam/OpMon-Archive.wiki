@@ -7,6 +7,36 @@
  <TD> <h4>Release</h4> (MM/DD/YY) </TD> 
  <TH> Changelog </TH> 
  
+  </TR>
+<TR> 
+ <TD> alpha 0.7 </TD> 
+ <TD> Released</TD> 
+ <TD> 11/26/16 </TD> 
+ <TD> Bug fixes and player gestion </TD>
+  </TR>
+<TR> 
+ <TD> alpha 0.7 </TD> 
+ <TD> Released</TD> 
+ <TD> 11/26/16 </TD> 
+ <TD> Bug fixes and player gestion </TD>
+  </TR>
+<TR> 
+ <TD> alpha 0.4 </TD> 
+ <TD> Released</TD> 
+ <TD> 10/20/16 </TD> 
+ <TD> Fonctionnal text battle</TD>
+  </TR>
+<TR> 
+ <TD> alpha 0.5 </TD> 
+ <TD> Released</TD> 
+ <TD> 11/05/16 </TD> 
+ <TD> Exp, EV & items gestion</TD>
+  </TR>
+<TR> 
+ <TD> alpha 0.6 </TD> 
+ <TD> Released</TD> 
+ <TD> 11/09/16 </TD> 
+ <TD> Pokemon code generator </TD>
   </TR> 
 <TR> 
  <TD> alpha 0.7 </TD> 
@@ -32,6 +62,24 @@
  <TD> 05/30/17 </TD> 
  <TD>Adding the starter city map, without events, and a "Options" menu</TD>
   </TR> 
+<TR> 
+ <TD> alpha 0.11 </TD> 
+ <TD> Released</TD> 
+ <TD> 07/04/17 </TD> 
+ <TD> Full screen mode, first event and buildings interior </TD>
+  </TR>
+<TR> 
+ <TD> alpha 0.12 </TD> 
+ <TD> Released</TD> 
+ <TD> 07/18/17 </TD> 
+ <TD> New events, animations (wind turbine, chimney smoke) and code improvements </TD>
+  </TR>
+<TR> 
+ <TD> alpha 0.13 </TD> 
+ <TD> Released</TD> 
+ <TD> 11/26/16 </TD> 
+ <TD> Add NPCs and many code improvements. </TD>
+  </TR>
 <TR> 
  <TD> alpha 0.14 </TD> 
  <TD> Released</TD> 
