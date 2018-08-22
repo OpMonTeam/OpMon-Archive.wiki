@@ -32,6 +32,7 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 
 * Sur macOS, création d'un bundle d'application au lieu de l'exécutable
 * Ajout des sprites de la gamine
+* Amélioration des liens de téléchargements sur le site
 
 ### 13 Aout 2018
 
