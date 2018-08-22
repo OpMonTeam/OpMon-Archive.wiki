@@ -40,25 +40,25 @@
   </TR> 
  <TR> 
 <TD> alpha 0.15 </TD> 
- <TD> June/July 2018</TD> 
- <TD> ? </TD> 
- <TD> adding the first OpMon battle  </TD>
+ <TD> Release</TD> 
+ <TD> 08/13/18</TD> 
+ <TD> Adding the first OpMon battle  </TD>
   </TR> 
  <TR> 
 <TD> alpha 0.15.1 </TD> 
- <TD> August 2018</TD> 
+ <TD> October/November 2018</TD> 
  <TD> ? </TD> 
  <TD> Many code improvements to make the code more "contributor-friendly"  </TD>
   </TR> 
  <TR> 
 <TD> alpha 0.16 </TD> 
- <TD> Winter 2018</TD> 
+ <TD> Spring 2019</TD> 
  <TD> ? </TD> 
  <TD> OpMon battle maturation  </TD>
   </TR> 
  <TR> 
  <TD> alpha 0.20 </TD> 
- <TD> 2018 ~ 2019</TD> 
+ <TD> 2019 </TD> 
  <TD> ? </TD> 
  <TD> End of the work of the starting city, with events. Adding the beginning of the scenario and the road 14</TD>
   </TR> 
