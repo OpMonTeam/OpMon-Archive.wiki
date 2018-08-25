@@ -28,8 +28,9 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
 <br/>
 
-### 14 - 22 Aout 2018
+### 14 - 26 Aout 2018
 
+* Correction du script d'installation Debian 0.15 : `source.sh`
 * Sur macOS, création d'un bundle d'application au lieu de l'exécutable
 * Ajout des sprites de la gamine
 * Amélioration des liens de téléchargements sur le site
