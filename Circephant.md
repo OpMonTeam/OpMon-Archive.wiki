@@ -2,7 +2,7 @@
 * Etymology : Circe + Elephant
 * French Name : Circéphant, Etymology : Circé + Éléphant
 * Description EN : WIP
-* Description FR : Circéphant utilise sa queue comme baguette magique, il peut réaliser différents tours dont certains peuvent être fatale à ses adversaires
+* Description FR : Circéphant utilise sa queue comme baguette magique, il peut réaliser différents tours dont certains peuvent être fatales à ses adversaires.
 * Description FR (around the story end) : Un des ses sorts est de détruire tout dresseur voulant le mettre dans une OpBox.
 
 * Type ![MAGIC](https://raw.githubusercontent.com/OpMonTeam/OpMon/master/data/sprites/battle/types/MAGIC.png) 
