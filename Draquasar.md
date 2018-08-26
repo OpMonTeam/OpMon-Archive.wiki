@@ -5,9 +5,8 @@
 * Description FR : Il communique avec les planêtes, même venant d'autres systèmes.
 * Description FR (around the story end) : WIP
 
-* Type ![Magic](https://raw.githubusercontent.com/OpMonTeam/OpMon/battle/data/sprites/battle/types/magic.png) ![Dragon](https://raw.githubusercontent.com/OpMonTeam/OpMon/battle/data/sprites/battle/types/dragon.png)
+* Type ![Magic](https://raw.githubusercontent.com/OpMonTeam/OpMon/master/data/sprites/battle/types/MAGIC.png) ![Dragon](https://raw.githubusercontent.com/OpMonTeam/OpMon/master/data/sprites/battle/types/DRAGON.png)
 ### Sprites
-<!--  TODO CHANGE !!!!--> 
 ![Draquasar front](https://raw.githubusercontent.com/OpMonTeam/OpMon/master/data/sprites/opmons/37-1.png)
 ![--back sprite not available--](https://raw.githubusercontent.com/OpMonTeam/OpMon/master/data/sprites/opmons/37-0.png)
 
