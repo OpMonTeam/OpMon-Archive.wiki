@@ -14,7 +14,7 @@
 
 | Standard                         |   For this OpMon             |
 | -------------------------------- | ---------------------------- |
-| Height and weight                |   2.07m and 18.04 kg            |
+| Height and weight                |   2.07m and 180.4 kg            |
 | EVs                              |   3 * ATKSPE                 |
 | XP                               | 118, 1250000 at the 100th level |
 | Catch rate                       | 2                           |
