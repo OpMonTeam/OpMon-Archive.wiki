@@ -5,7 +5,7 @@
 * Description FR : Son comble c'est que c'est un éléphant qui sait voler grâce au pouvoir de sa queue.
 * Description FR (around the story end) : WIP
 
-* Type ![MAGIC](https://raw.githubusercontent.com/OpMonTeam/OpMon/master/data/sprites/battle/types/MAGIC.png) ![GROUND](https://raw.githubusercontent.com/OpMonTeam/OpMon/master/data/sprites/battle/types/GROUND.png) 
+* Type ![MAGIC](https://raw.githubusercontent.com/OpMonTeam/OpMon/master/data/sprites/battle/types/MAGIC.png) ![SKY](https://raw.githubusercontent.com/OpMonTeam/OpMon/master/data/sprites/battle/types/SKY.png) 
 ### Sprites
 ![front](https://raw.githubusercontent.com/OpMonTeam/OpMon/master/data/sprites/opmons/26-1.png)![--back sprite not available--](https://raw.githubusercontent.com/OpMonTeam/OpMon/master/data/sprites/opmons/26-0.png)
 
