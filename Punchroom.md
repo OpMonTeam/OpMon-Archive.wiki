@@ -2,7 +2,7 @@
 * Etymology : Punch + Mushroom
 * French Name : Champoing, Etymologie : Champignon + Poing + Shampoing
 * Description EN : WIP
-* Description FR : WIP
+* Description FR : Champoing est très fort pour envoyer des patates, moins pour se déplacer...
 * Description FR (around the story end) : WIP
 
 * Type ![FIGHT](https://raw.githubusercontent.com/OpMonTeam/OpMon/master/data/sprites/battle/types/FIGHT.png) 
