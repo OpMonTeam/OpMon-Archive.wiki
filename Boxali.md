@@ -4,10 +4,10 @@
 * Description FR : Boxali peut utiliser sa cape bleue pour planer quelques secondes au dessus du sol et pouvoir faire des figures et des coups aériens.
 * Description FR (around the story end) : WIP
 
-* Type ![Magic](https://raw.githubusercontent.com/OpMonTeam/OpMon/master/data/sprites/battle/types/MAGIC.png) ![Dragon](https://raw.githubusercontent.com/OpMonTeam/OpMon/master/data/sprites/battle/types/DRAGON.png)
+* Type ![FIGHT](https://raw.githubusercontent.com/OpMonTeam/OpMon/master/data/sprites/battle/types/FIGHT.png) 
 ### Sprites
-![Draquasar front](https://raw.githubusercontent.com/OpMonTeam/OpMon/master/data/sprites/opmons/37-1.png)
-![--back sprite not available--](https://raw.githubusercontent.com/OpMonTeam/OpMon/master/data/sprites/opmons/37-0.png)
+![Boxali front](https://raw.githubusercontent.com/OpMonTeam/OpMon/master/data/sprites/opmons/35-1.png)
+![--back sprite not available--](https://raw.githubusercontent.com/OpMonTeam/OpMon/master/data/sprites/opmons/35-0.png)
 
 ### Stats
 
