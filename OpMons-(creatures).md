@@ -36,7 +36,7 @@ _Work in progress !_
 * 31 : [Ricepirit](https://github.com/cyrioncentori/OpMon/wiki/Ricepirit)
 * 32 : [Dragonbowlofrice](https://github.com/cyrioncentori/OpMon/wiki/Dragonbowlofrice)
 * 33 : [Kameosan](https://github.com/cyrioncentori/OpMon/wiki/Kameosan)
-* 34 : [Name not defined](https://github.com/cyrioncentori/OpMon/wiki/)
+* 34 : [Punchroom](https://github.com/cyrioncentori/OpMon/wiki/Punchroom)
 * 35 : [Boxali](https://github.com/cyrioncentori/OpMon/wiki/Boxali)
 * 36 : [Nebulbla](https://github.com/cyrioncentori/OpMon/wiki/Nebulba)
 * 37 : [Draquasar](https://github.com/cyrioncentori/OpMon/wiki/Draquasar)
