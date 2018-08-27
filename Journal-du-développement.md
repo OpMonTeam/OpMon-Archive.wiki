@@ -28,8 +28,10 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
 <br/>
 
-### 14 - 26 Aout 2018
+### 14 - 27 Aout 2018
 
+* Documentation d'OpMons
+* Ajout d'un nouveau OPMon : Champoing, la pré évolution de Boxali
 * Grosse mise à jour des statistiques des OpMons (ajout des nouveaux OpMons, corrections d'erreurs de code etc)
 * Correction du script d'installation Debian 0.15 : `source.sh`
 * Sur macOS, création d'un bundle d'application au lieu de l'exécutable
