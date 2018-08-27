@@ -23,7 +23,7 @@
 
 ### Evolution 
 
-   - Legendary OpMon -
+* - Legendary OpMon -
 
 ### Attacks by levels
 
