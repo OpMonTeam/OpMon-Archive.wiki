@@ -23,9 +23,7 @@
 
 ### Evolution 
 
-| Rosarin                          |   Toxiris                    |      Ninjasmine         |
-| -------------------------------- | ---------------------------- | ----------------------- |
-| ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/1-1.png) | ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/2-1.png) | ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/3-1.png) |
+- Legendary OpMon -
 
 ### Attacks by levels
 
