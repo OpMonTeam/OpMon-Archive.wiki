@@ -1,6 +1,9 @@
 This page gathers the monthly reports.
 <br/>
 
+<h2>[EMPTY MONTHLY REPORT] from August 2nd to September 10th</h2>
+Well... The 0.15 is released, see the new features in the releases. And except this... I've taken a break from OpMon for three weeks, and navet has taken a break too. So, nothing to really report this month.<br/>
+Anyway, thank you for following the OpMon's development, even during breaks !
 <h2>[MONTHLY (+other half) REPORT] from June 20th to August 2nd</h2>
 I'm late on purpose.
 <h3>Accomplished work</h3>
