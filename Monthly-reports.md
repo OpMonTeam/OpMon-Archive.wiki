@@ -3,7 +3,7 @@ This page gathers the monthly reports.
 
 <h2>[MONTHLY REPORT] from August 2nd to September 10th</h2>
 <h3>Accomplished work</h3>
-Well... The 0.15 is released, see the new features in the releases. I've taken a break from OpMon for three weeks, and Navet56 has taken a little break too. But he has documented some OpMons, and created new NPC sprites that will be implemented soon. So, nothing to really report this month.
+Well... The 0.15 is released, see the new features in the releases. I've taken a break from OpMon for three weeks, and Navet56 has taken a little break too. But he has documented some OpMons, and created new NPC sprites that will be implemented soon. Otherwise, nothing to really report this month.
 <h3>To do next</h3>
 We're going to start the code cleanup and documentation work, according to ROADMAP, this version will be called 0.15.1, it will also fix 0.15 bugs. And at the same time, on the master branch, work on version 0.16 will start slowly.
 <br/>
