@@ -30,8 +30,9 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
 <br/>
 
-### 1 - 12 Septembre 2018
+### 1 - 20 Septembre 2018
 
+* Traduction de code
 * Ajout des sprites de l'assistante du Professeur Kiwaï : Joan
 * Commentaire de plusieurs lignes de code
 * Correction d'un bug dans la documentation du code
