@@ -32,6 +32,7 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 
 ### 1 - 20 Septembre 2018
 
+* Ajout du sprite de dos de Cirecephant et amélioration des sprites de Circephant
 * Traduction de code
 * Ajout des sprites de l'assistante du Professeur Kiwaï : Joan
 * Commentaire de plusieurs lignes de code
