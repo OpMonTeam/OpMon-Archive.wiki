@@ -18,8 +18,8 @@ The commonalities and differences with Pokemon are available [here](https://gith
 ## Who are you ?
 On this project, we are two principal creators :
 
-* Cyrion, the creator of the project, programmer, game designer, and many other things
-* Navet56, the graphic designer, who have help the project since his beginning
+* Cyrion, the creator of the project, programmer, main maintener, and many other things
+* Navet56, the game and graphic designer, who have help the project since his beginning
 
 But we are many other on this project, you can see the full list [here](https://github.com/cyrioncentori/OpMon/blob/master/Credits.md). If you participate to the project, your name will be added here if you want!
 
