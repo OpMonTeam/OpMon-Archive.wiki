@@ -24,7 +24,7 @@ On this project, we are two principal creators :
 But we are many other on this project, you can see the full list [here](https://github.com/cyrioncentori/OpMon/blob/master/Credits.md). If you participate to the project, your name will be added here if you want!
 
 Old creator:
-* Aerzia, an big contributor who has quit the project
+* Aerzia, a big contributor who has quit the project
 
 ## To contribute
 
