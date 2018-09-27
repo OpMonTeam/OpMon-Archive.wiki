@@ -30,14 +30,15 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
 <br/>
 
-### 28 - 30 Septembre 2018
+### 20 - 30 Septembre 2018
 
 * Nouveau contributeur : Cheesecake !
 * Ajout du sprite de dos de Elheka
-
-### 1 - 27 Septembre 2018
-
 * Ajout du sprite de dos de Cirecephant et amélioration des sprites de Circephant
+* Mise à jour des sprites des types
+
+### 1 - 20 Septembre 2018
+
 * Traduction de code
 * Ajout des sprites de l'assistante du Professeur Kiwaï : Joan
 * Commentaire de plusieurs lignes de code
