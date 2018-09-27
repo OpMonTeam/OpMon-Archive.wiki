@@ -36,6 +36,7 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 * Ajout du sprite de dos de Elheka
 * Ajout du sprite de dos de Cirecephant et amélioration des sprites de Circephant
 * Mise à jour des sprites des types
+* Commentaire de code
 
 ### 1 - 20 Septembre 2018
 
