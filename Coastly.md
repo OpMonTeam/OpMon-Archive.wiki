@@ -1,4 +1,4 @@
-## OpMon N°38
+## OpMon N°39
 * Etymology : Coat + Ghostly
 * French Name : Mantôme, Etymology : Manteau + Fantôme
 * Description EN : WIP
@@ -7,7 +7,7 @@
 
 * Type ![Ghost](https://raw.githubusercontent.com/OpMonTeam/OpMon/master/data/sprites/battle/types/GHOST.png)
 ### Sprites
-![Coastly front](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/38-0.png)![--back sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/38-1.png)
+![Coastly front](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/39-0.png)![--back sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/39-1.png)
 
 ### Stats
 
@@ -26,9 +26,9 @@
 
 ### Evolution 
 
-| Taupypus                          |   Name not defined            |
+| Coastly                          |   Name not defined            |
 | -------------------------------- | ---------------------------- |
-| ![Error](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/38-1.png) | ![WIP](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/39-1.png) | ![WIP](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/40-1.png) |
+| ![Error](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/39-1.png) | ![WIP](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/40-1.png) | ![WIP](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/41-1.png) |
 
 ### Attacks by levels
 
