@@ -6,6 +6,6 @@
 * We must to do :
   - 1 opmons in Ground
   - 2 opmons in Cold
-  - 2 opmons in Metal
+  - 2 opmons in Metal (Metal spider by KuroK3NCHI)
   - 2 opmons in Ghost (WIP by Cheesecake)
   - 1 opmon in Mineral
