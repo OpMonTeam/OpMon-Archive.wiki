@@ -4,7 +4,7 @@
 * Description FR : Toxiris est extrêmement puissant, il empoisonne de façon violente tout ce qui passe sur son chemin.
 * Type ![Plante](https://cdn.bulbagarden.net/upload/7/74/GrassIC_Big.png)
 ### Sprites
-![Rosarin front](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/2-0.png)![Rosarin back](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/2-1.png)
+![Rosarin front](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/2-1.png)![Rosarin back](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/2-0.png)
 
 ### Stats
 
