@@ -1,7 +1,7 @@
 ## OpMon N°39
 * Etymology : Coat + Ghostly
 * French Name : Mantôme, Etymology : Manteau + Fantôme
-* Description EN : WIP
+* Description EN : Nobody knows the origin of this spirit nor the origin of the coat he wears. His face is full of sorrow.
 * Description FR : Personne ne connaît l'origine de cet esprit ou du manteau qu'il porte. Son vivage est emplit de tristesse.
 * Description FR (around the story end) : WIP 
 
