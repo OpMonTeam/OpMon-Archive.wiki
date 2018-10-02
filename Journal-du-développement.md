@@ -4,6 +4,7 @@
 Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout ou modifications sera noté, dans la mesure du possible. Il y a parfois des periodes eclipsées, du fait du manque d'ajouts, ou de travail, ou encore d'oublis. Vous pourrez retrouver un récapitulatif des tous ces ajouts dans les Bilans Mensuels.<br/>
 
 
+- <a href="#-------octobre-2018-------">Octobre 2018</a><br/>
 - <a href="#-------septembre-2018-------">Septembre 2018</a><br/>
 - <a href="#-------aout-2018-------">Aout 2018</a><br/>
 - <a href="#-------juillet-2018-------">Juillet 2018</a><br/>
@@ -29,6 +30,13 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------novembre-2016-------">Novembre 2016</a><br/>
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
 <br/>
+
+### 1 - 2 Octobre 2018
+
+* Ajout de Coaslty (Mantôme) par Cheescake
+* Correction des sprites de Ornitaupe
+
+<h3>-------Octobre 2018-------</h3>
 
 ### 20 - 30 Septembre 2018
 
