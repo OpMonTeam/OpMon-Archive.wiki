@@ -4,7 +4,7 @@
 * Description FR : Ninjasmine empoisonne ses adversaires rapidement grâce à ses 2 épées de poisons.
 * Type ![Plante](https://cdn.bulbagarden.net/upload/7/74/GrassIC_Big.png)
 ### Sprites
-![Rosarin front](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/3-0.png)![--back sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/3-1.png)
+![Rosarin front](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/3-1.png)![--back sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/3-0.png)
 
 ### Stats
 
