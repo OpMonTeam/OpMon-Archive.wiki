@@ -7,7 +7,7 @@
 
 * Type ![Ghost](https://raw.githubusercontent.com/OpMonTeam/OpMon/master/data/sprites/battle/types/GHOST.png)
 ### Sprites
-![Coastly front](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/39-0.png)![--back sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/39-1.png)
+![Coastly front](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/39-1.png)![--back sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/39-0.png)
 
 ### Stats
 
