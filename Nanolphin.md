@@ -4,7 +4,7 @@
 * Description FR : Il adore nager en compagnie d'autres Nanolphins.
 * Type ![Water](https://cdn.bulbagarden.net/upload/5/56/WaterIC_Big.png)
 ### Sprites
-![Rosarin front](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/7-0.png)![--back sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/7-1.png)
+![Rosarin front](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/7-1.png)![--back sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/7-0.png)
 
 ### Stats
 
