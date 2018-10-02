@@ -7,7 +7,7 @@
 
 * Type ![Normal](https://cdn.bulbagarden.net/upload/3/39/NormalIC_Big.png) ![Water](https://cdn.bulbagarden.net/upload/5/56/WaterIC_Big.png)
 ### Sprites
-![Taupypus front](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/13-0.png)![--back sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/13-1.png)
+![Taupypus front](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/13-1.png)![--back sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/13-0.png)
 
 ### Stats
 
