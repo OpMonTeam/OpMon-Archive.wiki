@@ -40,7 +40,7 @@ _Work in progress !_
 * 35 : [Boxali](https://github.com/cyrioncentori/OpMon/wiki/Boxali)
 * 36 : [Nebulbla](https://github.com/cyrioncentori/OpMon/wiki/Nebulba)
 * 37 : [Draquasar](https://github.com/cyrioncentori/OpMon/wiki/Draquasar)
-* 38 : [Name not defined](https://github.com/cyrioncentori/OpMon/wiki/)
+* 38 : [Name not defined](https://github.com/cyrioncentori/OpMon/wiki/Coastly)
 * 39 : [Name not defined](https://github.com/cyrioncentori/OpMon/wiki/)
 * 40 : [Name not defined](https://github.com/cyrioncentori/OpMon/wiki/)
 * 41 : [Name not defined](https://github.com/cyrioncentori/OpMon/wiki/)
