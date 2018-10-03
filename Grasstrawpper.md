@@ -6,7 +6,7 @@
 
 * Type ![Bug](https://cdn.bulbagarden.net/upload/c/c8/BugIC_Big.png)
 ### Sprites
-![--Sautinelle front--](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/15-1.png)![--back sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/NPCs/OpMons/15-0.png)
+![--Sautinelle front--](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/15-1.png)![--back sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/15-0.png)
 
 ### Stats
 
