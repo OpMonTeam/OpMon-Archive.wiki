@@ -4,7 +4,7 @@
 * Description FR : Cet OpMon oublié au fil du temps est, à lui seul, à l'origine de la disparition d'une ancienne génération de monstres combattants.
 * Type ![BURNING](https://raw.githubusercontent.com/OpMonTeam/OpMon/master/data/sprites/battle/types/BURNING.png) ![MINERAL](https://raw.githubusercontent.com/OpMonTeam/OpMon/master/data/sprites/battle/types/MINERAL.png)
 ### Sprites
-![Magmortis front](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/46-0.png)![Magmortis back](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/46-1.png)
+![Magmortis front](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/46-1.png)![Magmortis back](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/46-0.png)
 
 ### Stats
 
