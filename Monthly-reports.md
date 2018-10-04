@@ -1,6 +1,14 @@
 This page gathers the monthly reports.
 <br/>
 
+<h2>[MONTHLY REPORT] from September 11th to October 4th</h2>
+<h3>Accomplished work</h3>
+Ok, here we are again. In the code, I have started to reread and comment the code to help the contributors. This is what have been planned for the 0.15.1. Navet is working on the OpMon's sprites for now.
+<h3>To do next</h3>
+We will continue to do what we are doing now until we finish, so no big things planned for now. One thing, however : we are starting to study XML to put the resources in this format. We will do this in the 0.16.
+<h3>Dev news</h3>
+Some people may have noticed, we work less this year. It's normal, we have more and more work to do in our studies. So, the development rythm is slower, but don't worry, we are fine !<br/>
+Thanks for following OpMon's development, even if it's slower !
 <h2>[MONTHLY REPORT] from August 2nd to September 10th</h2>
 <h3>Accomplished work</h3>
 Well... The 0.15 is released, see the new features in the releases. I've taken a break from OpMon for three weeks, and Navet56 has taken a little break too. But he has documented some OpMons, and created new NPC sprites that will be implemented soon. Otherwise, nothing to really report this month.
