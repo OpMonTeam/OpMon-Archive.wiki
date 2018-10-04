@@ -31,11 +31,13 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
 <br/>
 
-### 1 - 3 Octobre 2018
+### 1 - 5 Octobre 2018
 
 * Ajout de Cheesecake dans les credits
 * Ajout de Coaslty (Mantôme) par Cheescake
 * Correction des sprites de Ornitaupe
+* Commentaire de code
+* Refactorisation dans Event.cpp
 
 <h3>-------Octobre 2018-------</h3>
 
