@@ -3,7 +3,7 @@ This page gathers the monthly reports.
 
 <h2>[MONTHLY REPORT] from September 11th to October 4th</h2>
 <h3>Accomplished work</h3>
-Ok, here we are again. In the code, I have started to reread and comment the code to help the contributors. This is what have been planned for the 0.15.1. Navet is working on the OpMon's sprites for now.
+In the code, I have started to reread and comment the code to help the contributors. This is what have been planned for the 0.15.1. Navet56, Cheesecake and KuroK3ENSHI are working on new OpMons for now.
 <h3>To do next</h3>
 We will continue to do what we are doing now until we finish, so no big things planned for now. One thing, however : we are starting to study XML to put the resources in this format. We will do this in the 0.16.
 <h3>Dev news</h3>
