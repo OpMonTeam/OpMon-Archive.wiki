@@ -30,6 +30,10 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------novembre-2016-------">Novembre 2016</a><br/>
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
 <br/>
+### 6 - 10 Octobre 2018
+
+* Relecture et commentaire des fichiers des dossiers src/model et src/start
+* Travail sur certains nouvaux OpMons qui vont bientôt arriver
 
 ### 1 - 5 Octobre 2018
 
