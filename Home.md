@@ -1,13 +1,13 @@
 
 # Welcome to OpMon's Project
 
-OpMon is a project wich have for purpose to propose freely a game inspired of the Nintendo's famous license Pokémon. This project come from a fan game started in September 2016 and imaginated in 2012. OpMon is totally free and open source. This allows the biggers fans to realize their most crazy dreams. You can submit OpMons, attacks, items, and many other things! You have just to propose your modifications to us and maybe we will accept them and add them to the game. You can build the game <a href="https://github.com/cyrioncentori/OpMon/blob/master/README.md#build">with this file</a>. If you are searching for the documentation, it is <a href="http://opmon.ga/pages/doc/">here</a> (Sorry, it isn't complete now but you can help to complete it with the commentaries presents in the code). This wiki is used to have information on the project, not for create a game's guide.<br/>
+OpMon is a project which have for purpose to propose freely a game inspired of the Nintendo's famous license Pokémon. This project comes from a fan game started in September 2016 and imaginated in 2012. OpMon is totally free and open source. This allows the bigger fans to realize their most crazy dreams. You can create OpMons, attacks, items, and many other things! You have just to submit your modifications to us and maybe we will accept them and add them to the game. You can build the game <a href="https://github.com/cyrioncentori/OpMon/blob/master/README.md#build">with this file</a>. If you are searching for the documentation, it is <a href="http://opmon.ga/pages/doc/">here</a> (Sorry, it isn't complete now but you can help to complete it with the commentaries presents in the code). This wiki is used to give information about the projet, it's purpose is not to create a game's guide.<br/>
 Sorry if there is some english errors, this is not our native language, we do our best! But don't hesitate to tell us our errors, so we won't make them again!<br/>
 Have a good time!
 <br/>
 Cyrion, OpMon's project creator.<br/>
 <br/>
-If you have any questions, you can ask them on our <a href="https://discord.gg/vBBTQMd">discord server</a>!
+If you have any questions, you can ask them on our <a href="https://discord.gg/vBBTQMd">discord server</a> or on IRC in the #OpMon channel on Freenode !
 The commonalities and differences with Pokemon are available [here](https://github.com/cyrioncentori/OpMon/wiki/Commonalities-and-differences-with-Pokemon).
 
 ## News for the OpMon contributors and developers
@@ -18,7 +18,7 @@ The commonalities and differences with Pokemon are available [here](https://gith
 ## Who are you ?
 On this project, we are two principal creators :
 
-* Cyrion, the creator of the project, programmer, main maintener, and many other things
+* Cyrion, project's creator, programmer, main maintener, and many other things
 * Navet56, the game and graphic designer, who have help the project since his beginning
 
 But we are many other on this project, you can see the full list [here](https://github.com/cyrioncentori/OpMon/blob/master/Credits.md). If you participate to the project, your name will be added here if you want!
