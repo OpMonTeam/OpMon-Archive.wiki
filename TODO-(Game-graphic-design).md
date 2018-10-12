@@ -9,4 +9,3 @@
   - 3 opmons in Metal (Metal spider by KuroK3NCHI)
   - 3 opmons in Ghost (WIP by Cheesecake)
   - 1 opmon in Mineral
-* OPMons order modifications
