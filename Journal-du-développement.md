@@ -35,7 +35,7 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 ### 6 - 17 Octobre 2018
 
 * Nouvelle contributrice : ASAN7DOt !
-* Relecture et commentaire des fichiers des dossiers src/view et src/start
+* Relecture et commentaire des derniers fichiers (tout dans view)
 * Travail sur certains nouvaux OpMons qui vont bientôt arriver
 * Amélioration de la traduction espagnole grâce à ASAN7DOt
 * Modification de sprites de certains OpMons et changement de l'ordre de certains (au niveau de l'OpDex)
