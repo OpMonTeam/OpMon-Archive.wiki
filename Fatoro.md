@@ -5,7 +5,7 @@
 * Description FR (around the story end) : WIP
 * Type ![Vegetal](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/battle/types/VEGETAL.png) ![Magic](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/battle/types/MAGIC.png)
 ### Sprites
-![Fatoro front](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/20-1.png)![--back sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/21-0.png)
+![Fatoro front](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/21-1.png)![--back sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/21-0.png)
 
 ### Stats
 
