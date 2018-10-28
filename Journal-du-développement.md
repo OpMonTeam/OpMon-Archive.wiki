@@ -31,6 +31,18 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
 <br/>
 
+### 21 - 29 Octobre 2018
+
+* Nouveau contributeur : Bobor !
+* Amélioration du code à plusieurs endroits (voir les pull request de Bobor)
+* Amélioration du Debug mode :
+    * On peut changer de map avec PageDown et PageUp
+    * En appuyant sur B, on se TP juste devant Beta qui permet de tester les nouvelles fonctionnalités
+* Corrections de bugs :
+    * #72 (Bug du PNJ Kid de Fauxbourg Euvi qui lorsque qu'on entrait en collisions avec lui, faisait n'importe quoi)
+    * #73 (Le personnage se decale de quelques pixels, les collisions sont décalés en consequence)
+    * #74 (Bug quand on parlais avec Beta)
+
 ### 18 - 20 Octobre 2018
 
 * Corrections des bugs #73 et #74
