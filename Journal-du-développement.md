@@ -38,14 +38,13 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 * Amélioration du Debug mode :
     * On peut changer de map avec PageDown et PageUp
     * En appuyant sur B, on se TP juste devant Beta qui permet de tester les nouvelles fonctionnalités
-* Corrections de bugs :
-    * #72 (Bug du PNJ Kid de Fauxbourg Euvi qui lorsque qu'on entrait en collisions avec lui, faisait n'importe quoi)
-    * #73 (Le personnage se decale de quelques pixels, les collisions sont décalés en consequence)
-    * #74 (Bug quand on parlais avec Beta)
+* Correction du bug #72 (Bug du PNJ Kid de Fauxbourg Euvi qui lorsque qu'on entrait en collisions avec lui, faisait n'importe quoi)
 
 ### 18 - 20 Octobre 2018
 
-* Corrections des bugs #73 et #74
+* Corrections de bugs :
+    * #73 (Le personnage se decale de quelques pixels, les collisions sont décalés en consequence)
+    * #74 (Bug quand on parlais avec Beta)
 
 ### 6 - 17 Octobre 2018
 
