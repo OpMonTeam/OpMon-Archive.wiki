@@ -25,7 +25,7 @@
 
 ### Evolution 
 
-| Sautinelle                          |   Name not defined            |      Name not defined         |
+| Grasstrawpper                          |   Name not defined            |      Name not defined         |
 | -------------------------------- | ---------------------------- | ----------------------- |
 | ![Error](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/15-1.png) | ![WIP](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/16-1.png) | ![WIP](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/17-1.png) |
 
