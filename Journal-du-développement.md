@@ -3,7 +3,7 @@
 
 Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout ou modifications sera noté, dans la mesure du possible. Il y a parfois des periodes eclipsées, du fait du manque d'ajouts, ou de travail, ou encore d'oublis. Vous pourrez retrouver un récapitulatif des tous ces ajouts dans les Bilans Mensuels.<br/>
 
-
+- <a href="#-------novembre-2018-------">Novembre 2018</a><br/>
 - <a href="#-------octobre-2018-------">Octobre 2018</a><br/>
 - <a href="#-------septembre-2018-------">Septembre 2018</a><br/>
 - <a href="#-------aout-2018-------">Aout 2018</a><br/>
@@ -31,7 +31,13 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
 <br/>
 
-### 21 - 29 Octobre 2018
+### 1 Novembre 2018
+
+* Diverses améliorations du code par Bobor (pointeurs, gestion de la memoire etc)
+
+<h3>-------Novembre 2018-------</h3>
+
+### 21 - 31 Octobre 2018
 
 * Nouveau contributeur : Bobor !
 * Amélioration du code à plusieurs endroits (voir les pull request de Bobor)
