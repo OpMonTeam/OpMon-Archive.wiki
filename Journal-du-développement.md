@@ -34,6 +34,7 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 
 ### 4 Novembre 2018
 
+* Le dépot est gérer grâce à git flow pour une meilleur gestion du dépot
 * Sortie de la version Alpha 0.15.1 "Steel" qui corrige les bugs de la 0.15 et ameliore le code pour aider les nouveaux contributeurs.
 
 ### 1 - 3 Novembre 2018
