@@ -95,8 +95,8 @@
   </TR> 
  <TR> 
 <TD> alpha 0.15.1 </TD> 
- <TD> October/November 2018</TD> 
- <TD> ? </TD> 
+ <TD> Released</TD> 
+ <TD> 11/04/18 </TD> 
  <TD> Many code improvements to make the code more "contributor-friendly"  </TD>
   </TR> 
  <TR> 
