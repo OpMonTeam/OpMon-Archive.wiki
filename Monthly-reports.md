@@ -1,6 +1,14 @@
 This page gathers the monthly reports.
 <br/>
 
+<h2>[MONTHLY REPORT] from October 5th to November 4th</h2>
+<h3>Accomplished work</h3>
+The code is fully commented, and the bugs have been fixed ! It means, it means ? The 0.15.1 is out, yes ! The changelog and the downloads are [here](https://github.com/OpMonTeam/OpMon/releases/tag/alpha-v0.15.1) ! We also have a new contributor : Bobor ! Thanks to him !
+<h3>To do next</h3>
+I have to finish the documentation for now, and next, I will work on the 0.16, starting by moving the resources out of the program. Navet will create some more OpMons, and create the attacks' animations.
+<h3>Dev news</h3>
+Again, we lack of time to work on OpMon so the development is slow. And it will be slow for some years. Yes, some years. Sorry about that, but we won't give up on this game, even if the development is slow !<br/>
+Thank you for following the OpMon's development !
 <h2>[MONTHLY REPORT] from September 11th to October 4th</h2>
 <h3>Accomplished work</h3>
 In the code, I have started to reread and comment the code to help the contributors. This is what have been planned for the 0.15.1. Navet56, Cheesecake and KuroK3ENSHI are working on new OpMons for now.
