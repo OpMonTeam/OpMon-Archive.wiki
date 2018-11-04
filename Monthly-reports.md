@@ -3,7 +3,7 @@ This page gathers the monthly reports.
 
 <h2>[MONTHLY REPORT] from October 5th to November 4th</h2>
 <h3>Accomplished work</h3>
-The code is fully commented, and the bugs have been fixed ! It means, it means ? The 0.15.1 is out, yes ! The changelog and the downloads are [here](https://github.com/OpMonTeam/OpMon/releases/tag/alpha-v0.15.1) ! We also have a new contributor : Bobor ! Thanks to him !
+The code is fully commented, and the bugs have been fixed ! It means, it means ? The 0.15.1 is out, yes ! The changelog and the downloads are <a href="https://github.com/OpMonTeam/OpMon/releases/tag/alpha-v0.15.1">here</a> ! We also have a new contributor : Bobor ! Thanks to him !
 <h3>To do next</h3>
 I have to finish the documentation for now, and next, I will work on the 0.16, starting by moving the resources out of the program. Navet will create some more OpMons, and create the attacks' animations.
 <h3>Dev news</h3>
