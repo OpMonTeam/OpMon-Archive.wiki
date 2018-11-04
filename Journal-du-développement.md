@@ -31,9 +31,15 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
 <br/>
 
-### 1 Novembre 2018
+
+### 4 Novembre 2018
+
+* Sortie de la version Alpha 0.15.1 "Steel" qui corrige les bugs de la 0.15 et ameliore le code pour aider les nouveaux contributeurs.
+
+### 1 - 3 Novembre 2018
 
 * Diverses améliorations du code par Bobor (pointeurs, gestion de la memoire etc)
+* Préparation à la sortie de la versions "Steel" Alpha 0.15.1
 
 <h3>-------Novembre 2018-------</h3>
 
