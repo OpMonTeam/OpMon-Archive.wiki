@@ -4,7 +4,7 @@ We need everyone: Beta testers, programmers, graphic artists, musicians but also
 ## Programmers
 The game is coded in C ++ and uses the SFML library for graphics. You can see [here](https://github.com/cyrioncentori/OpMon/wiki/My-way-to-programming) the way of programming of the main programmer, Cyrion.
 And [here](https://github.com/cyrioncentori/OpMon/blob/master/CONTRIBUTING.md) the way to propose your changes, which will be taken into account as quickly as possible (usually in less than 2 days).
-* [Code documentation](http://opmon.ga/pages/doc/)
+* [Code documentation](http://opmon-game.ga/pages/doc/)
 * [Things to do](https://github.com/cyrioncentori/OpMon/projects)
 ## Graphic artists
 The OpMon graphics are available [here](https://github.com/cyrioncentori/OpMon/tree/master/Resources), all the landscape sprites are in the [tileset](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/Map%20projects/tileset.png)
