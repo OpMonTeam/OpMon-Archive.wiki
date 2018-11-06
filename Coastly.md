@@ -27,7 +27,7 @@
 
 ### Evolution 
 
-| Coastly                          |   Name not defined            | Name not defined
+| Coastly                          | Vestpirit          | Anoraith
 | -------------------------------- | ---------------------------- |------------------------------------
 | ![Error](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/39-1.png) | ![WIP](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/40-1.png) | ![WIP](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/41-1.png) |
 
