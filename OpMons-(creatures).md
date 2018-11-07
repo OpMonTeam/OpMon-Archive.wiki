@@ -10,7 +10,7 @@ _Work in progress !_
 * 5 : [Statursus](https://github.com/cyrioncentori/OpMon/wiki/Statursus)
 * 6 : [Coaldiak](https://github.com/cyrioncentori/OpMon/wiki/Coaldiak)
 * 7 : [Nanolphin](https://github.com/cyrioncentori/OpMon/wiki/Nanolphin)
-* 8 : [Deaulfin](https://github.com/cyrioncentori/OpMon/wiki/Deaulfin)
+* 8 : [Dolsea](https://github.com/cyrioncentori/OpMon/wiki/Dolsea)
 * 9 : [Roileine](https://github.com/cyrioncentori/OpMon/wiki/Roileine)
 * 10 : [Spoilurm](https://github.com/cyrioncentori/OpMon/wiki/Spoilurm)
 * 11 : [Name not defined](https://github.com/cyrioncentori/OpMon/wiki/)
