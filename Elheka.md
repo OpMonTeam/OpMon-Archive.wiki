@@ -1,6 +1,5 @@
 ## OpMon N°26
 * Etymology : Elephant + Heka (God of the magic)
-* French Name : Elheka, Etymology : Éléphant + Heka (Dieu de la magie)
 * Description EN : WIP
 * Description FR : Son comble c'est que c'est un éléphant qui sait voler grâce au pouvoir de sa queue.
 * Description FR (around the story end) : WIP
