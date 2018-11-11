@@ -2,7 +2,7 @@
 * Etymology : Spoil + Squirm + Worm
 * French Name : Verpomme, Etymology : Ver + Pomme
 * Description EN : Spoilurm disguise themselves as apples, and wait in trees to eat the Grasstrawppers.
-* Description FR : Les Verpommes adorent aller dans les arbres pour faire semblant d'être des pommes, pour manger des sautinelles.
+* Description FR : Les Verpommes adorent aller dans les arbres pour faire semblant d'être des pommes, pour manger des Sautinelles.
 
 * Type ![Bug](https://cdn.bulbagarden.net/upload/c/c8/BugIC_Big.png) ![Rock](https://cdn.bulbagarden.net/upload/c/ce/RockIC_Big.png)
 ### Sprites
