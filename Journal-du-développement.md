@@ -32,6 +32,10 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 <br/>
 
 
+### 5 - 12 Novembre 2018
+
+* Externalisation des maps, opmons et PNJs dans des fichiers .json
+
 ### 4 Novembre 2018
 
 * Le dépot est gérer grâce à git flow pour une meilleur gestion du dépot
