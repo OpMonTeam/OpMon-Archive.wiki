@@ -38,6 +38,7 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 * Travail  sur les animations d'OpMons
 * Remplacement de l'évolution finale de Nanolphin, ce n'est plus Roileine, qui devient une évolution a part, mais Orcean
 * Changements dans le design de Roileine + nom anglais (-> Whaster)
+* Amélioration des sprites de Philynx et Champoing
 
 ### 5 - 11 Novembre 2018
 
