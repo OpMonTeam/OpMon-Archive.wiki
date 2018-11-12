@@ -5,9 +5,9 @@
 * Description FR : Cet OpMon creuse des tunnels à l'aide de sa queue plate, grâce à cela, son espece a developper dans cette queue une grande force.
 * Description FR (around the story end) : Une tradition de ses OpMons est de crever les yeux des petits Ornitaupes à la naissance, pour ne plus être géné par l’entrée de l’eau dans les yeux des enfants. 
 
-* Type ![Neutral](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/battle/types/NEUTRAL.png) ![Liquid](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/battle/types/LIQUID.png)
+* Type ![Neutral](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/battle/types/NEUTRAL.png) ![Liquid](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/battle/types/LIQUID.png)
 ### Sprites
-![Taupypus front](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/13-1.png)![--back sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/13-0.png)
+![Taupypus front](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/13-1.png)![--back sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/13-0.png)
 
 ### Stats
 
@@ -28,7 +28,7 @@
 
 | Taupypus                          |   Name not defined            |
 | -------------------------------- | ---------------------------- |
-| ![Error](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/13-1.png) | ![WIP](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/14-1.png) |
+| ![Error](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/13-1.png) | ![WIP](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/14-1.png) |
 
 ### Attacks by levels
 

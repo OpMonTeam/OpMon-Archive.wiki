@@ -3,11 +3,11 @@ We need your help to create a nice free rpg for all.
 We need everyone: Beta testers, programmers, graphic artists, musicians but also people to create OpMons or Pokemon strategy professionals to help us create balanced OpMons.
 ## Programmers
 The game is coded in C ++ and uses the SFML library for graphics. You can see [here](https://github.com/cyrioncentori/OpMon/wiki/My-way-to-programming) the way of programming of the main programmer, Cyrion.
-And [here](https://github.com/cyrioncentori/OpMon/blob/master/CONTRIBUTING.md) the way to propose your changes, which will be taken into account as quickly as possible (usually in less than 2 days).
+And [here](https://github.com/cyrioncentori/OpMon/blob/develop/CONTRIBUTING.md) the way to propose your changes, which will be taken into account as quickly as possible (usually in less than 2 days).
 * [Code documentation](http://opmon-game.ga/pages/doc/)
 * [Things to do](https://github.com/cyrioncentori/OpMon/projects)
 ## Graphic artists
-The OpMon graphics are available [here](https://github.com/cyrioncentori/OpMon/tree/master/Resources), all the landscape sprites are in the [tileset](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/Resources/Map%20projects/tileset.png)
+The OpMon graphics are available [here](https://github.com/cyrioncentori/OpMon/tree/develop/Resources), all the landscape sprites are in the [tileset](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/Resources/Map%20projects/tileset.png)
 We need to have :
 * New type of buildings (battle arena for example)
 * New NPCs
@@ -15,7 +15,7 @@ We need to have :
 * And many others ! To know what to do urgently, contact us on the [discord](https://discord.gg/XwyKFzh)
 ## Musicians
 We are hoping to do a game with very diversified music, made by many different artists. Currently, only the developers have done music for the game, but if you have some talent you want to share, go ahead and create music for the game !<br/>
-All the music of the game are available [here](https://github.com/cyrioncentori/OpMon/tree/master/Resources/Musics)
+All the music of the game are available [here](https://github.com/cyrioncentori/OpMon/tree/develop/Resources/Musics)
 
 ## Pokemon strategists
 

@@ -5,7 +5,7 @@
 * Description FR : Cet ours serait capable de mettre à feu et à sang n'importe quoi… 
 * Type ![Fire](https://cdn.bulbagarden.net/upload/2/26/FireIC_Big.png)![Fight](https://cdn.bulbagarden.net/upload/6/67/FightingIC_Big.png)
 ### Sprites
-![--Front sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/6-1.png)![--back sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/6-0.png)
+![--Front sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/6-1.png)![--back sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/6-0.png)
 
 ### Stats
 
@@ -26,7 +26,7 @@
 
 | Furnursus                          |   Statursus                   |      Coildiak         |
 | -------------------------------- | ---------------------------- | ----------------------- |
-| ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/4-1.png) | ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/5-1.png) | ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/6-1.png) |
+| ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/4-1.png) | ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/5-1.png) | ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/6-1.png) |
 
 ### Attacks by levels
 

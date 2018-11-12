@@ -5,9 +5,9 @@
 * Description FR : Il lui arrive de marcher sur des sautinelles sans le vouloir.
 * Description FR (around the story end) : WIP
 
-* Type ![MAGIC](https://raw.githubusercontent.com/OpMonTeam/OpMon/master/data/sprites/battle/types/MAGIC.png) ![GROUND](https://raw.githubusercontent.com/OpMonTeam/OpMon/master/data/sprites/battle/types/GROUND.png) 
+* Type ![MAGIC](https://raw.githubusercontent.com/OpMonTeam/OpMon/develop/data/sprites/battle/types/MAGIC.png) ![GROUND](https://raw.githubusercontent.com/OpMonTeam/OpMon/develop/data/sprites/battle/types/GROUND.png) 
 ### Sprites
-![front](https://raw.githubusercontent.com/OpMonTeam/OpMon/master/data/sprites/opmons/27-1.png)![--back sprite not available--](https://raw.githubusercontent.com/OpMonTeam/OpMon/master/data/sprites/opmons/27-0.png)
+![front](https://raw.githubusercontent.com/OpMonTeam/OpMon/develop/data/sprites/opmons/27-1.png)![--back sprite not available--](https://raw.githubusercontent.com/OpMonTeam/OpMon/develop/data/sprites/opmons/27-0.png)
 
 ### Stats
 
@@ -28,7 +28,7 @@
 
 | Circephant                       |   Elheka            |      Ganestar        |
 | -------------------------------- | ---------------------------- | ----------------------- |
-| ![Error](https://raw.githubusercontent.com/OpMonTeam/OpMon/master/data/sprites/opmons/25-1.png) | ![WIP](https://raw.githubusercontent.com/OpMonTeam/OpMon/master/data/sprites/opmons/26-1.png) | ![WIP](https://raw.githubusercontent.com/OpMonTeam/OpMon/master/data/sprites/opmons/27-1.png) |
+| ![Error](https://raw.githubusercontent.com/OpMonTeam/OpMon/develop/data/sprites/opmons/25-1.png) | ![WIP](https://raw.githubusercontent.com/OpMonTeam/OpMon/develop/data/sprites/opmons/26-1.png) | ![WIP](https://raw.githubusercontent.com/OpMonTeam/OpMon/develop/data/sprites/opmons/27-1.png) |
 
 ### Attacks by levels
 

@@ -21,7 +21,7 @@ Thanks for following OpMon's development, even if it's slower !
 <h3>Accomplished work</h3>
 Well... The 0.15 is released, see the new features in the releases. I've taken a break from OpMon for three weeks, and Navet56 has taken a little break too. But he has documented some OpMons, and created new NPC sprites that will be implemented soon. Otherwise, nothing to really report this month.
 <h3>To do next</h3>
-We're going to start the code cleanup and documentation work, according to ROADMAP, this version will be called 0.15.1, it will also fix 0.15 bugs. And at the same time, on the master branch, work on version 0.16 will start slowly.
+We're going to start the code cleanup and documentation work, according to ROADMAP, this version will be called 0.15.1, it will also fix 0.15 bugs. And at the same time, on the develop branch, work on version 0.16 will start slowly.
 <br/>
 Anyway, thank you for following the OpMon's development, even during breaks !
 <h2>[MONTHLY (+other half) REPORT] from June 20th to August 2nd</h2>
@@ -196,7 +196,7 @@ La scène d'intro est désormais terminée, quelques ajustements auront lieu mai
 Le jeu a énormément avancé depuis un mois et on peut vraiment maintenant un peu appeler ça un jeu (Enfin on se déplace juste sur une map sans collisions mais bon.<br/>
 Le jeu a donc changé de nom, de Regimys a OpMon, mais cela reste le même, exepté que nous devons maintenant inventer nos propres <b>Opmons</b>. Les combats seront donc retardés, puisque, si vous vous souvenez bien, il était prévu a la base de faire les combats avant l'overworld. Mais nous y avons réfléchi et déduit que c'était une perte de temps de le faire maintenant, et nous avons privilégié l'overworld avant.<br/>
 Une petite nouveautée aussi, le site a complètement changé, grace a Navet56! Allez voir : <a href="http://opmon-game.ga">ICI</a><br/>
-J'ai aussi ajouté <a href="https://github.com/jlppc/OpMon/blob/master/Credits.md">une page de crédits</a> pour tous ceux qui nous aident!<br/>
+J'ai aussi ajouté <a href="https://github.com/jlppc/OpMon/blob/develop/Credits.md">une page de crédits</a> pour tous ceux qui nous aident!<br/>
 Merci de suivre le projet OpMon!<br/>
 <b>-Jlppc</b>
 <h2>[BILAN SPECIAL] Changement de nom</h2>

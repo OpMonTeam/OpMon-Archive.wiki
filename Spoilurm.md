@@ -6,7 +6,7 @@
 
 * Type ![Bug](https://cdn.bulbagarden.net/upload/c/c8/BugIC_Big.png) ![Rock](https://cdn.bulbagarden.net/upload/c/ce/RockIC_Big.png)
 ### Sprites
-![Spoilurm front](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/10-1.png)![--back sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/10-0.png)
+![Spoilurm front](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/10-1.png)![--back sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/10-0.png)
 
 ### Stats
 
@@ -27,7 +27,7 @@
 
 | Verpmme                          |   Name not defined            |      Name not defined         |
 | -------------------------------- | ---------------------------- | ----------------------- |
-| ![Error](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/10-1.png) | ![WIP](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/11-1.png) | ![WIP](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/12-1.png) |
+| ![Error](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/10-1.png) | ![WIP](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/11-1.png) | ![WIP](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/12-1.png) |
 
 ### Attacks by levels
 

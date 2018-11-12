@@ -3,9 +3,9 @@
 * Description EN : WIP
 * Description FR : Il y en a 1 par forêt, ils sont considérés souvent comme des divinité car il est très rare d'en trouver et que le seul moyen est une forêt.
 * Description FR (around the story end) : WIP
-* Type ![Vegetal](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/battle/types/VEGETAL.png) ![Magic](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/battle/types/MAGIC.png)
+* Type ![Vegetal](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/battle/types/VEGETAL.png) ![Magic](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/battle/types/MAGIC.png)
 ### Sprites
-![Fatoro front](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/21-1.png)![--back sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/21-0.png)
+![Fatoro front](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/21-1.png)![--back sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/21-0.png)
 
 ### Stats
 
@@ -26,7 +26,7 @@
 
 | Chibiro                          |   Fatoro                    |
 | -------------------------------- | ---------------------------- |
-| ![Error](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/20-1.png) | ![WIP](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/21-1.png) |
+| ![Error](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/20-1.png) | ![WIP](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/21-1.png) |
 
 ### Attacks by levels
 

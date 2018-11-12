@@ -5,7 +5,7 @@
 * Description FR : Chhhuuut, il ne faut pas le déranger...
 * Type ![Burning](https://raw.githubusercontent.com/OpMonTeam/OpMon/develop/data/sprites/battle/types/BURNING.png)
 ### Sprites
-![--Front sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/5-1.png)![--back sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/5-0.png)
+![--Front sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/5-1.png)![--back sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/5-0.png)
 
 ### Stats
 
@@ -26,7 +26,7 @@
 
 | Furnursus                          |   Statursus                   |      Coildiak         |
 | -------------------------------- | ---------------------------- | ----------------------- |
-| ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/4-1.png) | ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/5-1.png) | ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/6-1.png) |
+| ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/4-1.png) | ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/5-1.png) | ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/6-1.png) |
 
 ### Attacks by levels
 

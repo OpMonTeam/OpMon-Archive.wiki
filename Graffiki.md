@@ -5,9 +5,9 @@
 * Description FR : Gouachtiti est un petit singe qui aime taguer partout et a un sacré coup de crayon !
 * Description FR (around the story end) : WIP
 
-* Type ![Neutral](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/battle/types/NEUTRAL.png)
+* Type ![Neutral](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/battle/types/NEUTRAL.png)
 ### Sprites
-![Graffiki front](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/22-1.png)![--back sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/22-0.png)
+![Graffiki front](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/22-1.png)![--back sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/22-0.png)
 
 ### Stats
 
@@ -28,7 +28,7 @@
 
 | Graffiki                          |   Name not defined            |
 | -------------------------------- | ---------------------------- |
-| ![Error](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/22-1.png) | ![WIP](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/todo.png) |
+| ![Error](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/22-1.png) | ![WIP](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/todo.png) |
 
 ### Attacks by levels
 

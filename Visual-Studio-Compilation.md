@@ -20,6 +20,6 @@
 17. In Enums.hpp, use VS's Rename functionality to rename #define IN 0 to #define NOT 0 to avoid a conflict with a macro that VS uses.
 18. In `main.cpp`, comment out the `WinMain` method
 
-(Steps 14-16 adapted from https://github.com/rjphares/OpMon/blob/master/windowsDebugOpMonv0.13.txt)
+(Steps 14-16 adapted from https://github.com/rjphares/OpMon/blob/develop/windowsDebugOpMonv0.13.txt)
 <br/>
 _By Samurai413x_

@@ -5,10 +5,10 @@
 * Description FR : Il communique avec les planêtes, même venant d'autres systèmes.
 * Description FR (around the story end) : WIP
 
-* Type ![Magic](https://raw.githubusercontent.com/OpMonTeam/OpMon/master/data/sprites/battle/types/MAGIC.png) ![Dragon](https://raw.githubusercontent.com/OpMonTeam/OpMon/master/data/sprites/battle/types/DRAGON.png)
+* Type ![Magic](https://raw.githubusercontent.com/OpMonTeam/OpMon/develop/data/sprites/battle/types/MAGIC.png) ![Dragon](https://raw.githubusercontent.com/OpMonTeam/OpMon/develop/data/sprites/battle/types/DRAGON.png)
 ### Sprites
-![Draquasar front](https://raw.githubusercontent.com/OpMonTeam/OpMon/master/data/sprites/opmons/37-1.png)
-![--back sprite not available--](https://raw.githubusercontent.com/OpMonTeam/OpMon/master/data/sprites/opmons/37-0.png)
+![Draquasar front](https://raw.githubusercontent.com/OpMonTeam/OpMon/develop/data/sprites/opmons/37-1.png)
+![--back sprite not available--](https://raw.githubusercontent.com/OpMonTeam/OpMon/develop/data/sprites/opmons/37-0.png)
 
 ### Stats
 
@@ -29,7 +29,7 @@
 
 | Nebulba                         |   Draquasar          |
 | -------------------------------- | ---------------------------- |
-| ![Error](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/36-1.png) | ![WIP](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/37-1.png)
+| ![Error](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/36-1.png) | ![WIP](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/37-1.png)
 
 ### Attacks by levels
 

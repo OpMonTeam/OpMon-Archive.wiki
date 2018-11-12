@@ -5,10 +5,10 @@
 * Description FR : Champoing est très fort pour envoyer des patates, moins pour se déplacer...
 * Description FR (around the story end) : WIP
 
-* Type ![FIGHT](https://raw.githubusercontent.com/OpMonTeam/OpMon/master/data/sprites/battle/types/FIGHT.png) 
+* Type ![FIGHT](https://raw.githubusercontent.com/OpMonTeam/OpMon/develop/data/sprites/battle/types/FIGHT.png) 
 ### Sprites
-![Work in progress](https://raw.githubusercontent.com/OpMonTeam/OpMon/master/data/sprites/opmons/34-1.png)
-![--back sprite not available--](https://raw.githubusercontent.com/OpMonTeam/OpMon/master/data/sprites/opmons/34-0.png)
+![Work in progress](https://raw.githubusercontent.com/OpMonTeam/OpMon/develop/data/sprites/opmons/34-1.png)
+![--back sprite not available--](https://raw.githubusercontent.com/OpMonTeam/OpMon/develop/data/sprites/opmons/34-0.png)
 
 ### Stats
 
@@ -29,7 +29,7 @@
 
 | Punchroom                        |   Boxali          |
 | -------------------------------- | ---------------------------- |
-| ![Error](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/34-1.png) | ![WIP](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/35-1.png)
+| ![Error](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/34-1.png) | ![WIP](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/35-1.png)
 
 ### Attacks by levels
 

@@ -4,7 +4,7 @@
 * Description FR : C'est le roi des océans de la région, il est capable de manger n'importe quoi, n'importe ou.
 * Type ![Water](https://cdn.bulbagarden.net/upload/5/56/WaterIC_Big.png)
 ### Sprites
-![Rosarin front](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/9-1.png)![--back sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/9-0.png)
+![Rosarin front](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/9-1.png)![--back sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/9-0.png)
 
 ### Stats
 
@@ -25,7 +25,7 @@
 
 | Nanolphin                          |   Deaulfin                    |      Roileine         |
 | -------------------------------- | ---------------------------- | ----------------------- |
-| ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/7-1.png) --| --> ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/8-1.png) --|--> ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/9-1.png) |
+| ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/7-1.png) --| --> ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/8-1.png) --|--> ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/9-1.png) |
 
 ### Attacks by levels
 

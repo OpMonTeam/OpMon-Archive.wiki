@@ -1,15 +1,15 @@
 ## Windows
 * [With CMAKE](https://github.com/cyrioncentori/OpMon/wiki/CMake-Windows-Compilation)
 * [With Visual Studio](https://github.com/cyrioncentori/OpMon/wiki/Visual-Studio-Compilation)
-* You do not want to compile ? Versions are compiled every week for you [here](https://github.com/cyrioncentori/Site-OpMon/tree/master/opmon-unstable)
+* You do not want to compile ? Versions are compiled every week for you [here](https://github.com/cyrioncentori/Site-OpMon/tree/develop/opmon-unstable)
 ## GNU/Linux
 ### All GNU/Linux distros :
 * Install the dependencies according to your GNU/Linux system, [click here](https://github.com/cyrioncentori/OpMon/wiki/Dependencies) to show the dependencies
-* Download the [OpMon repository](https://github.com/cyrioncentori/OpMon/archive/master.zip)
+* Download the [OpMon repository](https://github.com/cyrioncentori/OpMon/archive/develop.zip)
 * Extract
 
-* create `bin` folder (in the `OpMon-master` folder) and in the `bin` folder, create a `Release` folder
-* Open a terminal in the `OpMon-master` folder and type :
+* create `bin` folder (in the `OpMon-develop` folder) and in the `bin` folder, create a `Release` folder
+* Open a terminal in the `OpMon-develop` folder and type :
 * `./build-and-run.sh`<br/>
  If it doesn't work, type :<br/>
 `cmake .` <br/>
@@ -30,7 +30,7 @@ openSUSE users can add the games repo and install OpMon like this:
 
    The rpms can currently be downloaded here: https://build.opensuse.org/package/binaries/games/opmon/openSUSE_Leap_15.0
 
-   Here you can see recipe for building the rpm: https://github.com/OpMonTeam/OpMon/blob/master/installers/rpm/opmon.spec
+   Here you can see recipe for building the rpm: https://github.com/OpMonTeam/OpMon/blob/develop/installers/rpm/opmon.spec
    or [here](https://build.opensuse.org/package/show/games/opmon)
 
   _by jubalh_
@@ -39,7 +39,7 @@ openSUSE users can add the games repo and install OpMon like this:
 #### Please fix me ! (propose us your modifications on the [discord](https://discord.gg/XwyKFzh) )
 * Install [SFML](https://www.sfml-dev.org/download.php) (click on SFML 2.x.x  then on Download in the mac section) and  [CMake](https://www.youtube.com/watch?v=sK4sVg4SRsg) for macOS
 * Install OpMon dependancies (gcc, libstdc++, [smpeg librairy](https://brewinstall.org/Install-smpeg-on-Mac-with-Brew/))
-* Download OpMon [here](https://github.com/cyrioncentori/OpMon/archive/master.zip)
+* Download OpMon [here](https://github.com/cyrioncentori/OpMon/archive/develop.zip)
 * Generate a Makefile to compile with CMake : `cmake`
 * Compile OpMon : `make`
 * Copy the `data` folder where the `opmon` executable file is

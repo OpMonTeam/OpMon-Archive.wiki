@@ -7,7 +7,7 @@
 
 * Type ![Magic](https://raw.githubusercontent.com/OpMonTeam/OpMon/battle/data/sprites/battle/types/magic.png) ![Dragon](https://raw.githubusercontent.com/OpMonTeam/OpMon/battle/data/sprites/battle/types/dragon.png)
 ### Sprites
-![Nebulba front](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/36-1.png)![--back sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/36-0.png)
+![Nebulba front](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/36-1.png)![--back sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/36-0.png)
 
 ### Stats
 
@@ -28,7 +28,7 @@
 
 | Nebulba                         |   Draquasa            |
 | -------------------------------- | ---------------------------- |
-| ![Error](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/36-1.png) | ![WIP](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/37-1.png)
+| ![Error](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/36-1.png) | ![WIP](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/37-1.png)
 
 ### Attacks by levels
 

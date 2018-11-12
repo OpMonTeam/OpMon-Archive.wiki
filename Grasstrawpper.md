@@ -6,7 +6,7 @@
 
 * Type ![Bug](https://cdn.bulbagarden.net/upload/c/c8/BugIC_Big.png)
 ### Sprites
-![--Sautinelle front--](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/15-1.png)![--back sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/15-0.png)
+![--Sautinelle front--](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/15-1.png)![--back sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/15-0.png)
 
 ### Stats
 
@@ -27,7 +27,7 @@
 
 | Grasstrawpper                          |   Name not defined            |      Name not defined         |
 | -------------------------------- | ---------------------------- | ----------------------- |
-| ![Error](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/15-1.png) | ![WIP](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/16-1.png) | ![WIP](https://raw.githubusercontent.com/cyrioncentori/OpMon/master/data/sprites/opmons/17-1.png) |
+| ![Error](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/15-1.png) | ![WIP](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/16-1.png) | ![WIP](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/17-1.png) |
 
 ### Attacks by levels
 
