@@ -31,8 +31,15 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
 <br/>
 
+### 12 Novembre 2018
 
-### 5 - 12 Novembre 2018
+* Correction d'un bug lié à l'externalisation
+* Travail sur les évolutions de Mantôme
+* Travail  sur les animations d'OpMons
+* Remplacement de l'évolution finale de Nanolphin, ce n'est plus Roileine, qui devient une évolution a part, mais Orcean
+* Changements dans le design de Roileine + nom anglais (-> Whaster)
+
+### 5 - 11 Novembre 2018
 
 * Externalisation des maps, opmons et PNJs dans des fichiers .json
 
