@@ -48,7 +48,7 @@ _Work in progress !_
 * 43 : [Name not defined](https://github.com/cyrioncentori/OpMon/wiki/)
 * 44 : [Name not defined](https://github.com/cyrioncentori/OpMon/wiki/)
 * 45 : [Name not defined](https://github.com/cyrioncentori/OpMon/wiki/)
-* 46 : [Roileine](https://github.com/cyrioncentori/OpMon/wiki/Whaster)
+* 46 : [Whaster](https://github.com/cyrioncentori/OpMon/wiki/Roileine)
 * 47 : [Magmortis](https://github.com/cyrioncentori/OpMon/wiki/Magmortis)
 * 48 : [Name not defined](https://github.com/cyrioncentori/OpMon/wiki/)
 * 49 : [Name not defined](https://github.com/cyrioncentori/OpMon/wiki/)
