@@ -54,6 +54,15 @@ _Work in progress !_
 * 49 : [Name not defined](https://github.com/cyrioncentori/OpMon/wiki/)
 * 50 : [Moonlight](https://github.com/cyrioncentori/OpMon/wiki/Moonlight)
 * 51 : [Prestazuli](https://github.com/cyrioncentori/OpMon/wiki/Prestazuli)
-
+* 52 : [Prestazuli](https://github.com/cyrioncentori/OpMon/wiki/Prestazuli)
+* 53 : [Prestazuli](https://github.com/cyrioncentori/OpMon/wiki/Prestazuli)
+* 54 : [Prestazuli](https://github.com/cyrioncentori/OpMon/wiki/Prestazuli)
+* 55 : [Prestazuli](https://github.com/cyrioncentori/OpMon/wiki/Prestazuli)
+* 56 : [Prestazuli](https://github.com/cyrioncentori/OpMon/wiki/Prestazuli)
+* 57 : [Whaster](https://github.com/cyrioncentori/OpMon/wiki/Roileine)
+* 58 : [Magmortis](https://github.com/cyrioncentori/OpMon/wiki/Magmortis)
+* 59 : [Name not defined](https://github.com/cyrioncentori/OpMon/wiki/)
+* 60 : [Moonlight](https://github.com/cyrioncentori/OpMon/wiki/Moonlight)
+* 61 : [Prestazuli](https://github.com/cyrioncentori/OpMon/wiki/Prestazuli)
 
 _All OPMons have been designed by Navet56, but some have participated in their creations or modifications, these people will be mentioned at the end of the pages this way._
