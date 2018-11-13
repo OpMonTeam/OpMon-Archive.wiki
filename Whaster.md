@@ -1,11 +1,11 @@
-## OpMon N°56
+## OpMon N°55
 * Etymology : Whale + Master
 * French Name : Roileine, Etymology : Roi + Baleine
 * Description EN : He is the king of the region's oceans, he is able to eat anything, anywhere.
 * Description FR : C'est le roi des océans de la région, il est capable de manger n'importe quoi, n'importe ou.
 * Type ![Liquid](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/battle/types/LIQUID.png)
 ### Sprites
-![Rosarin front](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/56-1.png)![--back sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/56-0.png)
+![Rosarin front](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/55-1.png)![--back sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/55-0.png)
 
 ### Stats
 
@@ -26,7 +26,7 @@
 
 | Not defined                          |       Whaster         |
 | -------------------------------- |  ----------------------- |
-| ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/55-1.png) --| --> ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/56-1.png) |
+| ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/54-1.png) --| --> ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/55-1.png) |
 
 ### Attacks by levels
 
