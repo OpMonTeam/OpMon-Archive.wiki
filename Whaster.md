@@ -1,4 +1,4 @@
-## OpMon N°46
+## OpMon N°56
 * Etymology : Whale + Master
 * French Name : Roileine, Etymology : Roi + Baleine
 * Description EN : He is the king of the region's oceans, he is able to eat anything, anywhere.
@@ -26,7 +26,7 @@
 
 | Not defined                          |       Whaster         |
 | -------------------------------- |  ----------------------- |
-| ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/45-1.png) --| --> ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/46-1.png) |
+| ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/55-1.png) --| --> ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/56-1.png) |
 
 ### Attacks by levels
 
