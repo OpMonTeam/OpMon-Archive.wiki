@@ -6,6 +6,9 @@ The game is coded in C ++ and uses the SFML library for graphics. You can see [h
 And [here](https://github.com/cyrioncentori/OpMon/blob/develop/CONTRIBUTING.md) the way to propose your changes, which will be taken into account as quickly as possible (usually in less than 2 days).
 * [Code documentation](http://opmon-game.ga/pages/doc/)
 * [Things to do](https://github.com/cyrioncentori/OpMon/projects)
+Tips if you want to improve the code : 
+* Searching for TODO commentaries in the code
+* Just ask if you want to do something else ([Discord, IRC or mail](https://opmon-game.ga/#contact2))
 ## Graphic artists
 The OpMon graphics are available [here](https://github.com/cyrioncentori/OpMon/tree/develop/Resources), all the landscape sprites are in the [tileset](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/Resources/Map%20projects/tileset.png)
 We need to have :
