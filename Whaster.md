@@ -1,4 +1,4 @@
-## OpMon N°55
+## OpMon N°56
 * Etymology : Whale + Master
 * French Name : Roileine, Etymology : Roi + Baleine
 * Description EN : He is the king of the region's oceans, he is able to eat anything, anywhere.
