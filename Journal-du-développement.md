@@ -31,6 +31,14 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
 <br/>
 
+### 13 - 17 Novembre 2018
+
+* Remaniment des numeros d'OpDex en accord avec l'équipe OpMon (Cheesecake, Lebordelic, Navet56, Cyrion, imZERKKA, Dogmotion et Imperator (ajout de 10 nouvelles places et changements de certains numeros)
+* Ajout de 3 OpMons
+* Ajout de l'écran des Controles (à améliorer)
+* Correction d'un bug dans l'ecran des credits
+* AJout de Qwam, crétrice de 2 OpMons, dans les crédits
+
 ### 12 Novembre 2018
 
 * Correction d'un bug lié à l'externalisation
