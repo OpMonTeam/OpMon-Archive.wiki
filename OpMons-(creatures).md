@@ -57,7 +57,7 @@ _Work in progress !_
 * 52 : [Name not defined](https://github.com/cyrioncentori/OpMon/wiki/)
 * 53 : [Name not defined](https://github.com/cyrioncentori/OpMon/wiki/)
 * 54 : [Name not defined](https://github.com/cyrioncentori/OpMon/wiki/)
-* 55 : [WhasterPreevo](https://github.com/cyrioncentori/OpMon/wiki/)
+* 55 : [Giltden](https://github.com/cyrioncentori/OpMon/wiki/Giltden)
 * 56 : [Whaster](https://github.com/cyrioncentori/OpMon/wiki/Whaster)
 * 57 : [Magmortis](https://github.com/cyrioncentori/OpMon/wiki/Magmortis)
 * 58 : [Name not defined](https://github.com/cyrioncentori/OpMon/wiki/)
