@@ -3,7 +3,7 @@
 * French Name : Coussinou, Etymology : Ai-je besoin de le préciser ?
 * Description EN : WIIP
 * Description FR : WIP
-* Type ![Liquid](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/battle/types/LIQUID.png)
+* Type ![Nuetral](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/battle/types/NEUTRAL.png)
 ### Sprites
 ![Rosarin front](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/47-1.png)![--back sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/47-0.png)
 
