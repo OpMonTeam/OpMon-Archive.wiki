@@ -25,7 +25,7 @@
 ### Evolution 
 
 | Pillower                          |       Holtall         |       Dreamvour    |
-| -------------------------------- |  ----------------------- |
+| -------------------------------- |  ----------------------- | ------------------------------ |
 | ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/47-1.png) --| --> ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/48-1.png) --| --> ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/49-1.png)|
 
 ### Attacks by levels
