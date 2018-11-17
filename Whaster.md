@@ -24,9 +24,9 @@
 
 ### Evolution 
 
-| Not defined                          |       Whaster         |
+| Giltor                          |       Whaster         |
 | -------------------------------- |  ----------------------- |
-| ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/54-1.png) --| --> ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/55-1.png) |
+| ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/55-1.png) --| --> ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/56-1.png) |
 
 ### Attacks by levels
 
