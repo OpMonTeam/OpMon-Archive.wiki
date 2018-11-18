@@ -44,3 +44,7 @@
 |  |  |
 |  |  |
 |  |  |
+
+### Concept art
+
+![Ganestar concept](https://cdn.discordapp.com/attachments/378841487397617664/463313782538633231/scan_ganestar_compressed.png)
