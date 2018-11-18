@@ -1,6 +1,6 @@
 ## OpMon N°27
 * Etymology : Ganesh + Star
-* French Name : ÉLétoile, Etymology : Éléphant + Étoile
+* French Name : Élétoile, Etymology : Éléphant + Étoile
 * Description EN : WIP
 * Description FR : Il lui arrive de marcher sur des sautinelles sans le vouloir.
 * Description FR (around the story end) : WIP
