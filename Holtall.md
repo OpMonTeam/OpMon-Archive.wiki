@@ -5,7 +5,7 @@
 * Description FR : WIP
 * Type ![Neutral](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/battle/types/NEUTRAL.png) ![Magic](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/battle/types/MAGIC.png)
 ### Sprites 
-![Rosarin front](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/47-1.png)![--back sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/47-0.png)
+![Rosarin front](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/48-1.png)![--back sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/48-0.png)
 
 ### Stats
 
