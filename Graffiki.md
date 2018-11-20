@@ -1,9 +1,9 @@
 ## OpMon N°22
 * Etymology : Graffiti + Kiki
 * French Name : Gouachtiti, Etymology : Gouache + Ouistiti 
-* Description EN : WIP
+* Description EN : Graffiki is a little monkey who like tag everywhere and has a stroke of pencil !
 * Description FR : Gouachtiti est un petit singe qui aime taguer partout et a un sacré coup de crayon !
-* Description FR (around the story end) : WIP
+* Description FR (around the story end) : Vous savez d’où viennent la peinture de ses pinceaux ? Du sang des autres OpMons.
 
 * Type ![Neutral](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/battle/types/NEUTRAL.png)
 ### Sprites
