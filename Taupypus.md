@@ -1,8 +1,8 @@
 ## OpMon N°13
 * Etymology : Taupe + Platypus
 * French Name : Ornitaupe, Etymology : Ornithorynque + Taupe 
-* Description EN : WIP
-* Description FR : Cet OpMon creuse des tunnels à l'aide de sa queue plate, grâce à cela, son espece a developper dans cette queue une grande force.
+* Description EN : This OpMon dig tunnels with his falt tail, thanks to this his species has develop a big strenght in this tail
+* Description FR : Cet OpMon creuse des tunnels à l'aide de sa queue plate, grâce à cela, son espece a developper dans cette queue, une grande force.
 * Description FR (around the story end) : Une tradition de ses OpMons est de crever les yeux des petits Ornitaupes à la naissance, pour ne plus être géné par l’entrée de l’eau dans les yeux des enfants. 
 
 * Type ![Neutral](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/battle/types/NEUTRAL.png) ![Liquid](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/battle/types/LIQUID.png)
