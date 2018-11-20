@@ -1,7 +1,7 @@
 ## OpMon N°47
 * Etymology : Pillow + Lower
 * French Name : Coussinou, Etymology : Ai-je besoin de le préciser ?
-* Description EN : WIIP
+* Description EN : WIP
 * Description FR : WIP
 * Type ![Nuetral](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/battle/types/NEUTRAL.png)
 ### Sprites
