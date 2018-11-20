@@ -1,9 +1,9 @@
 ## OpMon N°18
 * Etymology : Squid + Mind
 * French Name : Calame, Etymology : Calamar + Âme
-* Description EN : WIP
+* Description EN : Squind like to go on his enemys head, we don't know why but at the end his enemys are asleep or dead. 
 * Description FR : Calame aime aller sur la tête de ses ennemis, on ne sais pas pourquoi, mais par la suite, les ennemis sont endormi, ou morts.
-* Description FR (around the story end) : Ce mignon petit OpMon asire les âmes de ses ennemis et les recrache pour les attaquer.
+* Description FR (around the story end) : Ce mignon petit OpMon aspire les âmes de ses ennemis et les recrache pour les attaquer.
 
 * Type ![TOXIC](https://raw.githubusercontent.com/OpMonTeam/OpMon/develop/data/sprites/battle/types/TOXIC.png) ![LIQUID](https://raw.githubusercontent.com/OpMonTeam/OpMon/develop/data/sprites/battle/types/LIQUID.png)
 ### Sprites
