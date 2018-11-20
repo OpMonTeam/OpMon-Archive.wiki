@@ -31,6 +31,11 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
 <br/>
 
+### 18 - 21 Novembre 2018
+
+* Ajout des sprites de l'écran de choix du starter
+* Ajout de descriptions anglaise
+
 ### 13 - 17 Novembre 2018
 
 * Remaniment des numeros d'OpDex en accord avec l'équipe OpMon (Cheesecake, Lebordelic, Navet56, Cyrion, imZERKKA, Dogmotion et Imperator (ajout de 10 nouvelles places et changements de certains numeros)
