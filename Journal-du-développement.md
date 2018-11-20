@@ -35,6 +35,7 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 
 * Ajout des sprites de l'écran de choix du starter
 * Ajout de descriptions anglaise
+* Externalisation des attaques
 
 ### 13 - 17 Novembre 2018
 
