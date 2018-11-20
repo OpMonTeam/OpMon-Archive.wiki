@@ -1,8 +1,8 @@
 ## OpMon N°47
 * Etymology : Holdall + Tall
 * French Name : Grosac, Etymology : Ai-je besoin de le préciser ?
-* Description EN : WIP
-* Description FR : WIP
+* Description EN : He eat your dreams.
+* Description FR : Il dévore tes rêves.
 * Type ![Neutral](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/battle/types/NEUTRAL.png) ![Magic](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/battle/types/MAGIC.png)
 ### Sprites 
 ![Rosarin front](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/48-1.png)![--back sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/48-0.png)
