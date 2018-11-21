@@ -43,4 +43,7 @@
 |  |  |
 |  |  |
 
+### Concept art
+
+![Concept art by Qwam](https://cdn.discordapp.com/attachments/366584022299836419/514797674973888524/Masakre.png)
 _Contributors : Qwam, Lebordelic_
