@@ -2,7 +2,7 @@
 * Etymology : Spectrum + Mask 
 * French name : Massakre (etymolgy: Mask + Massacre)
 * Description EN : WIP
-* Description FR : Son masque rieur cache aussi bien sa identité que ses malices.
+* Description FR : WIP
 * Type ![Burning](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/battle/types/BURNING.png) ![Ghost](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/battle/types/GHOST.png)
 ### Sprites
 ![--Front sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/50-1.png)![--back sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/50-0.png)
