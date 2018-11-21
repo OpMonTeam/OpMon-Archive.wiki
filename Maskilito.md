@@ -43,4 +43,7 @@
 |  |  |
 |  |  |
 
+### Concept art
+
+![Concept art by Qwam](https://cdn.discordapp.com/attachments/366584022299836419/514797401257541633/Maskilito.png)
 _Contributors : Qwam, Lebordelic_
