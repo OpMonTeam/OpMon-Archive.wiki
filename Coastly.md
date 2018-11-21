@@ -8,7 +8,7 @@
 
 * Type ![Ghost](https://raw.githubusercontent.com/OpMonTeam/OpMon/develop/data/sprites/battle/types/GHOST.png)
 ### Sprites
-![Coastly front](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/39-1.png)![--back sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/39-0.png)
+![Coastly front](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/41-1.png)![--back sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/41-0.png)
 
 ### Stats
 
@@ -29,7 +29,7 @@
 
 | Coastly                          | Vestpirit          | Anoraith
 | -------------------------------- | ---------------------------- |------------------------------------
-| ![Error](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/39-1.png) | ![WIP](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/40-1.png) | ![WIP](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/41-1.png) |
+| ![Error](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/41-1.png) | ![WIP](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/42-1.png) | ![WIP](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/43-1.png) |
 
 ### Attacks by levels
 
