@@ -52,7 +52,7 @@ _Work in progress !_
 * 47 : [Pillower](https://github.com/cyrioncentori/OpMon/wiki/Pillower)
 * 48 : [Holtall](https://github.com/cyrioncentori/OpMon/wiki/Holtall)
 * 49 : [Maskilito](https://github.com/cyrioncentori/OpMon/wiki/Maskilito)
-* 50 : [Spektromask](https://github.com/cyrioncentori/OpMon/wiki/Spektromask)
+* 50 : [Spectromask](https://github.com/cyrioncentori/OpMon/wiki/Spectromask)
 * 51 : [Name not defined](https://github.com/cyrioncentori/OpMon/wiki/)
 * 52 : [Name not defined](https://github.com/cyrioncentori/OpMon/wiki/)
 * 53 : [Name not defined](https://github.com/cyrioncentori/OpMon/wiki/)
