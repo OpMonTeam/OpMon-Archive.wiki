@@ -45,4 +45,8 @@
 |  |  |
 |  |  |
 
-_Contributors : Aerzia (OPMon)_
+### Concept art
+
+![Concept art](https://scontent-cdg2-1.xx.fbcdn.net/v/t35.18174-12/17349356_397286770640233_1379271575_o.jpg?_nc_cat=101&_nc_ht=scontent-cdg2-1.xx&oh=6b432974b909c7c4f496934200ace3ec&oe=5BF7BB08)
+by Silvermoon
+_Contributors : Aerzia (OPMon), Silvermoon_
