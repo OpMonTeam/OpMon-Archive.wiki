@@ -36,6 +36,7 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 * Ajout des sprites de l'écran de choix du starter
 * Ajout de descriptions anglaise
 * Externalisation des attaques
+* AJout de 2 OpMons (Concept art par Qwam)
 
 ### 13 - 17 Novembre 2018
 
@@ -43,7 +44,7 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 * Ajout de 3 OpMons
 * Ajout de l'écran des Controles (à améliorer)
 * Correction d'un bug dans l'ecran des credits
-* AJout de Qwam, crétrice de 2 OpMons, dans les crédits
+* AJout de Qwam, créatrice de 2 OpMons, dans les crédits
 
 ### 12 Novembre 2018
 
