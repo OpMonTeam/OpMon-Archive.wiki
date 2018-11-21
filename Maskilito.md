@@ -1,0 +1,46 @@
+## OpMon N°49
+* Etymology : Spectrum + Mask 
+* French name : Massakre (etymolgy: Mask + Massacre)
+* Description EN : WIP
+* Description FR : Son masque rieur cache aussi bien sa identité que ses malices.
+* Type ![Burning](https://https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/battle/types/BURNING.png)(https://https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/battle/types/MENTAL.png)
+### Sprites
+![--Front sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/49-1.png)![--back sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/49-0.png)
+
+### Stats
+
+| Standard                         |   For this OpMon             |
+| -------------------------------- | ---------------------------- |
+| Height and weight                |   0.5m and 14 kg            |
+| EVs                              |   1 * DEFSPE                 |
+| XP                               | 93, 1000000 at the 100th level |
+| Catch rate                       | 45                           |
+| HP                       | ?                           |
+| ATK                       | ?                           |
+| DEF                       | ?                           |
+| ATKSPE                       | ?                           |
+| DEFSPE                       | ?                           |
+| SPEED                       | ?                           |
+
+### Evolution 
+
+| Maskilito                          |   Spectrumask                |
+| -------------------------------- | ---------------------------- |
+| ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/4-1.png) | ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/5-1.png) |
+
+### Attacks by levels
+
+| Level       | Attack     |
+| ----------- | ---------- |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+
+_Contributors : Qwam, Lebordelic_
