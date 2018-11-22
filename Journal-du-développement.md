@@ -31,8 +31,9 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
 <br/>
 
-### 18 - 21 Novembre 2018
+### 18 - 22 Novembre 2018
 
+* Ajout de plusieurs animations de clins d'oeils d'OpMons
 * Ajout des sprites de l'écran de choix du starter
 * Ajout de descriptions anglaise
 * Externalisation des attaques
