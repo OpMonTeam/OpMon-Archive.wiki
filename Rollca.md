@@ -1,5 +1,6 @@
 ## OpMon N°9
 * Etymology : Roll + Orca
+* French name : Orcean, étymologie : Orque + Océan
 * Description EN : Rollca like swimming in front of littorals, in research of humans to hug.
 * Description FR : Orcean aime nager près des côtes, à la recherche d'humains à caliner
 * Type ![LIQUID](https://raw.githubusercontent.com/OpMonTeam/OpMon/develop/data/sprites/battle/types/LIQUID.png)
