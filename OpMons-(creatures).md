@@ -3,6 +3,7 @@ OpMons are mostly animal-like creatures, their origins are currently unknown, bu
 Here is a list of some OpMons discovered until today :
 ## The List
 _Work in progress !_
+_ :-1: = Not impleted_
 * 1 : [Rosarin](https://github.com/cyrioncentori/OpMon/wiki/Rosarin)
 * 2 : [Toxiris](https://github.com/cyrioncentori/OpMon/wiki/Toxiris)
 * 3 : [Ninjasmine](https://github.com/cyrioncentori/OpMon/wiki/Ninjasmine)
@@ -13,7 +14,7 @@ _Work in progress !_
 * 8 : [Dolsea](https://github.com/cyrioncentori/OpMon/wiki/Dolsea)
 * 9 : [Rollca](https://github.com/cyrioncentori/OpMon/wiki/Rollca)
 * 10 : [Spoilurm](https://github.com/cyrioncentori/OpMon/wiki/Spoilurm)
-* 11 : [SpoilurmEvo1 :-1: ](https://github.com/cyrioncentori/OpMon/wiki/)
+* 11 : [SpoilurmEvo1 :-1:  ](https://github.com/cyrioncentori/OpMon/wiki/)
 * 12 : [SpoliurmEvo2 :-1: ](https://github.com/cyrioncentori/OpMon/wiki/)
 * 13 : [Taupypus](https://github.com/cyrioncentori/OpMon/wiki/Taupypus)
 * 14 : [TaupypusEvo :-1: ](https://github.com/cyrioncentori/OpMon/wiki/)
