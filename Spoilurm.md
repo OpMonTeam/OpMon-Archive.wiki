@@ -4,7 +4,7 @@
 * Description EN : Spoilurm disguise themselves as apples, and wait in trees to eat the Grasstrawppers.
 * Description FR : Les Verpommes adorent aller dans les arbres pour faire semblant d'être des pommes, pour manger des Sautinelles.
 
-* Type ![Bug](https://cdn.bulbagarden.net/upload/c/c8/BugIC_Big.png) ![Rock](https://cdn.bulbagarden.net/upload/c/ce/RockIC_Big.png)
+* Type ![Bug](https://raw.githubusercontent.com/OpMonTeam/OpMon/develop/data/sprites/battle/types/BUG.png)
 ### Sprites
 ![Spoilurm front](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/10-1.png)![--back sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/10-0.png)
 
@@ -25,7 +25,7 @@
 
 ### Evolution 
 
-| Verpmme                          |   Name not defined            |      Name not defined         |
+| Spoilurm                          |   Name not defined            |      Name not defined         |
 | -------------------------------- | ---------------------------- | ----------------------- |
 | ![Error](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/10-1.png) | ![WIP](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/11-1.png) | ![WIP](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/12-1.png) |
 
