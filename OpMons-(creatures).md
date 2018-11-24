@@ -3,7 +3,8 @@ OpMons are mostly animal-like creatures, their origins are currently unknown, bu
 Here is a list of some OpMons discovered until today :
 ## The List
 _Work in progress !_
-_ :-1: = Not impleted_
+:-1: = Not impleted
+
 * 1 : [Rosarin](https://github.com/cyrioncentori/OpMon/wiki/Rosarin)
 * 2 : [Toxiris](https://github.com/cyrioncentori/OpMon/wiki/Toxiris)
 * 3 : [Ninjasmine](https://github.com/cyrioncentori/OpMon/wiki/Ninjasmine)
