@@ -31,6 +31,11 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
 <br/>
 
+### 23 - 26 Novembre 2018
+
+* Amélioration de la musique de Faubourg Euvi
+* Correction du nom de Oursiflame pour les traductions étrangères : Oursiflamme -> Furnursus (nom anglais)
+
 ### 18 - 22 Novembre 2018
 
 * Ajout de plusieurs animations de clins d'oeils d'OpMons
