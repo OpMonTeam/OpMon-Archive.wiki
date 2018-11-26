@@ -20,3 +20,34 @@ Les sprites d'OpMons font 100px/100px, il faut penser à la taille de son OpMon,
 * Exemple de sprite petit : ![Rosarin](https://raw.githubusercontent.com/OpMonTeam/OpMon/develop/data/sprites/opmons/1-1.png)
 * Exemple de sprite grand :![Calcinours](https://raw.githubusercontent.com/OpMonTeam/OpMon/develop/data/sprites/opmons/6-1.png)
 
+Les 2 respecte les 100px max.
+
+## Stats
+
+Pour les stats, il suffit de copier ce code :   
+`{
+    "HP":33,
+    "atk":136,
+    "atkSpe":1,
+    "captureRate":3,
+    "curve":1250000,
+    "def":0,
+    "defSpe":1,
+    "evolution":{
+      "level":80,
+      "species":-1,
+      "type":"level"
+    },
+    "evs":[
+      6
+    ],
+    "expGiven":0,
+    "height":0.0,
+    "opDex":0,
+    "spe":29,
+    "types":[
+      9,
+      17
+    ],
+    "weight":0.0
+},`
