@@ -52,3 +52,4 @@ Pour les stats, il suffit de copier ce code :
     ],
     "weight":0.0
 },  `
+Et de remplacer les valeurs
