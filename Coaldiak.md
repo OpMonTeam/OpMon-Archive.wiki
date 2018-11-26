@@ -3,7 +3,8 @@
 * Etymology : Coal + Kodiak bear
 * Description EN : WIP
 * Description FR : Cet ours serait capable de mettre à feu et à sang n'importe quoi… 
-* Type ![Fire](https://cdn.bulbagarden.net/upload/2/26/FireIC_Big.png)![Fight](https://cdn.bulbagarden.net/upload/6/67/FightingIC_Big.png)
+* Type ![Burning](https://raw.githubusercontent.com/OpMonTeam/OpMon/develop/data/sprites/battle/types/BURNING.png)
+![Fight](https://raw.githubusercontent.com/OpMonTeam/OpMon/develop/data/sprites/battle/types/FIGHT.png)
 ### Sprites
 ![--Front sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/6-1.png)![--back sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/6-0.png)
 
