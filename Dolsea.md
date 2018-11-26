@@ -3,7 +3,7 @@
 * French name : Deaulfin, etymology : Eau + Dolfin
 * Description EN : WIP
 * Description FR : Il peut cracher de l'eau grâce à sa queue, le jet est tellement puissant qu'il peut se déplacer sur terre.
-* Type ![Water](https://cdn.bulbagarden.net/upload/5/56/WaterIC_Big.png)
+* Type ![Liquid](https://raw.githubusercontent.com/OpMonTeam/OpMon/develop/data/sprites/battle/types/LIQUID.png)
 ### Sprites
 ![Rosarin front](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/8-1.png)![--back sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/8-0.png)
 
