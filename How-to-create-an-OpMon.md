@@ -25,29 +25,30 @@ Les 2 respecte les 100px max.
 ## Stats
 
 Pour les stats, il suffit de copier ce code :   
-`{
-    "HP":33,</br>
-    "atk":136,</br>
-    "atkSpe":1,</br>
-    "captureRate":3,</br>
-    "curve":1250000,</br>
-    "def":0,</br>
-    "defSpe":1,</br>
-    "evolution":{</br>
-      "level":80,</br>
-      "species":-1,</br>
-      "type":"level"</br>
-    },</br>
-    "evs":[</br>
-      6</br>
-    ],</br>
-    "expGiven":0,</br>
-    "height":0.0,</br>
-    "opDex":0,</br>
-    "spe":29,</br>
-    "types":[</br>
-      9,</br>
-      17</br>
-    ],</br>
-    "weight":0.0</br>
-},`
+
+{
+    "HP":33,
+    "atk":136,
+    "atkSpe":1,
+    "captureRate":3,
+    "curve":1250000,
+    "def":0,
+    "defSpe":1,
+    "evolution":{
+      "level":80,
+      "species":-1,
+      "type":"level"
+    },
+    "evs":[
+      6
+    ],
+    "expGiven":0,
+    "height":0.0,
+    "opDex":0,
+    "spe":29,
+    "types":[
+      9,
+      17
+    ],
+    "weight":0.0
+},
