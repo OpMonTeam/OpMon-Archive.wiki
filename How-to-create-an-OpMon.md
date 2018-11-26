@@ -25,7 +25,7 @@ Les 2 respecte les 100px max.
 ## Stats
 
 Pour les stats, il suffit de copier ce code :   
-
+`
 {
     "HP":33,
     "atk":136,
@@ -51,4 +51,4 @@ Pour les stats, il suffit de copier ce code :
       17
     ],
     "weight":0.0
-},
+},  `
