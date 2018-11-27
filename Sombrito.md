@@ -23,7 +23,7 @@
 
 ### Evolution 
 
-| Maskilito                          |   Demoriachi                |
+| Sombrito                          |   Demoriachi                |
 | -------------------------------- | ---------------------------- |
 | ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/51-1.png) | ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/52-1.png) |
 
