@@ -1,0 +1,48 @@
+## OpMon N°51
+* Etymology : Sombrero + Ito (petit)
+* Description EN : WIP
+* Description FR : WIP
+* Type ![Burning](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/battle/types/BURNING.png) 
+### Sprites
+![--Front sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/51-1.png)![--back sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/51-0.png)
+
+### Stats
+
+| Standard                         |   For this OpMon             |
+| -------------------------------- | ---------------------------- |
+| Height and weight                |   0.4m and 12 kg            |
+| EVs                              |   1 * DEFSPE                 |
+| XP                               | 93, 1000000 at the 100th level |
+| Catch rate                       | 45                           |
+| HP                       | ?                           |
+| ATK                       | ?                           |
+| DEF                       | ?                           |
+| ATKSPE                       | ?                           |
+| DEFSPE                       | ?                           |
+| SPEED                       | ?                           |
+
+### Evolution 
+
+| Maskilito                          |   Demoriachi                |
+| -------------------------------- | ---------------------------- |
+| ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/51-1.png) | ![rf](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/52-1.png) |
+
+### Attacks by levels
+
+| Level       | Attack     |
+| ----------- | ---------- |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+
+### Concept art
+
+![Concept art by Lebordelic & Qwam](https://cdn.discordapp.com/attachments/366584022299836419/514797401257541633/Sombrito.png)
+_Contributors : Lebordelic, Qwam_
