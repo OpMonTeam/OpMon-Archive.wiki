@@ -31,11 +31,12 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
 <br/>
 
-### 23 - 26 Novembre 2018
+### 23 - 27 Novembre 2018
 
 * Amélioration de la musique de Faubourg Euvi
-* Correction du nom de Oursiflame pour les traductions étrangères : Oursiflamme -> Furnursus (nom anglais)
+* Correction du nom de Oursiflamme pour les traductions étrangères : Oursiflamme -> Furnursus (nom anglais)
 * Ajout de 2 OpMons créé par Lebordelic et designé par Qwam : Sombrito et Demoriachi
+* Travail sur l'externalisation des items ( reprogrammation du système d'item)
 
 ### 18 - 22 Novembre 2018
 
