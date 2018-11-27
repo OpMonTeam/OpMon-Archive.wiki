@@ -44,5 +44,5 @@
 
 ### Concept art
 
-![Concept art by Lebordelic & Qwam](https://cdn.discordapp.com/attachments/366584022299836419/514797401257541633/Sombrito.png)
+![Concept art by Lebordelic & Qwam](https://cdn.discordapp.com/attachments/366584022299836419/516704758455861248/Sombrito.png)
 _Contributors : Lebordelic, Qwam_
