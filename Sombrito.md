@@ -10,10 +10,10 @@
 
 | Standard                         |   For this OpMon             |
 | -------------------------------- | ---------------------------- |
-| Height and weight                |   0.4m and 12 kg            |
+| Height and weight                |   0.4m and 12 kg             |
 | EVs                              |   1 * DEFSPE                 |
-| XP                               | 93, 1000000 at the 100th level |
-| Catch rate                       | 45                           |
+| XP                               | 60, 800000 at the 100th level|
+| Catch rate                       | 100                          |
 | HP                       | ?                           |
 | ATK                       | ?                           |
 | DEF                       | ?                           |
