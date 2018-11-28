@@ -12,7 +12,7 @@
 | -------------------------------- | ---------------------------- |
 | Height and weight                |   0.8m and 19 kg             |
 | EVs                              |   3 * DEFSPE                 |
-| XP                               | 89, 800000 at the 100th level|
+| XP                               | 89, 1000000 at the 100th level|
 | Catch rate                       | 21                          |
 | HP                       | ?                           |
 | ATK                       | ?                           |
