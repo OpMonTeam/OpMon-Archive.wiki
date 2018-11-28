@@ -1,10 +1,10 @@
-## OpMon N°51
+## OpMon N°52
 * Etymology : Demon + Mariachi
 * Description EN : WIP
 * Description FR : WIP
 * Type ![Ghost](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/battle/types/GHOST.png)  
 ### Sprites
-![--Front sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/51-1.png)![--back sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/51-0.png)
+![--Front sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/52-1.png)![--back sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/52-0.png)
 
 ### Stats
 
