@@ -23,7 +23,7 @@ _Work in progress !_
 * 16 : [GrasstrawpperEvo1 :-1: ](https://github.com/cyrioncentori/OpMon/wiki/)
 * 17 : [GrasstrawpperEvo2 :-1: ](https://github.com/cyrioncentori/OpMon/wiki/)
 * 18 : [Squind](https://github.com/cyrioncentori/OpMon/wiki/Squind)
-* 19 : [SquindEvo :-1: ](https://github.com/cyrioncentori/OpMon/wiki/)
+* 19 : [Octopirit](https://github.com/cyrioncentori/OpMon/wiki/Octopirit)
 * 20 : [Chibiro](https://github.com/cyrioncentori/OpMon/wiki/Chibiro)
 * 21 : [Fatoro](https://github.com/cyrioncentori/OpMon/wiki/Fatoro)
 * 22 : [Graffiki](https://github.com/cyrioncentori/OpMon/wiki/Graffiki)
