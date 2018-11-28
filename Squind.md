@@ -26,9 +26,9 @@
 
 ### Evolution 
 
-| Squind                          |   Name not defined            |      Name not defined         |
-| -------------------------------- | ---------------------------- | ----------------------- |
-| ![Error](https://raw.githubusercontent.com/OpMonTeam/OpMon/develop/data/sprites/opmons/18-1.png) | ![WIP]https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/Resources/NPCs/OpMons/TODO_face.png) | ![WIP](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/Resources/NPCs/OpMons/TODO_face.png) |
+| Squind                          |   Octopirit            | 
+| -------------------------------- | ---------------------------- |
+| ![Error](https://raw.githubusercontent.com/OpMonTeam/OpMon/develop/data/sprites/opmons/18-1.png) | ![WIP](https://raw.githubusercontent.com/OpMonTeam/OpMon/develop/data/sprites/opmons/19-1.png) |
 
 ### Attacks by levels
 
