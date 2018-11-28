@@ -1,5 +1,5 @@
 ## OpMon N°51
-* Etymology : Sombrero + Ito (petit)
+* Etymology : Demon + Mariachi
 * Description EN : WIP
 * Description FR : WIP
 * Type ![Ghost](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/battle/types/GHOST.png)  
