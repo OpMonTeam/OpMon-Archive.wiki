@@ -1,6 +1,6 @@
 ## OpMon N°18
 * Etymology : Squid + Mind
-* French Name : Calame, Etymology : Calamar + Âme
+* French Name : Calâme, Etymology : Calamar + Âme
 * Description EN : Squind like to go on his enemys head, we don't know why but at the end his enemys are asleep or dead. 
 * Description FR : Calame aime aller sur la tête de ses ennemis, on ne sais pas pourquoi, mais par la suite, les ennemis sont endormi, ou morts.
 * Description FR (around the story end) : Ce mignon petit OpMon aspire les âmes de ses ennemis et les recrache pour les attaquer.
