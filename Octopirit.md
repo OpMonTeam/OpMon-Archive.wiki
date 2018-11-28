@@ -1,6 +1,6 @@
 ## OpMon N°19
 * Etymology : Octopus + Spirit
-* French Name : Krakâme, Etymology : Kraken + Âme
+* French Name : Krakésprit, Etymology : Kraken + Esprit
 * Description EN : WIP
 * Description FR : WIP
 * Description FR (around the story end) : WIP
