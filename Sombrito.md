@@ -1,5 +1,5 @@
 ## OpMon N°51
-* Etymology : Sombrero + Ito (petit)
+* Etymology : Sombrero + Ito (small in japanese)
 * Description EN : WIP
 * Description FR : WIP
 * Type ![Burning](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/battle/types/BURNING.png) 
