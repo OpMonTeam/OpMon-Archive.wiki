@@ -1,9 +1,9 @@
-__## Windows__
+## Windows
 * [With CMAKE](https://github.com/cyrioncentori/OpMon/wiki/CMake-Windows-Compilation)
 * [With Visual Studio](https://github.com/cyrioncentori/OpMon/wiki/Visual-Studio-Compilation)
 * You do not want to compile ? Versions are compiled every week for you [here](https://github.com/cyrioncentori/Site-OpMon/tree/develop/opmon-unstable)
-__## GNU/Linux__
-__### All GNU/Linux distributions :__
+## GNU/Linux
+### All GNU/Linux distributions :
 * Install the dependencies according to your GNU/Linux system, [click here](https://github.com/cyrioncentori/OpMon/wiki/Dependencies) to show the dependencies.
 * Download the [OpMon repository](https://github.com/cyrioncentori/OpMon/archive/develop.zip)
 * Extract!
@@ -43,4 +43,4 @@ openSUSE users can add games repos and install OpMon like this:
 * Generate a Makefile to compile with CMake : `cmake`
 * Compile OpMon : `make`
 * Copy the `data` folder in which `opmon` executable file is located.
-* Start OpMon!
+* Start OpMon! :+1: 
