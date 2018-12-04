@@ -31,7 +31,7 @@ openSUSE users can add games repos and install OpMon like this:
    rpms can currently be downloaded [here](https://build.opensuse.org/package/binaries/games/opmon/openSUSE_Leap_15.0)
 
    Here you can see recipe to build the rpm [Here (Github)](https://github.com/OpMonTeam/OpMon/blob/develop/installers/rpm/opmon.spec)
-   or [here (OpenSUSe](https://build.opensuse.org/package/show/games/opmon)
+   or [here (OpenSUSE)](https://build.opensuse.org/package/show/games/opmon)
 
   _by jubalh_
 
