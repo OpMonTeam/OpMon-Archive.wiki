@@ -36,7 +36,7 @@ openSUSE users can add games repos and install OpMon like this:
   _by jubalh_
 
 ## Mac OS
- Please fix me ! (suggest us your modifications on the [discord](https://discord.gg/XwyKFzh))
+ __Please fix me ! (suggest us your modifications on the [discord](https://discord.gg/XwyKFzh))__
 * Install [SFML](https://www.sfml-dev.org/download.php) (click on SFML 2.x.x  then on Download in the mac section) and  [CMake](https://www.youtube.com/watch?v=sK4sVg4SRsg) for macOS.
 * Install OpMon dependancies (gcc, libstdc++, [smpeg librairy](https://brewinstall.org/Install-smpeg-on-Mac-with-Brew/))
 * Download OpMon [here.](https://github.com/cyrioncentori/OpMon/archive/develop.zip)
