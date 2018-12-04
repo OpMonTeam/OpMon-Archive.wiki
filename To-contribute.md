@@ -1,27 +1,28 @@
 # How to help us
 __We need your help to create a nice free RPG for all.__
+
 We need everyone: Beta testers, programmers, graphic artists, musicians but also people to create OpMons or Pokemon strategy professionals to help us create balanced OpMons.
 ## Programmers
-The game is coded in C ++ and uses the SFML library for graphics. You can see [here](https://github.com/cyrioncentori/OpMon/wiki/My-way-to-programming) the way of programming of the main programmer, Cyrion.
+The game is coded in __C++__ and uses the SFML library for graphics. You can see [here](https://github.com/cyrioncentori/OpMon/wiki/My-way-to-programming) the way of programming of the main programmer, Cyrion.
 And [here](https://github.com/cyrioncentori/OpMon/blob/develop/CONTRIBUTING.md) the way to propose your changes, which will be taken into account as quickly as possible (usually in less than 2 days).
 * [Code documentation](http://opmon-game.ga/pages/doc/)
 * [Things to do](https://github.com/cyrioncentori/OpMon/projects)
 
 Tips if you want to improve the code : 
-* Searching for TODO commentaries in the code
+* Searching for __TODO__ commentaries in the code
 * Just ask if you want to do something else ([Discord, IRC or mail](https://opmon-game.ga/#contact2))
 ## Graphic artists
-The OpMon graphics are available [here](https://github.com/cyrioncentori/OpMon/tree/develop/Resources), all the landscape sprites are in the [tileset](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/Resources/Map%20projects/tileset.png)
+The OpMon graphics are available [here](https://github.com/cyrioncentori/OpMon/tree/develop/Resources), all the landscape sprites are in the [tileset](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/Resources/Map%20projects/tileset.png).
 We need to have :
-* New type of buildings (battle arena for example)
+* New types of buildings (battle arena for example)
 * New NPCs
 * New OpMons (enjoy yourself !)
-* And many others ! To know what to do urgently, contact us on the [discord](https://discord.gg/XwyKFzh)
+* And many others ! To know what to do urgently, contact us on the [discord.](https://discord.gg/XwyKFzh)
 ## Musicians
 We are hoping to do a game with very diversified music, made by many different artists. Currently, only the developers have done music for the game, but if you have some talent you want to share, go ahead and create music for the game !<br/>
 All the music of the game are available [here](https://github.com/cyrioncentori/OpMon/tree/develop/Resources/Musics)
 
-## Pokemon strategists
+## Pokemon strategists :
 
 If you know Pokemon strategy, you can help by looking at the OPMons stats [here](https://github.com/cyrioncentori/OpMon/wiki/OpMons-(creatures)). Send your changes by mail rather than directly in the wiki, so we will be able to talk about it.
 ### Mails : 
