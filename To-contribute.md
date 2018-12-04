@@ -1,5 +1,5 @@
 # How to help us
-We need your help to create a nice free rpg for all.
+__We need your help to create a nice free RPG for all.__
 We need everyone: Beta testers, programmers, graphic artists, musicians but also people to create OpMons or Pokemon strategy professionals to help us create balanced OpMons.
 ## Programmers
 The game is coded in C ++ and uses the SFML library for graphics. You can see [here](https://github.com/cyrioncentori/OpMon/wiki/My-way-to-programming) the way of programming of the main programmer, Cyrion.
