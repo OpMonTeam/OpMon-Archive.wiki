@@ -6,3 +6,4 @@
 | Badges and gym system (but with different names)    | Difficulty level increasing with badges, with a "tier" system |
 | General gameplay                                    | Much more open world         |
 | Some items and attacks                              | Big post-league adventure    |
+| | Free and open |
