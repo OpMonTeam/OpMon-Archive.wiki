@@ -1,12 +1,11 @@
-## Graphic / Game design TO DO list
+## Graphic / Game design TO-DO list:
 
-* Do the back sprites of the OPMons
-* Do the sprites of Qwam OpMons
+* Do the back sprites of OPMons
 * Create a harmonic graphic design between the interface and the Overworld
 * OpMons :1st_place_medal: 
-* We must to do :
-  - 1 opmons in Ground
-  - 2 opmons in Cold
-  - 3 opmons in Metal (Metal spider by KuroK3NCHI)
-  - 3 opmons in Ghost (WIP by Cheesecake)
-  - 1 opmon in Mineral
+* We must do :
+  - 1 Ground type OpMon
+  - 2 Cold type OpMons
+  - 3 Metal type OpMons - (Metal spider by KuroK3NSHI)
+  - 3 Ghost type OpMons - (WIP by Cheesecake)
+  - 1 Mineral type OpMon
