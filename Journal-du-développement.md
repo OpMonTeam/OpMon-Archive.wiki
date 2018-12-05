@@ -30,8 +30,18 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------novembre-2016-------">Novembre 2016</a><br/>
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
 <br/>
-### 28 Novembre 2018
 
+### 1- 5 Decembre 2018
+
+* Fin du travail d'externalization et du nouveau système d'items
+* Documentation d'OpMons
+* Travail sur les évolutions de Verpomme
+
+- <a href="#-------decembre-2018-------">Decembre 2018</a><br/>
+
+### 28 - 30 Novembre 2018
+
+* Ajout de l'item de soin dans le nouveau système d'item
 * Ajout de 2 OpMons créés par Lebordelic et designés par Qwam
 * Ajout de l'évolution de Calâme : Krakésprit (Octopirit en anglais) créé par Navet56
 
