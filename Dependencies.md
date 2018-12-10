@@ -1,5 +1,5 @@
 To work, OpMon needs dependencies.<br/>
-On Windows, they are with the folder `OpMon`.<br/>
+On Windows, they are with the folder `installers/windows`.<br/>
 But on Linux, they must be installed.
 
 ---------------------------------------------------------------------------------------
