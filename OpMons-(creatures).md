@@ -3,7 +3,7 @@ OpMons are mostly animal-like creatures, their origins are currently unknown, bu
 Here is a list of some OpMons discovered until today :
 ## The List
 _Work in progress !_
-:-1: = Not impleted
+:-1: = Not implemented
 
 * 1 : [Rosarin](https://github.com/cyrioncentori/OpMon/wiki/Rosarin)
 * 2 : [Toxiris](https://github.com/cyrioncentori/OpMon/wiki/Toxiris)
@@ -48,8 +48,8 @@ _Work in progress !_
 * 41 : [Coastly](https://github.com/cyrioncentori/OpMon/wiki/Coastly)
 * 42 : [CoastlyEvo1 :-1: ](https://github.com/cyrioncentori/OpMon/wiki/)
 * 43 : [CoasltyEvo2 :-1: ](https://github.com/cyrioncentori/OpMon/wiki/)
-* 44 : [Espoonire :-1: ](https://github.com/cyrioncentori/OpMon/wiki/Espoonire)
-* 45 : [Forknight :-1: ](https://github.com/cyrioncentori/OpMon/wiki/Forknight)
+* 44 : [Espoonire ](https://github.com/cyrioncentori/OpMon/wiki/Espoonire)
+* 45 : [Forknight ](https://github.com/cyrioncentori/OpMon/wiki/Forknight)
 * 46 : [Knift :-1: ](https://github.com/cyrioncentori/OpMon/wiki/Knife)
 * 47 : [Pillower](https://github.com/cyrioncentori/OpMon/wiki/Pillower)
 * 48 : [Holtall](https://github.com/cyrioncentori/OpMon/wiki/Holtall)
