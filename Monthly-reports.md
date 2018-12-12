@@ -1,6 +1,15 @@
 This page gathers the monthly reports.
 <br/>
 
+
+<h2>[MONTHLY REPORT] from November 5th to December 15th</h2>
+Late. Again...
+<h3>Accomplished work</h3>
+The externalization is over : all the game's resources have been move in Json files. Meanwhile, Bobor has created the controls menu ! Again, a big thanks to him ! We will slightly improve it's appearance soon. Navet continues to add some OpMons with new contributors.
+<h3>To do next</h3>
+After improving the controls menu's appearance, I will add the side menu in the game. This is the next thing planned for the 0.16.
+<h3>Dev news</h3>
+We're approaching Christmas, so we won't contribute very much during this period. I will take a break between December 29th and January 4th. So, merry christmas to you, and if you don't celebrate it, happy new year ! And, as always, thanks for following the OpMon's development !
 <h2>[MONTHLY REPORT] from October 5th to November 4th</h2>
 <h3>Accomplished work</h3>
 The code is fully commented, and the bugs have been fixed ! It means, it means ? The 0.15.1 is out, yes ! The changelog and the downloads are <a href="https://github.com/OpMonTeam/OpMon/releases/tag/alpha-v0.15.1">here</a> ! We also have a new contributor : Bobor ! Thanks to him !
