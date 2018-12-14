@@ -32,7 +32,7 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
 <br/>
 
-### 1- 5 Decembre 2018
+### 1- 15 Decembre 2018
 
 * Fin du travail d'externalization et du nouveau système d'items
 * Documentation d'OpMons
