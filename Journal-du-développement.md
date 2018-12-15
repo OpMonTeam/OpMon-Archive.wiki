@@ -37,6 +37,7 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 * Fin du travail d'externalization et du nouveau système d'items
 * Documentation d'OpMons
 * Travail sur les évolutions de Verpomme
+* Correction du pull request relatif au menu des controles (au niveau du code)
 
 <h3>-------Decembre 2018-------</h3>
 
