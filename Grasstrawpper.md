@@ -4,7 +4,7 @@
 * Description EN : Unbelievable ! He is able to jump, fly, hover, dig and even blow out! Too bad he is so small, weak, and can be confused with a pebble ...
 * Description FR : Incroyable ! Il est capable de sauter, voler, planer, creuser et même se cammouffler ! Dommage qu'il soit si petit, faible, et qu'on peut le confondre avec un caillou...
 
-* Type ![Bug](https://cdn.bulbagarden.net/upload/c/c8/BugIC_Big.png)
+* Type ![Bug](https://raw.githubusercontent.com/OpMonTeam/OpMon/develop/data/sprites/battle/types/BUG.png)
 ### Sprites
 ![--Sautinelle front--](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/15-1.png)![--back sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/15-0.png)
 
