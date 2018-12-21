@@ -1,7 +1,7 @@
 
 # Journal du développement (FR)
 
-Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout ou modifications sera noté, dans la mesure du possible. Il y a parfois des periodes eclipsées, du fait du manque d'ajouts, ou de travail, ou encore d'oublis. Vous pourrez retrouver un récapitulatif des tous ces ajouts dans les Bilans Mensuels.<br/>
+Voici le journal de développement du jeu à partir du 20/10/2016. Chaque ajout ou modifications sera noté, dans la mesure du possible. Il y a parfois des périodes éclipsées, du fait du manque d'ajouts, ou de travail, ou encore d'oublis. Vous pourrez retrouver un récapitulatif des tous ces ajouts dans les Bilans Mensuels.<br/>
 
 - <a href="#-------decembre-2018-------">Decembre 2018</a><br/>
 - <a href="#-------novembre-2018-------">Novembre 2018</a><br/>
@@ -32,12 +32,19 @@ Voici le journal de developpement du jeu à partir du 20/10/2016. Chaque ajout o
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
 <br/>
 
+
+### 16 - 22 Decembre 2018
+
+* Travail sur un nouveau systeme JS pour la documentation
+* Travail sur la dernière de Verpomme
+* 
+
 ### 1- 15 Decembre 2018
 
 * Fin du travail d'externalization et du nouveau système d'items
 * Documentation d'OpMons
 * Travail sur les évolutions de Verpomme
-* Correction du pull request relatif au menu des controles (au niveau du code)
+* Correction du pull request relatif au menu des contrôles (au niveau du code)
 
 <h3>-------Decembre 2018-------</h3>
 
