@@ -1,7 +1,14 @@
 This page gathers the monthly reports.
 <br/>
 
-
+<h2>[MONTHLY REPORT] from December 15th to January 6th</h2>
+2019 ! Happy new year !
+<h3>Accomplished work</h3>
+We've improved the controls menu a little bit but... except this... we havn't done many things. It's the end of the year, after all.
+<h3>To do next</h3>
+It's the same things than the previous report. I recommend you to take a look at it.
+<h3>Dev news</h3>
+Oh... Many things about us. We will do a big message soon.
 <h2>[MONTHLY REPORT] from November 5th to December 15th</h2>
 Late. Again...
 <h3>Accomplished work</h3>
