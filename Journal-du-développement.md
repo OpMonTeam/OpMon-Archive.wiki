@@ -38,6 +38,7 @@ Voici le journal de développement du jeu à partir du 20/10/2016. Chaque ajout 
 
 ### January 1st to 10th 2019
 
+* New contributor :@sergioag !
 * Added Cocoa framework to macOS executable bundle
 * Fix path name so it works under macOS with case-sensitive filesystem
 * Fixed a compilation error in Xcode
