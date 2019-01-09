@@ -3,6 +3,9 @@
 
 Voici le journal de développement du jeu à partir du 20/10/2016. Chaque ajout ou modifications sera noté, dans la mesure du possible. Il y a parfois des périodes éclipsées, du fait du manque d'ajouts, ou de travail, ou encore d'oublis. Vous pourrez retrouver un récapitulatif des tous ces ajouts dans les Bilans Mensuels.<br/>
 
+
+
+- <a href="#-------january-2019-------">January 2019</a><br/>
 - <a href="#-------decembre-2018-------">Decembre 2018</a><br/>
 - <a href="#-------novembre-2018-------">Novembre 2018</a><br/>
 - <a href="#-------octobre-2018-------">Octobre 2018</a><br/>
@@ -33,11 +36,18 @@ Voici le journal de développement du jeu à partir du 20/10/2016. Chaque ajout 
 <br/>
 
 
-### 16 - 22 Decembre 2018
+### January 1st to 10th 2019
+
+* Added Cocoa framework to macOS executable bundle
+* Fix path name so it works under macOS with case-sensitive filesystem
+* Fixed a compilation error in Xcode
+
+<h3>-------January 2019-------</h3>
+
+### 16 - 31 Decembre 2018
 
 * Travail sur un nouveau systeme JS pour la documentation
-* Travail sur la dernière de Verpomme
-* 
+* Travail sur la dernière évolution de Verpomme
 
 ### 1- 15 Decembre 2018
 
