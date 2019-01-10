@@ -5,7 +5,7 @@
 * Description FR : On ne connait pas la date d'apparition de cet OPMon, certains disent qu'il serait plus vieux que notre planète.
 * Description FR (around the story end) : Ce serait le premier OPMon créé par l'être suprème, Otarie ? Othémoidindoute ? Otribunal ? Othique ? Othon ? Son nom m'echappe...
 
-* Type ![Magic](https://raw.githubusercontent.com/OpMonTeam/OpMon/develop/data/sprites/battle/types/magic.png) ![Dragon](https://raw.githubusercontent.com/OpMonTeam/OpMon/develop/data/sprites/battle/types/dragon.png)
+* Type ![Magic](https://raw.githubusercontent.com/OpMonTeam/OpMon/develop/data/sprites/battle/types/MAGIC.png) ![Dragon](https://raw.githubusercontent.com/OpMonTeam/OpMon/develop/data/sprites/battle/types/DRAGON.png)
 ### Sprites
 ![Nebulba front](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/36-1.png)![--back sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/36-0.png)
 
