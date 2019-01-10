@@ -6,7 +6,7 @@
 
 * Type ![Bug](https://raw.githubusercontent.com/OpMonTeam/OpMon/develop/data/sprites/battle/types/BUG.png)
 ### Sprites
-![Spoilurm front](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/10-1.png)![--back sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/10-0.png)
+![Spoilurm front](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/11-1.png)![--back sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/11-0.png)
 
 ### Stats
 
