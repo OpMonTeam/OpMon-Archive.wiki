@@ -45,4 +45,4 @@
 |  |  |
 |  |  |
 
-_Contributors : Cyrion (OPMon)_, CheeseCake_
+_Contributors : Cyrion (OPMon), CheeseCake_
