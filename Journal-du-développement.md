@@ -36,12 +36,20 @@ Voici le journal de développement du jeu à partir du 20/10/2016. Chaque ajout 
 <br/>
 
 
+### January 11th to 13th 2019
+
+* Added 1 OpMon : Carnapple by Cheesecake
+* Added a few OpMon's back sprites
+* New repo for the site because old repo too heavy
+* Added a new button on the website : Contribution
+
 ### January 1st to 10th 2019
 
-* New contributor :@sergioag !
+* New contributor : @sergioag !
 * Added Cocoa framework to macOS executable bundle
 * Fix path name so it works under macOS with case-sensitive filesystem
 * Fixed a compilation error in Xcode
+* The Dev news is now in English !
 
 <h3>-------January 2019-------</h3>
 
