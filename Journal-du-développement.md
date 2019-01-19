@@ -35,6 +35,14 @@ Voici le journal de développement du jeu à partir du 20/10/2016. Chaque ajout 
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
 <br/>
 
+### January 14th to 20th 2019
+
+* Updated Sombrito front sprite
+* Added Sombrito back sprite
+* Added Cheesecake NPC sprites
+* Added the Controls config menu
+* Work on maps
+* New music : Spectral Forest
 
 ### January 11th to 13th 2019
 
