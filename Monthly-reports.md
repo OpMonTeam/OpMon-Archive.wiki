@@ -1,6 +1,16 @@
 This page gathers the monthly reports.
 <br/>
 
+<h2>[YEARLY REPORT] 2018 </h2>
+
+Here we are again, for the 2018 development recap ! This year has been rich with optimizations and improvements of all kinds, and it was the year of the OpMon battles. Two big versions have been released. The first, in February, has optimized the code by making it cleaner and faster. The second version, released in August, featured the first OpMon test battle. The code is not perfect yet, not even fully documented, but many enhancements have been done to make is more readable and understandable. A lot of new contributors brought us their help, we thank them very much ! Some of them created OpMon, other improved the translations, or even helped on the code. Right now, we are working on the combats improvements and the menu (Controls, in-game menu...) The next version should be out at this year's beginning, if we are fast enough. 
+</br>
+* Navet56's word : My contribution rhythm during 2018 were quite steady, even if it has slowed since last year. However, this year is very likely to be the year where I will work the less on the game, for the lack of time, but I will continue to work and follow the OpMon community anyway, hoping the game stills improving during this year !
+
+* --Cyrion-- Cyriel's word : Hey... Changed my pseudonym, again... There is a reason for that, but I won't talk about it here since it's personal (At least it doesn't change very much, just two letters). Anyway, I won't contribute very much this year too, and the year after, and the first half of the year after. That's a long time, I know, but studies, and all... I will be very busy, but I will continue to work from time to time, don't worry ! After this two years and a half, I will normally be back for more work ! We'll see in the future, who knows what will happen ? 
+
+Anyway, happy 2019 to you and, as always, thank you for following the OpMon's development !
+
 <h2>[MONTHLY REPORT] from December 15th to January 6th</h2>
 2019 ! Happy new year !
 <h3>Accomplished work</h3>
