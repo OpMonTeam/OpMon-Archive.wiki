@@ -35,6 +35,13 @@ Voici le journal de développement du jeu à partir du 20/10/2016. Chaque ajout 
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
 <br/>
 
+
+### January 21th to 24th 2019
+
+* Added a new music : Spectral Forest - Under the woods
+* Added the in-game menu sprite
+* Changed paths and names
+
 ### January 14th to 20th 2019
 
 * Updated Sombrito front sprite
