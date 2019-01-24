@@ -81,6 +81,7 @@ Voici le journal de développement du jeu à partir du 20/10/2016. Chaque ajout 
 * Correction du pull request relatif au menu des contrôles (au niveau du code)
 
 <h3>-------Decembre 2018-------</h3>
+<h4>Before 2019, the development log was in french. Since translating this wouldn't be that useful and long, we recommend you to use Google Translate.</h4>
 
 ### 28 - 30 Novembre 2018
 
