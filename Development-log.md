@@ -36,7 +36,7 @@ Voici le journal de développement du jeu à partir du 20/10/2016. Chaque ajout 
 <br/>
 
 
-### January 21th to 26th 2019
+### January 21th to 31th 2019
 
 * Added a new music : Spectral Forest - Under the woods
 * Work on the in-game menu (sprite and code)
