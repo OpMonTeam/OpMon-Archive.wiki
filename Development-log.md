@@ -5,6 +5,8 @@ Voici le journal de développement du jeu à partir du 20/10/2016. Chaque ajout 
 
 
 
+
+- <a href="#-------february-2019-------">February 2019</a><br/>
 - <a href="#-------january-2019-------">January 2019</a><br/>
 - <a href="#-------decembre-2018-------">Decembre 2018</a><br/>
 - <a href="#-------novembre-2018-------">Novembre 2018</a><br/>
@@ -35,6 +37,14 @@ Voici le journal de développement du jeu à partir du 20/10/2016. Chaque ajout 
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
 <br/>
 
+
+
+### 1 - 7 February 2019
+
+*  Nothing
+
+
+<h3>-------February 2019-------</h3>
 
 ### January 21th to 31th 2019
 
