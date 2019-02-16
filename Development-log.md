@@ -39,9 +39,10 @@ Voici le journal de développement du jeu à partir du 20/10/2016. Chaque ajout 
 
 
 
-### 1 - 7 February 2019
+### 1 - 16 February 2019
 
-*  Nothing
+*  Added a new in game menu design
+* Work on the code of the in-game menu
 
 
 <h3>-------February 2019-------</h3>
