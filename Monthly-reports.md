@@ -1,6 +1,16 @@
 This page gathers the monthly reports.
 <br/>
 
+<h2>[MONTHLY REPORT] from January 19th to March 5th</h2>
+And now you have the menu.
+<h3>Accomplished work</h3>
+At least, we've been more active than the last year's end ! We have added a new music, some OpMon sprites, but, more importantly : we have added the in-game menu ! Ok, right now, you can only go to the setting with it (Allowing you to change the volume, controls, languages, without closing the game, it's already something).
+<h3>To do next</h3>
+First thing I will do : improve the battle system. First, I will add a completely new system for the turn (Instead of "signals" given in the Turn objects, I will create other things, objects containing instructions for the view, you'll see). Secondly, I will add animations. Maybe the attack animations, I don't know yet, but at least, there will be animations. And, last but not least, I will create a script for the end of the battle, because currently it just closes, which is quite annoying.
+<h3>Dev news</h3>
+Nothing really to say for this month and the next month, except that we won't be very active the next week (March 11th to 15th).
+So, as always, thanks for following the OpMon's development !
+
 <h2>[YEARLY REPORT] 2018 </h2>
 
 January 19th 
@@ -24,7 +34,7 @@ Oh... Many things about us. We will do a big message soon.
 <h2>[MONTHLY REPORT] from November 5th to December 15th</h2>
 Late. Again...
 <h3>Accomplished work</h3>
-The externalization is over : all the game's resources have been move in Json files. Meanwhile, Bobor has created the controls menu ! Again, a big thanks to him ! We will slightly improve it's appearance soon. Navet continues to add some OpMons with new contributors.
+The externalization is over : all the game's resources have been moved in Json files. Meanwhile, Bobor has created the controls menu ! Again, a big thanks to him ! We will slightly improve it's appearance soon. Navet continues to add some OpMons with new contributors.
 <h3>To do next</h3>
 After improving the controls menu's appearance, I will add the side menu in the game. This is the next thing planned for the 0.16.
 <h3>Dev news</h3>
