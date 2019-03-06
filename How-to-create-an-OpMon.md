@@ -3,7 +3,8 @@
 
 To create an OpMon, you must first have an idea, a concept that can be interesting to develop. You can rely on animals, objects, myths or plants, or anything innovative.
 
-Remember during the whole creative process of something: ### Will I catch this thing? 
+Remember during the whole creative process of something: 
+### Will I catch this thing? 
 
 ## Design
 
