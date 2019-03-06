@@ -19,8 +19,8 @@ To create the design, here is my method:
 ## Create the sprite (optional)
 
 The sprites of OpMons are 100px / 100px, you have to think about the size of your OpMon, if it is 0.5m, it should not take the 100 px.
-* Example of small sprite:! [Rosary] (https://raw.githubusercontent.com/OpMonTeam/OpMon/develop/data/sprites/opmons/1-1.png)
-* Example of large sprite:! [Calcinours] (https://raw.githubusercontent.com/OpMonTeam/OpMon/develop/data/sprites/opmons/6-1.png)
+* Example of small sprite:![Rosary](https://raw.githubusercontent.com/OpMonTeam/OpMon/develop/data/sprites/opmons/1-1.png)
+* Example of large sprite:![Calcinours](https://raw.githubusercontent.com/OpMonTeam/OpMon/develop/data/sprites/opmons/6-1.png)
 
 Both comply with 100px max.
 
