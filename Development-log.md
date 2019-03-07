@@ -1,7 +1,7 @@
 
 # Development Log <br/>
 
-Here is the development log of the game since 10/20/2016. Each modification and addition will be notified, in the possibility of things. Sometimes there are times eclipsed, due to lack of additions, or work, or forgetfulness. You will be able to a recap of principals additions in the Monthly reports.
+Here is the development log of the game since 10/20/2016. Each modification and addition will be notified, as far as possible. Some passages can be missing, due to lack of additions, works, or oversight. You will be able to see a recap of the principal addition in the Monthly reports.
 
 - <a href="#-------march-2019-------">March 2019</a><br/>
 - <a href="#-------february-2019-------">February 2019</a><br/>
