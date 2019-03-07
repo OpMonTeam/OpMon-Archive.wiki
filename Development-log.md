@@ -1,9 +1,7 @@
 
-# Development Log
+# Development Log <br/>
 
-Voici le journal de développement du jeu à partir du 20/10/2016. Chaque ajout ou modifications sera noté, dans la mesure du possible. Il y a parfois des périodes éclipsées, du fait du manque d'ajouts, ou de travail, ou encore d'oublis. Vous pourrez retrouver un récapitulatif des tous ces ajouts dans les Bilans Mensuels.<br/>
-
-
+Here is the development log of the game since 10/20/2016. Each modifications and additions will be notified, in the possibility of things. Sometimes there are times eclipsed, due to lack of additions, or work, or forgetfulness. You will be able to a recap of principals additions in the Monthly reports.
 
 - <a href="#-------march-2019-------">March 2019</a><br/>
 - <a href="#-------february-2019-------">February 2019</a><br/>
