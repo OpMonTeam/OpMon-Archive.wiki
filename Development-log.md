@@ -37,11 +37,20 @@ Voici le journal de développement du jeu à partir du 20/10/2016. Chaque ajout 
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
 <br/>
 
+### 1 - 7 Mars 2019
 
+* Work on the Carnapple's evolution
+* End of the in-game menu work
+
+<h3>-------March 2019-------</h3>
+
+### 17 - 29 February 2019
+
+* Work on the in-game menu
 
 ### 1 - 16 February 2019
 
-*  Added a new in game menu design
+* Added a new in game menu design
 * Work on the code of the in-game menu
 
 
