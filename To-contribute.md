@@ -16,7 +16,7 @@ The OpMon graphics are available [here](https://github.com/cyrioncentori/OpMon/t
 We need to have :
 * New types of buildings (battle arena for example)
 * New NPCs
-* New OpMons (enjoy yourself !)
+* New OpMons (enjoy yourself !) [Click here to know how to create an OpMon](https://github.com/OpMonTeam/OpMon/wiki/How-to-create-an-OpMon)
 * And many others ! To know what to do urgently, contact us on the [discord.](https://discord.gg/XwyKFzh)
 ## Musicians
 We are hoping to do a game with very diversified music, made by many different artists. Currently, only the developers have done music for the game, but if you have some talent you want to share, go ahead and create music for the game !<br/>
