@@ -35,10 +35,11 @@ Here is the development log of the game since 10/20/2016. Each modification and 
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
 <br/>
 
-### 1 - 7 Mars 2019
+### 1 - 10 Mars 2019
 
 * Work on the Carnapple's evolution
 * End of the in-game menu work
+* Added the EuviCity map to the game
 
 <h3>-------March 2019-------</h3>
 
