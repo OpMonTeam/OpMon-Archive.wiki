@@ -35,7 +35,16 @@ Here is the development log of the game since 10/20/2016. Each modification and 
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
 <br/>
 
-### 1 - 10 Mars 2019
+### 11 - 17 March 2019
+
+* New contributor : CxxSpren !
+* Code cleaning
+* Updated Game menu sprites
+* Added EuviCity TP events
+* Fix a linux collisions bug
+* Improved random number generation (by CxxSpren)
+
+### 1 - 10 March 2019
 
 * Work on the Carnapple's evolution
 * End of the in-game menu work
