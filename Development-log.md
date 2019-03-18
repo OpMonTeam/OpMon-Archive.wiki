@@ -35,7 +35,7 @@ Here is the development log of the game since 10/20/2016. Each modification and 
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
 <br/>
 
-### 11 - 17 March 2019
+### 11 - 18 March 2019
 
 * New contributor : CxxSpren !
 * Code cleaning
@@ -43,6 +43,8 @@ Here is the development log of the game since 10/20/2016. Each modification and 
 * Added EuviCity TP events
 * Fix a linux collisions bug
 * Improved random number generation (by CxxSpren)
+* Work on the bag design
+* Start the battle improvements branch
 
 ### 1 - 10 March 2019
 
