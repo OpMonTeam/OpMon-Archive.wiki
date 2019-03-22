@@ -1,4 +1,4 @@
-## OpMon N°10
+## OpMon N°12
 * Etymology : Worm + Applesauce
 * French Name : Verpomme, Etymology : Ver + Pomme
 * Description EN : Spoilurm disguise themselves as apples, and wait in trees to eat the Grasstrawppers.
