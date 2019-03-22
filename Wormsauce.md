@@ -1,12 +1,12 @@
 ## OpMon N°12
 * Etymology : Worm + Applesauce
-* French Name : Verpomme, Etymology : Ver + Pomme
-* Description EN : Spoilurm disguise themselves as apples, and wait in trees to eat the Grasstrawppers.
-* Description FR : Les Verpommes adorent aller dans les arbres pour faire semblant d'être des pommes, pour manger des Sautinelles.
+* French Name : Compomme, Etymology : Compote + Pomme
+* Description EN : WIP
+* Description FR : WIP
 
 * Type ![Bug](https://raw.githubusercontent.com/OpMonTeam/OpMon/develop/data/sprites/battle/types/BUG.png)
 ### Sprites
-![Spoilurm front](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/12-1.png)![--back sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/10-0.png)
+![Spoilurm front](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/12-1.png)![--back sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/12-0.png)
 
 ### Stats
 
