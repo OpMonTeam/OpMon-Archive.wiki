@@ -16,7 +16,7 @@ _Work in progress !_
 * 9 : [Rollca](https://github.com/cyrioncentori/OpMon/wiki/Rollca)
 * 10 : [Spoilurm](https://github.com/cyrioncentori/OpMon/wiki/Spoilurm)
 * 11 : [Carnapple](https://github.com/cyrioncentori/OpMon/wiki/Carnapple)
-* 12 : [SpoliurmEvo2 :-1: ](https://github.com/cyrioncentori/OpMon/wiki/)
+* 12 : [Wormsauce](https://github.com/OpMonTeam/OpMon/wiki/Wormsauce)
 * 13 : [Taupypus](https://github.com/cyrioncentori/OpMon/wiki/Taupypus)
 * 14 : [TaupypusEvo :-1: ](https://github.com/cyrioncentori/OpMon/wiki/)
 * 15 : [Grasstrawpper](https://github.com/cyrioncentori/OpMon/wiki/Grasstrawpper)
