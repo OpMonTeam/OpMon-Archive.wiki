@@ -1,8 +1,8 @@
 ## OpMon N°10
 * Etymology : Carnivore + Apple
 * French Name : Carnipomme, Etymology : Carnivore + Pomme
-* Description EN : WIP
-* Description FR : WIP
+* Description EN : They hunt in packs and lives in carnapple trees
+* Description FR : Ils chassent en meute et vivent dans les carnipommiers.
 
 * Type ![Bug](https://raw.githubusercontent.com/OpMonTeam/OpMon/develop/data/sprites/battle/types/BUG.png)
 ### Sprites
@@ -12,10 +12,10 @@
 
 | Standard                         |   For this OpMon             |
 | -------------------------------- | ---------------------------- |
-| Height and weight                |   0.3m and 2.9 kg            |
-| EVs                              |   1 * HP                 |
-| XP                               | 53, 1000000 at the 100th level |
-| Catch rate                       | 255                           |
+| Height and weight                |   0.3m and 4 kg            |
+| EVs                              |   2 * HP                 |
+| XP                               | 59, 1000000 at the 100th level |
+| Catch rate                       | 180                           |
 | HP                       | ?                           |
 | ATK                       | ?                           |
 | DEF                       | ?                           |
@@ -25,7 +25,7 @@
 
 ### Evolution 
 
-| Spoilurm                          |   Carnapple            |      Name not defined         |
+| Spoilurm                          |   Carnapple            |      Wormsauce         |
 | -------------------------------- | ---------------------------- | ----------------------- |
 | ![Error](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/10-1.png) | ![WIP](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/11-1.png) | ![WIP](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/12-1.png) |
 
