@@ -39,7 +39,7 @@ Here is the development log of the game since 10/20/2016. Each modification and 
 
 * Improved battle code
 * Updated bag sprite
-* Added Maggotsauce sprite et wiki
+* Added Wormsauce sprite et wiki
 * Updated the website
 
 ### 11 - 18 March 2019
