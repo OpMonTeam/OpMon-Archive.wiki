@@ -1,10 +1,10 @@
-## OpMon N°56
+## OpMon N°57
 * Etymology : Magma + Rigor Mortis (Death)
 * Description EN : This forgotten OpMon over time is, in itself, the origin of the disappearance of an old generation of monsters.
 * Description FR : Cet OpMon oublié au fil du temps est, à lui seul, à l'origine de la disparition d'une ancienne génération de monstres combattants.
 * Type ![BURNING](https://raw.githubusercontent.com/OpMonTeam/OpMon/develop/data/sprites/battle/types/BURNING.png) ![MINERAL](https://raw.githubusercontent.com/OpMonTeam/OpMon/develop/data/sprites/battle/types/MINERAL.png)
 ### Sprites
-![Magmortis front](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/56-1.png)![Magmortis back](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/56-0.png)
+![Magmortis front](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/57-1.png)![Magmortis back](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/57-0.png)
 
 ### Stats
 
