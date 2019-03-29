@@ -35,6 +35,13 @@ Here is the development log of the game since 10/20/2016. Each modification and 
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
 <br/>
 
+### 26 - 30 March 2019
+
+* Improved battles
+* Added new NPC in the Road 14
+* Work on OPMon's back sprites
+* Reindented code
+
 ### 19 - 25 March 2019
 
 * Improved battle code
@@ -50,7 +57,7 @@ Here is the development log of the game since 10/20/2016. Each modification and 
 * Added EuviCity TP events
 * Fix a linux collisions bug
 * Improved random number generation (by CxxSpren)
-* Work on the bag design
+* W ork on the bag design
 * Start the battle improvements branch
 
 ### 1 - 10 March 2019
