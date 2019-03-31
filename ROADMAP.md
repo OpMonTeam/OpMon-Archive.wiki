@@ -106,6 +106,12 @@
  <TD> OpMon battle maturation  </TD>
   </TR> 
  <TR> 
+<TD> alpha 0.17 </TD> 
+ <TD> Autumn 2019</TD> 
+ <TD> ? </TD> 
+ <TD> Story update : save, load, items and the story start  </TD>
+  </TR> 
+ <TR> 
  <TD> alpha 0.20 </TD> 
  <TD> 2019 </TD> 
  <TD> ? </TD> 
