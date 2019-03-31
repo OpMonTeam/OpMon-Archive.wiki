@@ -109,19 +109,19 @@
 <TD> alpha 0.17 </TD> 
  <TD> Autumn 2019</TD> 
  <TD> ? </TD> 
- <TD> Story update : save, load, items and the story start  </TD>
+ <TD> Story update : save, load, items and the story beginning  </TD>
   </TR> 
  <TR> 
  <TD> alpha 0.20 </TD> 
  <TD> 2019 </TD> 
  <TD> ? </TD> 
- <TD> End of the work of the starting city, with events. Adding the beginning of the scenario and the road 14</TD>
+ <TD> End of the work of the starting city, with events and monster-fighting. Adding the story beginning and the road 14</TD>
   </TR> 
  <TR> 
  <TD> alpha 0.30 </TD> 
  <TD> ?</TD> 
  <TD> ? </TD> 
- <TD> End of the work on the Euv'Island, with monster fighting, Euvi Forest and the first trial trainer</TD>
+ <TD> End of the work on the Euv'Island</TD>
   </TR> 
  <TR> 
  <TD> alpha 0.40 </TD> 
