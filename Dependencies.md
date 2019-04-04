@@ -5,7 +5,7 @@ But on Linux, they must be installed.
 ---------------------------------------------------------------------------------------
 
 ## On Arch Linux/Manjaro based system :
-`sudo pacman -I sfml gcc libstdc++5 smpeg cmake g++`
+`sudo pacman -I sfml gcc libstdc++5 smpeg cmake`
 
 -------------------------------------------------------------------------------------------------------
 
