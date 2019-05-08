@@ -1,7 +1,7 @@
 ## OpMon N°55
 * Etymology : Giltor
 * French Name : Espoisson, Etymology : Espion + Poisson
-* Description EN : He is the king of the region's oceans, he is able to eat anything, anywhere.
+* Description EN : WIP
 * Description FR : Il traque anonymement ses proies, certains disent que beaucoup font du tort.
 * Type ![Liquid](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/battle/types/LIQUID.png)
 ### Sprites
