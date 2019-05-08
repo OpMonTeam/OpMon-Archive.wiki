@@ -1,12 +1,12 @@
 ## OpMon N°45
 * Etymology : Fork + Knight
-* French Name : Fourchelier, Etymology : Chevalier + Fouchette
+* French Name : Fourchelier, Etymology : Chevalier + Fourchette
 * Description EN : WIP
 * Description FR : WIP
 
 * Type ![Metal](https://raw.githubusercontent.com/OpMonTeam/OpMon/develop/data/sprites/battle/types/METAL.png)
 ### Sprites
-![Espoonire front](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/45-1.png)![--back sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/45-0.png)
+![Espoonire front](https://raw.githubusercontent.com/OpMonTeam/OpMon/develop/data/sprites/opmons/45-1.png)![--back sprite not available--](https://raw.githubusercontent.com/OpMonTeam/OpMon/develop/data/sprites/opmons/45-0.png)
 
 ### Stats
 
@@ -27,7 +27,7 @@
 
 | Espoonire                          |   Forknight            |      Lornife         |
 | -------------------------------- | ---------------------------- | ----------------------- |
-| ![Error](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/44-1.png) | ![WIP](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/45-1.png) | ![WIP](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/46-1.png) |
+| ![Error](https://raw.githubusercontent.com/OpMonTeam/OpMon/develop/data/sprites/opmons/44-1.png) | ![WIP](https://raw.githubusercontent.com/OpMonTeam/OpMon/develop/data/sprites/opmons/45-1.png) | ![WIP](https://raw.githubusercontent.com/OpMonTeam/OpMon/develop/data/sprites/opmons/46-1.png) |
 
 ### Attacks by levels
 
