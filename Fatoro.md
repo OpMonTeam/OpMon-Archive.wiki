@@ -1,7 +1,7 @@
 ## OpMon N°21
 * Etymology : Fat + Totoro
 * Description EN : WIP
-* Description FR : Il y en a 1 par forêt, ils sont considérés souvent comme des divinité car il est très rare d'en trouver et que le seul moyen est une forêt.
+* Description FR : Ils sont souvent considérés comme des divinités en vue de leur rareté. Il en existe un par forêt.
 * Description FR (around the story end) : WIP
 * Type ![Vegetal](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/battle/types/VEGETAL.png) ![Magic](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/battle/types/MAGIC.png)
 ### Sprites
