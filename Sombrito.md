@@ -2,7 +2,7 @@
 * Etymology : Sombrero + Ito (small in japanese)
 * Description EN : WIP
 * Description FR : WIP
-* Type ![Burning](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/battle/types/BURNING.png) 
+* Type ![Ghost](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/battle/types/GHOST.png) 
 ### Sprites
 ![--Front sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/51-1.png)![--back sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/51-0.png)
 
