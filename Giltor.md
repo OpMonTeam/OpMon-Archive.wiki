@@ -2,7 +2,7 @@
 * Etymology : Giltor
 * French Name : Espoisson, Etymology : Espion + Poisson
 * Description EN : He is the king of the region's oceans, he is able to eat anything, anywhere.
-* Description FR : IL traque anonymement ses proies, certains disent que beaucoup font du TORd.
+* Description FR : Il traque anonymement ses proies, certains disent que beaucoup font du tort.
 * Type ![Liquid](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/battle/types/LIQUID.png)
 ### Sprites
 ![Rosarin front](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/55-1.png)![--back sprite not available--](https://raw.githubusercontent.com/cyrioncentori/OpMon/develop/data/sprites/opmons/55-0.png)
