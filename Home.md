@@ -7,7 +7,7 @@ Have a good time!
 <br/>
 Cyriel, OpMon's project creator.<br/>
 <br/>
-If you have any questions, you can ask them on our <a href="https://discord.gg/mvS67qu">discord server</a> or on IRC in the #OpMon channel on Freenode !
+If you have any questions, you can ask them on our <a href="https://discord.gg/mvS67qu">discord server</a> !
 The commonalities and differences with Pokemon are available [here](https://github.com/cyrioncentori/OpMon/wiki/Commonalities-and-differences-with-Pokemon).
 
 <!-- ## News for the OpMon contributors and developers
