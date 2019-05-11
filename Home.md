@@ -8,20 +8,20 @@ Have a good time!
 Cyriel, OpMon's project creator.<br/>
 <br/>
 If you have any questions, you can ask them on our <a href="https://discord.gg/mvS67qu">discord server</a> !
-The commonalities and differences with Pokemon are available [here](https://github.com/cyrioncentori/OpMon/wiki/Commonalities-and-differences-with-Pokemon).
+The commonalities and differences with Pokemon are available [here](https://github.com/OpMonTeam/OpMon/wiki/Commonalities-and-differences-with-Pokemon).
 
 <!-- ## News for the OpMon contributors and developers
 
-* _April 10, 2018_ : You can now test the latest game features thanks to [unstable](https://github.com/cyrioncentori/Site-OpMon/tree/develop/opmon-unstable) versions! 
+* _April 10, 2018_ : You can now test the latest game features thanks to [unstable](https://github.com/OpMonTeam/Site-OpMon/tree/develop/opmon-unstable) versions! 
 * _February 3, 2018_ : The 0.14 version pre_1 is available for beta-testing on discord ! -->
 
 ## Who are you ?
 On this project, we are two principal creators :
 
-* Cyriel, project's creator, programmer, main maintener, and many other things
+* Cyriel, project's creator, programmer, main maintainer, and many other things
 * Navet56, the game and graphic designer, who have help the project since his beginning
 
-But we are many other on this project, you can see the full list [here](https://github.com/cyrioncentori/OpMon/blob/develop/Credits.md). If you participate to the project, your name will be added here if you want!
+But we are many other on this project, you can see the full list [here](https://github.com/OpMonTeam/OpMon/blob/develop/Credits.md). If you participate to the project, your name will be added here if you want!
 
 Old creator:
 * Aerzia, a big contributor who has quit the project
