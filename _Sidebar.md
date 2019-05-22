@@ -8,7 +8,7 @@
   * [To contribute](https://github.com/OpMonTeam/OpMon/wiki/To-contribute)
   * [My way of programming](https://github.com/OpMonTeam/OpMon/wiki/My-way-of-programming)
   * [Releases changelogs](https://github.com/OpMonTeam/OpMon/wiki/Releases)
-
+  * [JSON Guide](https://github.com/OpMonTeam/OpMon/wiki/JSON-guide)
 ## To do
 
   * [Issues](https://github.com/OpMonTeam/OpMon/issues)
@@ -20,4 +20,4 @@
 
   *  [ ![Logopmon](https://raw.githubusercontent.com/OpMonTeam/OpMon/develop/Resources/Other/opmon_nanologo.png) OpMons (creatures)](https://github.com/OpMonTeam/OpMon/wiki/OpMons-(creatures))
   * [Commonalities and differents with Pokemon](https://github.com/OpMonTeam/OpMon/wiki/Commonalities-and-differences-with-Pokemon)
-  * [JSON Guide](https://github.com/OpMonTeam/OpMon/wiki/JSON-guide)
+  
