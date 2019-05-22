@@ -1,22 +1,22 @@
-# [Home](https://github.com/cyrioncentori/OpMon/wiki)
+# [Home](https://github.com/OpMonTeam/OpMon/wiki)
 
 # Development 
 
-  * ### [Compilation](https://github.com/cyrioncentori/OpMon/wiki/Compilation)
-  * ### [Development reports](https://github.com/cyrioncentori/OpMon/wiki/Development-reports)
-  * ### [Development log](https://github.com/cyrioncentori/OpMon/wiki/Development-log)
-  * [To contribute](https://github.com/cyrioncentori/OpMon/wiki/To-contribute)
-  * [My way of programming](https://github.com/cyrioncentori/OpMon/wiki/My-way-of-programming)
-  * [Releases changelogs](https://github.com/cyrioncentori/OpMon/wiki/Releases)
+  * ### [Compilation](https://github.com/OpMonTeam/OpMon/wiki/Compilation)
+  * ### [Development reports](https://github.com/OpMonTeam/OpMon/wiki/Development-reports)
+  * ### [Development log](https://github.com/OpMonTeam/OpMon/wiki/Development-log)
+  * [To contribute](https://github.com/OpMonTeam/OpMon/wiki/To-contribute)
+  * [My way of programming](https://github.com/OpMonTeam/OpMon/wiki/My-way-of-programming)
+  * [Releases changelogs](https://github.com/OpMonTeam/OpMon/wiki/Releases)
 
 ## To do
 
-  * [Issues](https://github.com/cyrioncentori/OpMon/issues)
-  * [Projects](https://github.com/cyrioncentori/OpMon/projects)
-  * [ROADMAP](https://github.com/cyrioncentori/OpMon/wiki/ROADMAP)
-  * [TODO List (Game/graphic design)](https://github.com/cyrioncentori/OpMon/wiki/TODO-(Game-graphic-design))
+  * [Issues](https://github.com/OpMonTeam/OpMon/issues)
+  * [Projects](https://github.com/OpMonTeam/OpMon/projects)
+  * [ROADMAP](https://github.com/OpMonTeam/OpMon/wiki/ROADMAP)
+  * [TODO List (Game/graphic design)](https://github.com/OpMonTeam/OpMon/wiki/TODO-(Game-graphic-design))
 
 # Resources
 
-  *  [ ![Logopmon](https://raw.githubusercontent.com/OpMonTeam/OpMon/develop/Resources/Other/opmon_nanologo.png) OpMons (creatures)](https://github.com/cyrioncentori/OpMon/wiki/OpMons-(creatures))
-  * [Commonalities and differents with Pokemon](https://github.com/cyrioncentori/OpMon/wiki/Commonalities-and-differences-with-Pokemon)
+  *  [ ![Logopmon](https://raw.githubusercontent.com/OpMonTeam/OpMon/develop/Resources/Other/opmon_nanologo.png) OpMons (creatures)](https://github.com/OpMonTeam/OpMon/wiki/OpMons-(creatures))
+  * [Commonalities and differents with Pokemon](https://github.com/OpMonTeam/OpMon/wiki/Commonalities-and-differences-with-Pokemon)
