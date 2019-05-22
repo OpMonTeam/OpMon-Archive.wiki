@@ -27,35 +27,7 @@ Both comply with 100px max.
 
 ## Stats
 
-For stats, just copy this code:
-`
-{
-    "HP":33,
-    "atk":136,
-    "atkSpe":1,
-    "captureRate":3,
-    "curve":1250000,
-    "def":0,
-    "defSpe":1,
-    "evolution":{
-      "level":80,
-      "species":-1,
-      "type":"level"
-    },
-    "evs":[
-      6
-    ],
-    "expGiven":0,
-    "height":0.0,
-    "opDex":0,
-    "spe":29,
-    "types":[
-      9,
-      17
-    ],
-    "weight":0.0
-},  `
-And replace the values
+For stats, please click [here](https://github.com/OpMonTeam/OpMon/wiki/JSON-guide)
 
 # French
 ## Invention
@@ -84,32 +56,4 @@ Les 2 respecte les 100px max.
 
 ## Stats
 
-Pour les stats, il suffit de copier ce code :   
-`
-{
-    "HP":33,
-    "atk":136,
-    "atkSpe":1,
-    "captureRate":3,
-    "curve":1250000,
-    "def":0,
-    "defSpe":1,
-    "evolution":{
-      "level":80,
-      "species":-1,
-      "type":"level"
-    },
-    "evs":[
-      6
-    ],
-    "expGiven":0,
-    "height":0.0,
-    "opDex":0,
-    "spe":29,
-    "types":[
-      9,
-      17
-    ],
-    "weight":0.0
-},  `
-Et de remplacer les valeurs
+Pour les stats, c'est par [là](https://github.com/OpMonTeam/OpMon/wiki/JSON-guide)
