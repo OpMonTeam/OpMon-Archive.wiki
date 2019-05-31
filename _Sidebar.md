@@ -18,6 +18,6 @@
 
 # Resources
 
-  *  [ ![Logopmon](https://raw.githubusercontent.com/OpMonTeam/OpMon/develop/Resources/Other/opmon_nanologo.png) OpMons (creatures)](https://github.com/OpMonTeam/OpMon/wiki/OpMons-(creatures))
+  *  [ ![Logopmon](https://raw.githubusercontent.com/OpMonTeam/OpMon-Data/master/Resources/Other/opmon_nanologo.png) OpMons (creatures)](https://github.com/OpMonTeam/OpMon/wiki/OpMons-(creatures))
   * [Commonalities and differents with Pokemon](https://github.com/OpMonTeam/OpMon/wiki/Commonalities-and-differences-with-Pokemon)
   
