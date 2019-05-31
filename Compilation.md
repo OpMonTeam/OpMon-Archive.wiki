@@ -1,10 +1,38 @@
 ## Windows
-* [With CMAKE](https://github.com/cyrioncentori/OpMon/wiki/CMake-Windows-Compilation)
-* [With Visual Studio](https://github.com/cyrioncentori/OpMon/wiki/Visual-Studio-Compilation)
-* [With Code::Blocks] TBD
+### Download and install the SFML library
+* Download SFML [here](https://www.sfml-dev.org/download.php) (Take the version matching your compiler. If you don't have one yet, we recommend you to download the build for "GCC 7.3.0 MinGW (DW2) - 32-bit")
+* Extract in a folder
+* Add `lib` and `include` folder of SFML in the Windows path :
+   * `set PATH=%PATH%;C:\SFML_folder\lib`
+   * `set PATH=%PATH%;C:\SFML_folder\include`
+To see if the folder is in the Path, type in CMD : `path`
+---------------------------------------------------------------------
+### Download and install GCC
+**If you don't already have a compiler** (Instructions for GCC 7.3.0 MinGW (DW2) - 32-bit, if you have downloaded the matching SFML build according to our recommendation)
+* Download MinGW [here](https://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win32/Personal%20Builds/mingw-builds/7.3.0/threads-posix/dwarf/i686-7.3.0-release-posix-dwarf-rt_v5-rev0.7z/download)
+* Extract
+* Add the `bin` folder of MinGW in the Windows path : `set PATH=%PATH%;C:\mingw_folder\bin`
+----------------------------------------------------------------------
+### Download and install CMake
+* Download and install cmake
+* In the cmake installation, don't forget to check "Add CMake to the system PATH"
+   * You can check by typing "path" in CMD and verifying the cmake path is present
+   * If it havn't worked, type in CMD or Powershell: `set PATH=%PATH%;C:\Program Files\CMake\bin` (assuming you havn't changed the default path)
+----------------------------------------------------------------------
+### Compile the game
+Instructions for MinGW, you just have to change the generator if you're using another compiler (see `cmake --help`)
+* Download OpMon source ([Develop branch](https://github.com/OpMonTeam/OpMon/archive/develop.zip))
+* Extract
+* Go to the OpMon folder
+* Open CMD or Powershell and use cmake :
+   * `cmake . -G "MinGW Makefiles"` (Add `-DCMAKE_BUILD_TYPE=Debug` if you want to get a debug build)
+   * `cmake --build .`
+* Copy the libraries located in `installers/windows` in `bin/Release`
+* Copy the `data` folder in `bin/Release`
+* You can now launch the game !
 ## GNU/Linux
 ### All GNU/Linux distributions :
-* Install the dependencies according to your GNU/Linux system, [click here](https://github.com/cyrioncentori/OpMon/wiki/Dependencies) to show the dependencies.
+* Install the dependencies according to your GNU/Linux system, [click here](https://github.com/OpMonTeam/OpMon/wiki/Dependencies) to show the dependencies.
 * Download the [OpMon repository](https://github.com/cyrioncentori/OpMon/archive/develop.zip)
 * Extract!
 
