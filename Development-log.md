@@ -34,6 +34,20 @@ Here is the development log of the game since 10/20/2016. Each modification and 
 - <a href="#-------novembre-2016-------">Novembre 2016</a><br/>
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
 <br/>
+### 1 - 30 June 2019
+
+* Changed the font (more pixelised)
+* Added the first battle animation (tackle attack)
+* Brainstorming about the camera
+
+### 1 - 31 May 2019
+
+* Exam break
+
+### 1 - 30 April 2019
+
+* Loading optimisation
+* Full screen improvement
 
 ### 26 - 30 March 2019
 
