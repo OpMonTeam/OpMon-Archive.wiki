@@ -3,6 +3,10 @@
 
 Here is the development log of the game since 10/20/2016. Each modification and addition will be notified, as far as possible. Some passages can be missing, due to lack of additions, works, or oversights. You will be able to see a recap of the principal additions in the Monthly reports.
 
+- <a href="#-------july-2019-------">July 2019</a><br/>
+- <a href="#-------june-2019-------">June 2019</a><br/>
+- <a href="#-------may-2019-------">May 2019</a><br/>
+- <a href="#-------april-2019-------">April 2019</a><br/>
 - <a href="#-------march-2019-------">March 2019</a><br/>
 - <a href="#-------february-2019-------">February 2019</a><br/>
 - <a href="#-------january-2019-------">January 2019</a><br/>
@@ -34,36 +38,44 @@ Here is the development log of the game since 10/20/2016. Each modification and 
 - <a href="#-------novembre-2016-------">Novembre 2016</a><br/>
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
 <br/>
-### 1 - 30 June 2019
+
+<h3>-------July 2019-------</h3>
+
+### 1st - 30th June 2019
 
 * Changed the font (more pixelised)
 * Added the first battle animation (tackle attack)
 * Brainstorming about the camera
 
-### 1 - 31 May 2019
+<h3>-------June 2019-------</h3>
+
+### 1st - 31th May 2019
 
 * Exam break
 
-### 1 - 30 April 2019
+<h3>-------May 2019-------</h3>
+
+### 1st - 30th April 2019
 
 * Loading optimisation
 * Full screen improvement
 
-### 26 - 30 March 2019
+<h3>-------April 2019-------</h3>
+### 26th - 30th March 2019
 
 * Improved battles
 * Added new NPC in the Road 14
 * Work on OPMon's back sprites
 * Reindented code
 
-### 19 - 25 March 2019
+### 19th - 25th March 2019
 
 * Improved battle code
 * Updated bag sprite
 * Added Wormsauce sprite et wiki
 * Updated the website
 
-### 11 - 18 March 2019
+### 11 - 18th March 2019
 
 * New contributor : CxxSpren !
 * Code cleaning
