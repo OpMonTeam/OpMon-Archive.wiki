@@ -6,10 +6,10 @@ I can't be late anymore now.
 <h3>Accomplished work</h3>
 Since the last time, we've improved the battle system, as well as the loading time. I've quickly improved the fullscreen mode, too. You can now toggle fullscreen without rebooting anymore! And since we've added access to the options menu from the game, you can toggle fullscreen in-game.
 <h3>To do next</h3>
-There is still some things do to before releasing the 1.14 (which should be released this summer). First thing, we'll add animations to the battles. Then, we'll add the OpMon menu in the game, and maybe a team of several OpMons. And, that's all!
+There is still some things do to before releasing the 0.16 (which should be released this summer). First thing, we'll add animations to the battles. Then, we'll add the OpMon menu in the game, and maybe a team of several OpMons. And, that's all!
 <h3>Dev news</h3>
 First thing first: Goodbye Monthly reports. Now, hello Dev reports. The only change will be that the reports won't be every month anymore, simply because the Monthly reports were often useless due to the lack of features added.
-Now, bad news: exams. For me, and for Navet. So, the development will be completely paused until the end of June (at least for me). But don't worry, we'll back after, and we'll work a lot on the 0.14! However, big bad news: after holidays, in September, I'll start really time-consuming studies. For two years. I don't know what will happen to OpMon yet, but I won't abandon it, don't worry. It will be either Navet continuing to developing it by learning programming, or the game being on a big slow period for some time.
+Now, bad news: exams. For me, and for Navet. So, the development will be completely paused until the end of June (at least for me). But don't worry, we'll back after, and we'll work a lot on the 0.16! However, big bad news: after holidays, in September, I'll start really time-consuming studies. For two years. I don't know what will happen to OpMon yet, but I won't abandon it, don't worry. It will be either Navet continuing to developing it by learning programming, or the game being on a big slow period for some time.
 Anyway, thanks for following the (slow) OpMon's development!
 
 <h2>[MONTHLY REPORT] from January 19th to March 5th</h2>
