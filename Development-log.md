@@ -3,6 +3,7 @@
 
 Here is the development log of the game since 10/20/2016. Each modification and addition will be notified, as far as possible. Some passages can be missing, due to lack of additions, works, or oversights. You will be able to see a recap of the principal additions in the Monthly reports.
 
+- <a href="#-------august-2019-------">August 2019</a><br/>
 - <a href="#-------july-2019-------">July 2019</a><br/>
 - <a href="#-------june-2019-------">June 2019</a><br/>
 - <a href="#-------may-2019-------">May 2019</a><br/>
@@ -38,6 +39,15 @@ Here is the development log of the game since 10/20/2016. Each modification and 
 - <a href="#-------novembre-2016-------">Novembre 2016</a><br/>
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
 <br/>
+
+### 1st - 4st August 2019
+
+* Added OpMon Tourney Arena
+
+<h3>-------August 2019-------</h3>
+### 1st - 31th July 2019
+
+* Work on the animations in Battle
 
 <h3>-------July 2019-------</h3>
 
