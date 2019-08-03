@@ -42,9 +42,11 @@ Here is the development log of the game since 10/20/2016. Each modification and 
 
 ### 1st - 4st August 2019
 
-* Added OpMon Tourney Arena
+* Added OpMon Trial House of Euvi City (design)
+* Added the AUR package (thanks @Recidiviste !)
 
 <h3>-------August 2019-------</h3>
+
 ### 1st - 31th July 2019
 
 * Work on the animations in Battle
