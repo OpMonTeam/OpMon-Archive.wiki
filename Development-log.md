@@ -39,6 +39,10 @@ Here is the development log of the game since 10/20/2016. Each modification and 
 - <a href="#-------novembre-2016-------">Novembre 2016</a><br/>
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
 <br/>
+### 5th - 14th August 2019
+
+* Fix collisions
+* First battle animation done !
 
 ### 1st - 4st August 2019
 
