@@ -1,5 +1,13 @@
 This page gathers the development reports.
 <br/>
+<h2>[DEV REPORT (Special)] May - August 2019</h2>
+Ok, the format changes only for this one, it's just an annoucement I made on the Discord server :   
+
+So, two things, one about the game and one about me.
+First, we expect to be able to release the 0.16 before mid-august. The battle animation system is nearly over, the only thing left is to create the animations for the OpMon moves. After this, we'll fix the game problems (compiler warnings, possible memory losses) and release the game !  
+
+Second thing, much more personal but I had to say this one day. I'm transgender. The only thing I want from you is just to accept me as I am and consider me as a woman from now on. I won't be mad at you or something if you make some mistakes at first, but please just be kind and respectful. Some people here already know, either because we are in touch in places where I'm already out or where I always presented as a woman, or because I told them so. If you won't accept it, please leave. I don't want this to interfere with the work I do on this game, and it won't. Nothing will change about the game, I just want to say this to be myself here too. I will finally put my real Discord nickname here (some people may have noticed it when seeing it on my profile or when pinging me), which is also my chosen name (except for the "centori" part, obviously, this is just a nickname).<br/>
+Thank you for you acceptance and for following the OpMon development.
 
 <h2>[DEV REPORT] from March 6th to May 11th</h2>
 I can't be late anymore now.
