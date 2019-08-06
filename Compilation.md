@@ -1,4 +1,6 @@
 ## Windows
+* [With Virtual Studio](https://github.com/OpMonTeam/OpMon/wiki/Visual-Studio-Compilation)
+* [With CMake](https://github.com/OpMonTeam/OpMon/wiki/Compilation)
 ### Download and install the SFML library
 * Download SFML [here](https://www.sfml-dev.org/download.php) (Take the version matching your compiler. If you don't have one yet, we recommend you to download the build for "GCC 7.3.0 MinGW (DW2) - 32-bit")
 * Extract in a folder
