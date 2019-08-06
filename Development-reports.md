@@ -1,7 +1,7 @@
 This page gathers the development reports.
 <br/>
-<h2>[DEV REPORT (Special)] May - August 2019</h2>
-Ok, the format changes only for this one, it's just an annoucement I made on the Discord server :   
+<h2>[DEV REPORT (Special)]</h2>
+Ok, the format changes only for this one, it's just an annoucement I made on the Discord server. The next real one arrives after the 0.16 release.   
 
 So, two things, one about the game and one about me.
 First, we expect to be able to release the 0.16 before mid-august. The battle animation system is nearly over, the only thing left is to create the animations for the OpMon moves. After this, we'll fix the game problems (compiler warnings, possible memory losses) and release the game !  
