@@ -106,6 +106,12 @@
  <TD> OpMon battle animation, game menu and EuviCity map  </TD>
   </TR> 
  <TR> 
+<TD> alpha 0.16.1 </TD> 
+ <TD> Released</TD> 
+ <TD> October 2019 </TD> 
+ <TD> Hit animation in Battle, Fixes : full screen anti-alias and main chara sprite   </TD>
+  </TR> 
+ <TR> 
 <TD> alpha 0.17 </TD> 
  <TD> Autumn 2019</TD> 
  <TD> ? </TD> 
