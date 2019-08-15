@@ -3,6 +3,7 @@
      C++ versions : 
 <br/>
 
+* Alpha 0.16 "Nitrogen" (august 2019) : OpMon battle maturation, game menu and EuviCity
 * Alpha 0.15 "Iron" (august 2018) : First OpMon battle
 * Alpha 0.14 "Helium" (february 2018): Code reorganization and new map system
 * Alpha 0.13 "Hydrogen" (october 2017): Added the first NPC (The professor Kiwai) and many code improvements
