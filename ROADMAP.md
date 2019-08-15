@@ -101,9 +101,9 @@
   </TR> 
  <TR> 
 <TD> alpha 0.16 </TD> 
- <TD> Spring 2019</TD> 
- <TD> ? </TD> 
- <TD> OpMon battle maturation  </TD>
+ <TD> Released</TD> 
+ <TD> 08/15/19 </TD> 
+ <TD> OpMon battle animation, game menu and EuviCity map  </TD>
   </TR> 
  <TR> 
 <TD> alpha 0.17 </TD> 
