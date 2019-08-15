@@ -40,6 +40,12 @@ Here is the development log of the game since 10/20/2016. Each modification and 
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
 <br/>
 
+
+### 15th August 2019
+
+* Fixed Travis
+* Fixed last problems
+* __OpMon Alpha 0.16 released__ , news : Animations in Battle, EuviCity and In-Game Menu
 ### 5th - 14th August 2019
 
 * Updated EuviCity Map
