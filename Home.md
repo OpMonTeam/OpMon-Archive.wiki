@@ -5,7 +5,7 @@ OpMon is a project which have for purpose to propose freely a game inspired of t
 Sorry if there is some english mistakes, this is not our native language, so we do our best! But don't hesitate to tell us our errors if you notice some, so we won't make them again!<br/>
 Have a good time!
 <br/>
-Cyriel, OpMon's project creator.<br/>
+Cyrielle, OpMon's project creator.<br/>
 <br/>
 If you have any questions, you can ask them on our <a href="https://discord.gg/mvS67qu">discord server</a> !
 The commonalities and differences with Pokemon are available [here](https://github.com/OpMonTeam/OpMon/wiki/Commonalities-and-differences-with-Pokemon).
@@ -18,7 +18,7 @@ The commonalities and differences with Pokemon are available [here](https://gith
 ## Who are you ?
 On this project, we are two principal creators :
 
-* Cyriel, project's creator, programmer, main maintainer, and many other things
+* Cyrielle Centori, project's creator, programmer, main maintainer, and many other things
 * Navet56, the game and graphic designer, who have help the project since his beginning
 
 But we are many other on this project, you can see the full list [here](https://github.com/OpMonTeam/OpMon/blob/develop/Credits.md). If you participate to the project, your name will be added here if you want!
