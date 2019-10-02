@@ -4,17 +4,17 @@ This page gathers the development reports.
 Ok, the format changes only for this one, it's just an annoucement I made on the Discord server. The next real one arrives after the 0.16 release.   
 
 So, two things, one about the game and one about me.
-First, we expect to be able to release the 0.16 before mid-august. The battle animation system is nearly over, the only thing left is to create the animations for the OpMon moves. After this, we'll fix the game problems (compiler warnings, possible memory losses) and release the game !  
+First, we expect to be able to release the 0.16 before mid-august. The battle animation system is nearly over, the only thing left is to create the animations for OpMon moves. After this, we'll fix the game problems (compiler warnings, possible memory losses) and release the game !  
 
 Second thing, much more personal but I had to say this one day. I'm transgender. The only thing I want from you is just to accept me as I am and consider me as a woman from now on. I won't be mad at you or something if you make some mistakes at first, but please just be kind and respectful. Some people here already know, either because we are in touch in places where I'm already out or where I always presented as a woman, or because I told them so. If you won't accept it, please leave. I don't want this to interfere with the work I do on this game, and it won't. Nothing will change about the game, I just want to say this to be myself here too. I will finally put my real Discord nickname here (some people may have noticed it when seeing it on my profile or when pinging me), which is also my chosen name (except for the "centori" part, obviously, this is just a nickname).<br/>
-Thank you for you acceptance and for following the OpMon development.
+Thank you for you acceptance and for following OpMon development.
 
 <h2>[DEV REPORT] from March 6th to May 11th</h2>
 I can't be late anymore now.
 <h3>Accomplished work</h3>
 Since the last time, we've improved the battle system, as well as the loading time. I've quickly improved the fullscreen mode, too. You can now toggle fullscreen without rebooting anymore! And since we've added access to the options menu from the game, you can toggle fullscreen in-game.
 <h3>To do next</h3>
-There is still some things do to before releasing the 0.16 (which should be released this summer). First thing, we'll add animations to the battles. Then, we'll add the OpMon menu in the game, and maybe a team of several OpMons. And, that's all!
+There is still some things do to before releasing the 0.16 (which should be released this summer). First thing, we'll add animations to the battles. Then, we'll add OpMon menu in the game, and maybe a team of several OpMons. And, that's all!
 <h3>Dev news</h3>
 First thing first: Goodbye Monthly reports. Now, hello Dev reports. The only change will be that the reports won't be every month anymore, simply because the Monthly reports were often useless due to the lack of features added.
 Now, bad news: exams. For me, and for Navet. So, the development will be completely paused until the end of June (at least for me). But don't worry, we'll back after, and we'll work a lot on the 0.16! However, big bad news: after holidays, in September, I'll start really time-consuming studies. For two years. I don't know what will happen to OpMon yet, but I won't abandon it, don't worry. It will be either Navet continuing to developing it by learning programming, or the game being on a big slow period for some time.
@@ -28,19 +28,19 @@ At least, we've been more active than the last year's end ! We have added a new 
 First thing I will do : improve the battle system. First, I will add a completely new system for the turn (Instead of "signals" given in the Turn objects, I will create other things, objects containing instructions for the view, you'll see). Secondly, I will add animations. Maybe the attack animations, I don't know yet, but at least, there will be animations. And, last but not least, I will create a script for the end of the battle, because currently it just closes, which is quite annoying.
 <h3>Dev news</h3>
 Nothing really to say for this month and the next month, except that we won't be very active the next week (March 11th to 15th).
-So, as always, thanks for following the OpMon's development !
+So, as always, thanks for following OpMon development !
 
 <h2>[YEARLY REPORT] 2018 </h2>
 
 January 19th 
 
-Here we are again, for the 2018 development recap ! This year has been rich with optimizations and improvements of all kinds, and it was the year of the OpMon battles. Two big versions have been released. The first, in February, has optimized the code by making it cleaner and faster. The second version, released in August, featured the first OpMon test battle. The code is not perfect yet, not even fully documented, but many enhancements have been done to make is more readable and understandable. A lot of new contributors brought us their help, we thank them very much ! Some of them created OpMon, other improved the translations, or even helped on the code. Right now, we are working on the combats improvements and the menu (Controls, in-game menu...) The next version should be out at this year's beginning, if we are fast enough. 
+Here we are again, for the 2018 development recap ! This year has been rich with optimizations and improvements of all kinds, and it was the year of OpMon battles. Two big versions have been released. The first, in February, has optimized the code by making it cleaner and faster. The second version, released in August, featured the first OpMon test battle. The code is not perfect yet, not even fully documented, but many enhancements have been done to make is more readable and understandable. A lot of new contributors brought us their help, we thank them very much ! Some of them created OpMon, other improved the translations, or even helped on the code. Right now, we are working on the combats improvements and the menu (Controls, in-game menu...) The next version should be out at this year's beginning, if we are fast enough. 
 </br>
-* Navet56's word : My contribution rhythm during 2018 were quite steady, even if it has slowed since last year. However, this year is very likely to be the year where I will work the less on the game, for the lack of time, but I will continue to work and follow the OpMon community anyway, hoping the game stills improving during this year !
+* Navet56's word : My contribution rhythm during 2018 were quite steady, even if it has slowed since last year. However, this year is very likely to be the year where I will work the less on the game, for the lack of time, but I will continue to work and follow OpMon community anyway, hoping the game stills improving during this year !
 
 * ~~Cyrion~~ Cyriel's word : Hey... Changed my pseudonym, again... There is a reason for that, but I won't talk about it here since it's personal (At least it doesn't change very much, just two letters). Anyway, I won't contribute very much this year too, and the year after, and the first half of the year after. That's a long time, I know, but studies, and all... I will be very busy, but I will continue to work from time to time, don't worry ! After this two years and a half, I will normally be back for more work ! We'll see in the future, who knows what will happen ? 
 
-Anyway, happy 2019 to you and, as always, thank you for following the OpMon's development !
+Anyway, happy 2019 to you and, as always, thank you for following OpMon development !
 
 <h2>[MONTHLY REPORT] from December 15th to January 6th</h2>
 2019 ! Happy new year !
@@ -57,7 +57,7 @@ The externalization is over : all the game's resources have been moved in Json f
 <h3>To do next</h3>
 After improving the controls menu's appearance, I will add the side menu in the game. This is the next thing planned for the 0.16.
 <h3>Dev news</h3>
-We're approaching Christmas, so we won't contribute very much during this period. I will take a break between December 29th and January 4th. So, merry christmas to you, and if you don't celebrate it, happy new year ! And, as always, thanks for following the OpMon's development !
+We're approaching Christmas, so we won't contribute very much during this period. I will take a break between December 29th and January 4th. So, merry christmas to you, and if you don't celebrate it, happy new year ! And, as always, thanks for following OpMon development !
 <h2>[MONTHLY REPORT] from October 5th to November 4th</h2>
 <h3>Accomplished work</h3>
 The code is fully commented, and the bugs have been fixed ! It means, it means ? The 0.15.1 is out, yes ! The changelog and the downloads are <a href="https://github.com/OpMonTeam/OpMon/releases/tag/alpha-v0.15.1">here</a> ! We also have a new contributor : Bobor ! Thanks to him !
@@ -65,7 +65,7 @@ The code is fully commented, and the bugs have been fixed ! It means, it means ?
 I have to finish the documentation for now, and next, I will work on the 0.16, starting by moving the resources out of the program. Navet will create some more OpMons, and create the attacks' animations.
 <h3>Dev news</h3>
 Again, we lack of time to work on OpMon so the development is slow. And it will be slow for some years. Yes, some years. Sorry about that, but we won't give up on this game, even if the development is slow !<br/>
-Thank you for following the OpMon's development !
+Thank you for following OpMon development !
 <h2>[MONTHLY REPORT] from September 11th to October 4th</h2>
 <h3>Accomplished work</h3>
 In the code, I have started to reread and comment the code to help the contributors. This is what have been planned for the 0.15.1. Navet56, Cheesecake and KuroK3ENSHI are working on new OpMons for now.
@@ -80,7 +80,7 @@ Well... The 0.15 is released, see the new features in the releases. I've taken a
 <h3>To do next</h3>
 We're going to start the code cleanup and documentation work, according to ROADMAP, this version will be called 0.15.1, it will also fix 0.15 bugs. And at the same time, on the develop branch, work on version 0.16 will start slowly.
 <br/>
-Anyway, thank you for following the OpMon's development, even during breaks !
+Anyway, thank you for following OpMon development, even during breaks !
 <h2>[MONTHLY (+other half) REPORT] from June 20th to August 2nd</h2>
 I'm late on purpose.
 <h3>Accomplished work</h3>
@@ -92,7 +92,7 @@ Only a few steps away from the 0.15 ! The only things left are the cursor for th
 <h3>Dev news</h3>
 I have decided to do a special 0.15.1 version to make the code more contributor-friendly. So the documentation announced by the last monthly report will be in this version, but there will be some other things to. To see what is planned, you can go to the Projects tab.<br/>
 I will take a break from August 18th to September 8th.<br/>
-So, as always, thanks for following the OpMon's development ! See you for the 0.15 !
+So, as always, thanks for following OpMon development ! See you for the 0.15 !
 <h2>[MONTHLY (+half) REPORT] from May 8th to June 19th</h2>
 I'm a little bit late.
 <h3>Accomplished work</h3>
@@ -111,7 +111,7 @@ Work on the battle continue, now the first interface can be showed (In the overw
 I hope I will have finished the first battle before the next month, but I won't make promises. After the battle we will have some others things to add to the game, like the volume control, and then we will be able to release the next version.
 <h3>Dev news</h3>
 Nothing particularly new. I just want to recall that we will have a break at the end of the month.
-Thank you for following the OpMon's development! 
+Thank you for following OpMon development! 
 <h2>[MONTHLY REPORT] from March 11th to April 11th</h2>
 <h3>Accomplished work</h3>
 I continued to work on the battle, but I don't have much time currently, so the battles are progressing, slowly. Navet56 added some NPCs. A lot of documentation have been done, see it on the website.
@@ -142,9 +142,9 @@ We will summarize the 2017's adventure on the free Pokémon-like video game proj
 <br/>
 We started to program the game in February 2017. Before, the project was in text and coded in the java language. The first GUI version came out in February, and soon after we've started redesigning the site to have the design you know today. From versions to versions we have advanced quite quickly until the release of version alpha 0.1, which laid the basics : the professor speaks, asks for the character's name, and the first village with the character who walks and a main menu are done. With this version, there is a video on our YouTube channel created for the occasion: OPMon Team. This video currently has almost 1k views. Then the development became quicker during the summer. Navet56, the game designer, has posted a post on OpenClasseroom, a french forum, with the goal of recruiting developers, and it has worked quite well.<br/>
 To accommodate the potential contributors, we have created a discord. Some people have given advices, and Jlppc have begun to work on a great code reorganization for better clarity. Meanwhile, an article published on a Spanish website about the game has caused many people to discover the game. We will continue the development for this year 2018, and we hope that you will be able fight trainers, have a menu in the game, a beginning of history and even the possibility of saving your progression.<br/>
-Thank you for following the OPMon game.
+Thank you for following OpMon development.
 <br/><br/>
-The OPMon team
+OPMon team
 <h3>FR</h3>
 Nous allons retracer l'aventure de cette année 2017 sur le projet de jeu vidéo libre Pokemon-like et des projections du travail à accomplir par la suite :<br/><br/>
 Nous avons débuté le code du jeu en février 2017, avant, le projet était en texte et en java.
@@ -173,16 +173,16 @@ From now on, you can test the first route : the "route 14". Unfortunaly, this ro
 As soon as the reorganization is over, I will release the 0.14, "Helium" (I will start to give names to the versions, just for fun. It will be elements for the Alpha, in the Mandeleïev order. Why? Because I love physics.). The 0.13.1 will never exist, all the bugs found in the 0.13 have been fixed.
 <h3>Dev news</h3>
 We are searching for creative people! In the Discord, you can send OpMons, Items, Attacks or anything you want to us. If you have any ideas, don't hesitate!<br/>
-And as always, thank you for following the OpMon's development.
+And as always, thank you for following OpMon development.
 <h2>[MONTHLY REPORT] from September 10th to October 10th</h2>
 The 0.13 is finally out!
 <h3>Accomplished work</h3>
 During this month, I had some personals problems, which slowed down the development a bit. But now the 0.13 is out, with the NPCs!
 <h3>To do next</h3>
-A 0.13.1 is planned, to fix some problems and issues. I have started to work on the OpMon fight system, in a separated branch. The first version of the fight system will be released in the 0.14 as soon as possible. If I work more often on the fight than on the bugfixes, the 0.13.1 might not exist and the bugs will be fixed in the 0.14.<br/>
+A 0.13.1 is planned, to fix some problems and issues. I have started to work on OpMon fight system, in a separated branch. The first version of the fight system will be released in the 0.14 as soon as possible. If I work more often on the fight than on the bugfixes, the 0.13.1 might not exist and the bugs will be fixed in the 0.14.<br/>
 <b>EDIT 14/10/17</b> : After a discussion with some programmers, they advised me to reorganize my source code, and I will do, so the fight system will be delayed. Sorry for the players (Even if they are not many.)
 <h3>Dev news</h3>
-Thanks to everyone to follow the OpMon Project! Nothing new this month, but since I started working on the fights, the development will be faster and the game fill finally be fun! (Because walking in a little town can be fun, but quickly it became quite boring...).
+Thanks to everyone for following OpMon Project! Nothing new this month, but since I started working on the fights, the development will be faster and the game fill finally be fun! (Because walking in a little town can be fun, but quickly it became quite boring...).
 <h2>[MONTHLY REPORT] from August 8th to September 9th</h2>
 No new versions... Except the 0.12.1s, which is special.
 <h3>Accomplished work</h3>
@@ -191,7 +191,7 @@ During the august month, we have done many things, but we havn't released new ve
 The 0.13 should be released soon after the new map system. After, we will be working on the first parts of the story, with the npcs.
 <h3>Dev news</h3>
 The studies are back for us, and the development is now slower. But we don't stop developping, and we will be working until the end! However, I can tell that in may and june, the developpement will be slower than ever due to exams. But I absolutely don't know how the development will be advanced in may. We will see!<br/>
-Thank you for following the OpMon development!
+Thank you for following OpMon development!
 <h2>[MONTHLY REPORT] from June 30th to August 8th</h2>
 The 0.12 and even the 0.12.1 are out!  <br/>
 Now the monthly reports are only in english.<br/>
