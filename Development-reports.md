@@ -9,7 +9,7 @@ The 0.16 is out! Well, it has been released for 2 months, so I guess you already
 Both of us, main developers, are now doing time-consuming studies. So our time for OpMon dropped significantly. Personnaly, I have maximum 2-3 hours to give to OpMon per week, but it usually is less than 1 hour. So, thanks to @Srykah, we've found a great idea : to organise the contributions. That's why the Active Contributors Team has been created. It consists of a bunch of motivated contributors who wants to be really active in the development. There is weekly reports to do, to avoid having tasks locked by inactive people. You can join whenever you want, leave whenever you want. You won't be shamed if you're not working neither. So, if you want to join, go ahead!
 <h3>To do next</h3>
 Ok, it's not because the development is slower that the development will stop! There is plenty of things to do. For now, we're in a goal of improving the game code for future contributors. So, the game might not have any update until some time. But it's a necessary investment of time, I think.
-Anyway, thank you for following the _way too long_ OpMon development, and above all, thank you for your incredible patience.
+Anyway, thank you for following the <i>way too long</i> OpMon development, and above all, thank you for your incredible patience.
 <h2>[DEV REPORT (Special)]</h2>
 Ok, the format changes only for this one, it's just an announcement I made on the Discord server. The next real one arrives after the 0.16 release.   
 
