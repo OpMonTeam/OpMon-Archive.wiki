@@ -3,53 +3,30 @@
 
 Here is the development log of the game since 10/20/2016. Each modification and addition will be notified, as far as possible. Some passages can be missing, due to lack of additions, works, or oversights. You will be able to see a recap of the principal additions in the Monthly reports.
 
-- <a href="#-------october-2019-------">October 2019</a><br/>
-- <a href="#-------september-2019-------">September 2019</a><br/>
-- <a href="#-------august-2019-------">August 2019</a><br/>
-- <a href="#-------july-2019-------">July 2019</a><br/>
-- <a href="#-------june-2019-------">June 2019</a><br/>
-- <a href="#-------may-2019-------">May 2019</a><br/>
-- <a href="#-------april-2019-------">April 2019</a><br/>
-- <a href="#-------march-2019-------">March 2019</a><br/>
-- <a href="#-------february-2019-------">February 2019</a><br/>
-- <a href="#-------january-2019-------">January 2019</a><br/>
-- <a href="#-------decembre-2018-------">Decembre 2018</a><br/>
-- <a href="#-------novembre-2018-------">Novembre 2018</a><br/>
-- <a href="#-------octobre-2018-------">Octobre 2018</a><br/>
-- <a href="#-------septembre-2018-------">Septembre 2018</a><br/>
-- <a href="#-------aout-2018-------">Aout 2018</a><br/>
-- <a href="#-------juillet-2018-------">Juillet 2018</a><br/>
-- <a href="#-------juin-2018-------">Juin 2018</a><br/>
-- <a href="#-------mai-2018-------">Mai 2018</a><br/>
-- <a href="#-------avril-2018-------">Avril 2018</a><br/>
-- <a href="#-------mars-2018-------">Mars 2018</a><br/>
-- <a href="#-------fevrier-2018-------">Fevrier 2018</a><br/>
-- <a href="#-------janvier-2018-------">Janvier 2018</a><br/>
-- <a href="#-------decembre-2017-------">Decembre 2017</a><br/>
-- <a href="#-------novembre-2017-------">Novembre 2017</a><br/>
-- <a href="#-------octobre-2017-------">Octobre 2017</a><br/>
-- <a href="#-------septembre-2017-------">Septembre 2017</a><br/>
-- <a href="#-------aout-2017-------">Aout 2017</a><br/>
-- <a href="#-------juillet-2017-------">Juillet 2017</a><br/>
-- <a href="#-------juin-2017-------">Juin 2017</a><br/>
-- <a href="#-------mai-2017-------">Mai 2017</a><br/>
-- <a href="#-------avril-2017-------">Avril 2017</a><br/>
-- <a href="#-------mars-2017-------">Mars 2017</a><br/>
-- <a href="#-------fevrier-2017-------">Fevrier 2017</a><br/>
-- <a href="#-------janvier-2017-------">Janvier 2017</a><br/>
-- <a href="#-------decembre-2016-------">Decembre 2016</a><br/>
-- <a href="#-------novembre-2016-------">Novembre 2016</a><br/>
-- <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
+- <a href="#-------october-2019-------">October 2019</a>
+- <a href="#-------july-2019-------">July 2019</a>
+- <a href="#-------april-2019-------">April 2019</a>
+- <a href="#-------january-2019-------">January 2019</a>
+- <a href="#-------octobre-2018-------">Octobre 2018</a>
+- <a href="#-------juillet-2018-------">Juillet 2018</a>
+- <a href="#-------avril-2018-------">Avril 2018</a>
+- <a href="#-------janvier-2018-------">Janvier 2018</a>
+- <a href="#-------octobre-2017-------">Octobre 2017</a>
+- <a href="#-------juillet-2017-------">Juillet 2017</a>
+- <a href="#-------avril-2017-------">Avril 2017</a>
+- <a href="#-------janvier-2017-------">Janvier 2017</a>
+- <a href="#-------octobre-2016-------">Octobre 2016</a><br/>
 <br/>
 
 ### October 20, 2019
 * Used Doxygen to document the code. Started with utils and opmon/start
 
+<h3>-------October 2019-------</h3>
 
 ### September 2019
 * Reorganisation of the contribution way, creation of the Active Contributors Team
 
-<h3>-------September - October 2019-------</h3>
+<h3>-------September 2019-------</h3>
 
 ### August 15, 2019
 
