@@ -3,7 +3,8 @@
 
 Here is the development log of the game since 10/20/2016. Each modification and addition will be notified, as far as possible. Some passages can be missing, due to lack of additions, works, or oversights. You will be able to see a recap of the principal additions in the Monthly reports.
 
-- <a href="#-------september-october-2019-------">September - October 2019</a><br/>
+- <a href="#-------october-2019-------">October 2019</a><br/>
+- <a href="#-------september-2019-------">September 2019</a><br/>
 - <a href="#-------august-2019-------">August 2019</a><br/>
 - <a href="#-------july-2019-------">July 2019</a><br/>
 - <a href="#-------june-2019-------">June 2019</a><br/>
