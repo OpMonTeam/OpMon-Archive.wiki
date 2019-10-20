@@ -1,7 +1,7 @@
 This page gathers the development reports.
 <br/>
 
-<h2>[DEV REPORT] from... a long time ago.</h2>
+<h2>[DEV REPORT] from... a long time ago, to October 20th</h2>
 Ok, it's been a while.
 <h3>Accomplished work</h3>
 The 0.16 is out! Well, it has been released for 2 months, so I guess you already know. Except this... Ok, nobody did nothing.
