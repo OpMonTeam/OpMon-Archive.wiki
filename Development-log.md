@@ -3,6 +3,7 @@
 
 Here is the development log of the game since 10/20/2016. Each modification and addition will be notified, as far as possible. Some passages can be missing, due to lack of additions, works, or oversights. You will be able to see a recap of the principal additions in the Monthly reports.
 
+- <a href="#-------september-october-2019-------">September - October 2019</a><br/>
 - <a href="#-------august-2019-------">August 2019</a><br/>
 - <a href="#-------july-2019-------">July 2019</a><br/>
 - <a href="#-------june-2019-------">June 2019</a><br/>
@@ -40,13 +41,21 @@ Here is the development log of the game since 10/20/2016. Each modification and 
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/><br/>
 <br/>
 
+### October 20, 2019
+* Used Doxygen to document the code. Started with utils and opmon/start
 
-### 15th August 2019
+
+### September 2019
+* Reorganisation of the contribution way, creation of the Active Contributors Team
+
+<h3>-------September - October 2019-------</h3>
+
+### August 15, 2019
 
 * Fixed Travis
 * Fixed last problems
 * __OpMon Alpha 0.16 released__ , news : Animations in Battle, EuviCity and In-Game Menu
-### 5th - 14th August 2019
+### August 5-14, 2019
 
 * Updated EuviCity Map
 * Updated Tileset
@@ -62,13 +71,13 @@ Here is the development log of the game since 10/20/2016. Each modification and 
 
 <h3>-------August 2019-------</h3>
 
-### 1st - 31th July 2019
+### July 2019
 
 * Work on the animations in Battle
 
 <h3>-------July 2019-------</h3>
 
-### 1st - 30th June 2019
+### June 2019
 
 * Changed the font (more pixelised)
 * Added the first battle animation (tackle attack)
@@ -76,33 +85,33 @@ Here is the development log of the game since 10/20/2016. Each modification and 
 
 <h3>-------June 2019-------</h3>
 
-### 1st - 31th May 2019
+### May 2019
 
 * Exam break
 
 <h3>-------May 2019-------</h3>
 
-### 1st - 30th April 2019
+### April 2019
 
 * Loading optimisation
 * Full screen improvement
 
 <h3>-------April 2019-------</h3>
-### 26th - 30th March 2019
+### March 23-30, 2019
 
 * Improved battles
 * Added new NPC in the Road 14
 * Work on OPMon's back sprites
 * Reindented code
 
-### 19th - 25th March 2019
+### March 19-25, 2019
 
 * Improved battle code
 * Updated bag sprite
 * Added Wormsauce sprite et wiki
 * Updated the website
 
-### 11 - 18th March 2019
+### March 11-18, 2019
 
 * New contributor : CxxSpren !
 * Code cleaning
@@ -113,7 +122,7 @@ Here is the development log of the game since 10/20/2016. Each modification and 
 * W ork on the bag design
 * Start the battle improvements branch
 
-### 1 - 10 March 2019
+### March 1-10, 2019
 
 * Work on the Carnapple's evolution
 * End of the in-game menu work
