@@ -9,7 +9,7 @@ And [here](https://github.com/OpMonTeam/OpMon/blob/develop/CONTRIBUTING.md) the 
 * [Things to do](https://github.com/OpMonTeam/OpMon/projects)
 
 Tips if you want to improve the code : 
-* Searching for __TODO__ commentaries in the code
+* See the little things TODO here : [Documentation TODO list](https://opmon-game.ga/pages/doc/dd/da0/todo.html)
 * Just ask if you want to do something else ([Discord, IRC or mail](https://opmon-game.ga/#contact2))
 ## Graphic artists
 The OpMon graphics are available [here](https://github.com/OpMonTeam/OpMon-Data/tree/develop/Resources), all the landscape sprites are in the [tileset](https://raw.githubusercontent.com/OpMonTeam/OpMon-Data/master/Resources/Map%20projects/tileset.png).
