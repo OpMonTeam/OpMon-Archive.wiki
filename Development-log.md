@@ -2,7 +2,7 @@
 # Development Log <br/>
 
 Here is the development log of the game since 10/20/2016. Each modification and addition will be notified, as far as possible. Some passages can be missing, due to lack of additions, works, or oversights. You will be able to see a recap of the principal additions in the Monthly reports.
-
+- <a href="#--------2020--------#">2020</a>
 - <a href="#-------october-2019-------">October 2019</a>
 - <a href="#-------july-2019-------">July 2019</a>
 - <a href="#-------april-2019-------">April 2019</a>
@@ -17,6 +17,11 @@ Here is the development log of the game since 10/20/2016. Each modification and 
 - <a href="#-------janvier-2017-------">Janvier 2017</a>
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/>
 <br/>
+
+### January 18, 2020
+* Finished the documentation of the code.
+
+<h3>------- 2020 -------</h3>
 
 ### October 20, 2019
 * Used Doxygen to document the code. Started with utils and opmon/start
