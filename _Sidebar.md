@@ -13,7 +13,7 @@
 
   * [Issues](https://github.com/OpMonTeam/OpMon/issues)
   * [Projects](https://github.com/OpMonTeam/OpMon/projects)
-  * [ROADMAP](https://github.com/OpMonTeam/OpMon/wiki/ROADMAP)
+  * [The big list of small things to do](https://opmon-game.ga/pages/doc/dd/da0/todo.html)
   * [TODO List (Game/graphic design)](https://github.com/OpMonTeam/OpMon/wiki/TODO-(Game-graphic-design))
 
 # Resources
