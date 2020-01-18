@@ -288,5 +288,5 @@ This mode is a bit more complex. It works with the basic format [FUNCTION_ID, ar
 #### Origin
 The origin is for the rotation and scaling, and it defines the origin of the transformation. You have to enter the coordinates of this origin in the [x,y] format.
 
-### Screen animations
+### Screen animation
 These are animations played on the whole screen. It consists in images put one after the other. They must be registered in the code. Currently, none has been created.
