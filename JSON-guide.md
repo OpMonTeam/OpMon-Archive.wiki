@@ -111,7 +111,7 @@ The moves are stored in [attacks.json](https://github.com/OpMonTeam/OpMon/blob/d
 * priority : The level of priority of the move (Integer)
 * effects : An array of 3 effects. Respectively the effect before the damages, the effect after the damages, and the effect if the move fails. ([Effect](#effect))
 * animationOrder : The order in which the animations will occur ([TurnActionType](#turnactiontype))
-* opMovementsAtk : An array of sprite animations for the player's OpMon using the move. (Array of [Sprite animations](#animation))
+* opMovementsAtk : An array of sprite animations for the player's OpMon using the move. (Array of [Sprite animations](#sprite-animation))
 * opMovementsDef : An array of sprite animations for the opponent's OpMon using the move. (Array of [Sprite animations](#sprite-animation))
 * animations : An array of strings identifying the different screen animations present in the code ([Screen animation](#screen-animation))
 
@@ -233,3 +233,60 @@ The animations are taken from first to last initialized in the JSON file. Exempl
 "animations" : ["sanim1","sanim2"]
 ```
 In this exemple, if "animationOrder" : [18, 17, 18, 17, 18], the order of animations will be OpAnim 1 - sanim1 - OpAnim 2 - sanim2 - OpAnim 3. Warning: Putting more values in "animationOrder" than the number of animations will result in an undefined behavior.
+### Sprite Animation
+Example of animation:
+```json
+{
+    "translation" : {
+        "mode" : [0,1],
+        "formulas" : [ [1,5,8,3], [ 3, -6, 1, -5, 0, 30 ] ]
+    },
+    "rotation" : {
+        "mode" : 1,
+        "formula" : [1, 2.0001, 1, 0, 0, -2.25],
+        "origin" : [0,0]
+    },
+    "scaling" : {
+        "mode" : [1,1],
+        "formulas" : [ [2, -1, 3.14, -6.28], [4, 2, 8.15, 0.5, 4, 1, 0, 2] ],
+        "origin" : [50,50]
+    },
+    "time" : 15
+}
+```
+* time : The duration of the animation, in frames (Integer)
+
+There is three transformations which will compose the final animation. But they have all things in common : 
+### Mode and formulas
+The different transformations use formulas depending on time, in frames. The translation and the scaling use their first formula for the width, and the second for the height. The rotation use its only formula for the angle of rotation.
+
+The system of formulas in OpMon is constructed with modes of interpretations of arrays. You can input any kind of floating number, positive or negative.
+#### Mode 0 : Polynomial formulas
+Every item of the array is the coefficient of a polynomial formula. Exemple: The array [2, 8, 2.6, 7.15] will be treated as 2 + 8t + 2.6t^2 + 7.15t^3
+
+#### Mode 1 : Formulas with different base functions
+This mode is a bit more complex. It works with the basic format [FUNCTION_ID, arg1, arg2, ..., FUNCTION_ID, arg1...] (You can put several function one after the other). Technically, you can input floating numbers or other numbers than those specified here for FUNCTION_ID, but if you do you'll surely break the program. This system will be improved in the future to allow more functions and formulas. Here is a list of the available functions : 
+##### 0 : ·1 function
+* Use : [0, a]. The formula will interpret it as simply a.
+* Example : [0, 2]. The formula will be 2.
+##### 1 : Sine function
+* Use : [1, a, b, c]. The formula will interpret it as a·sin(b·t + c).
+* Example : [1, 3, -2.4, 0]. The formula will be 3sin(-2.4·t).
+* Warning : The sine function works with radians (2pi-periodic).
+* Note : If you leave "a" to 0, the function will be 0. If you leave "b" to 0, it will be the constant a·sin(c).
+##### 2 : Cosine function
+* Use : [2, a, b, c]. The formula will interpret it as a·cos(b·t + c).
+* Note : Basically works like the sine function.
+##### 3 : Absolute value function
+* Use : [3, a, b, c]. The formula will interpret it as a·|b·t + c|.
+* Note : Also works like the sinus function.
+##### 4 : Power function
+* Use : [4, ... another function ..., a].
+* Example : [4, 2, 1.2, 2, -4, 2] will be interpreted as (1.2·cos(2t - 4))^2
+* **Warning** : Unimplemented yet.
+
+#### Origin
+The origin is for the rotation and scaling, and it defines the origin of the transformation. You have to enter the coordinates of this origin in the [x,y] format.
+
+### Screen animations
+These are animations played on the whole screen. It consists in images put one after the other. They must be registered in the code. Currently, none has been created.
