@@ -1,9 +1,9 @@
 # English
 ## Invention
 
-To create an OpMon, you must first have an idea, a concept that can be interesting to develop. You can rely on animals, objects, myths or plants, or anything innovative.
+To create an OpMon, you must have an idea first, a concept that can be interesting to develop. You can rely on animals, objects, myths, plants, or anything innovative.
 
-Remember during the whole creative process of something: 
+You have to remember during the whole creative process of something: 
 ### Will I catch this thing? 
 
 ## Design
@@ -34,7 +34,7 @@ For stats, please click [here](https://github.com/OpMonTeam/OpMon/wiki/JSON-guid
 
 Pour créer un OpMon, il faut d'abord avoir une idée, un concept qui peut être intéressant à développer. Vous pouvez vous baser sur des animaux, des objets, des mythes ou des végétaux, ou n'importe quoi d'innovant.
 
-Rappelez vous pendant tout le processus créatif d'une chose : **Est-ce que j'attraperai cette chose ? **
+Rappelez vous pendant tout le processus créatif d'une chose : **Est-ce que j'attraperais cette chose ? **
 
 ## Design
 
@@ -42,17 +42,17 @@ Le design doit être arrondi, des bords lisses. Le style ne doit pas être trop 
 Pour créer le design, voici ma méthode : 
 * J'esquisse mon invention au crayon à papier
 * J'esquisse ses évolutions (s'il en a) pour faire coïncider le tout
-* Je le créer au propre
+* Je le crée au propre
 * A ce stade 2 choix possibles : 
-     * Je l'envoi à evandib@gmail.com pour que Navet56 créer son sprite
-     * Je créer moi même le sprite
+     * Je l'envoie à evandib@gmail.com pour que Navet56 crée son sprite
+     * Je crée moi même le sprite
 ## Création du sprite (facultatif)
 
 Les sprites d'OpMons font 100px/100px, il faut penser à la taille de son OpMon, s'il fait 0.5m , il ne faut pas qu'il prenne les 100 px.
 * Exemple de sprite petit : ![Rosarin](https://raw.githubusercontent.com/OpMonTeam/OpMon/develop/data/sprites/opmons/1-1.png)
 * Exemple de sprite grand :![Calcinours](https://raw.githubusercontent.com/OpMonTeam/OpMon/develop/data/sprites/opmons/6-1.png)
 
-Les 2 respecte les 100px max.
+Les 2 respectent les 100px max.
 
 ## Stats
 
