@@ -9,6 +9,7 @@
   * [My way of programming](https://github.com/OpMonTeam/OpMon/wiki/My-way-of-programming)
   * [Releases changelogs](https://github.com/OpMonTeam/OpMon/wiki/Releases)
   * [How to create an OpMon](https://github.com/OpMonTeam/OpMon/wiki/How-to-create-an-OpMon)
+  * [JSON guide](https://github.com/OpMonTeam/OpMon/wiki/JSON-guide)
 ## To do
 
   * [Issues](https://github.com/OpMonTeam/OpMon/issues)
