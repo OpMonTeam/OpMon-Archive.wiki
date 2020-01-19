@@ -1,5 +1,9 @@
 The game uses the JSON format to store its data. Here is explained how it works for each object. The fields in italic are optional.
 
+* [OpMon](#opmon)
+* [Attacks](#attacks)
+* [Maps](#maps)
+
 ## OpMon
 The OpMons are stored in [opmon.json](https://github.com/OpMonTeam/OpMon/blob/develop/data/data/opmon.json). Here is an example of the format:
 ```json
@@ -114,6 +118,148 @@ The moves are stored in [attacks.json](https://github.com/OpMonTeam/OpMon/blob/d
 * opMovementsAtk : An array of sprite animations for the player's OpMon using the move. (Array of [Sprite animations](#sprite-animation))
 * opMovementsDef : An array of sprite animations for the opponent's OpMon using the move. (Array of [Sprite animations](#sprite-animation))
 * animations : An array of strings identifying the different screen animations present in the code ([Screen animation](#screen-animation))
+
+## Maps
+The maps are stored in [maps.json](https://github.com/OpMonTeam/OpMon/blob/develop/data/data/maps.json). Example:
+```json
+{
+     "id" : "Player's home",
+     "layers" : [
+         [ 910, 910, 910, 910, 910, 910, 910, 910, 910, 910, 910, 220, 910, 910, 910, 910,
+           905, 905, 905, 905, 905, 905, 905, 905, 905, 905, 911, 220, 905, 905, 905, 905,
+           905, 905, 905, 905, 905, 905, 905, 905, 905, 905, 905, 220, 905, 905, 905, 905,
+           905, 905, 905, 905, 905, 905, 905, 905, 905, 905, 905, 220, 905, 905, 905, 905,
+           905, 905, 905, 905, 905, 905, 905, 905, 905, 905, 905, 220, 905, 905, 905, 905,
+           220, 220, 220, 220, 220, 220, 220, 905, 905, 220, 220, 220, 905, 905, 905, 905,
+           905, 905, 905, 905, 905, 905, 905, 905, 905, 905, 910, 910, 905, 905, 905, 905,
+           905, 905, 905, 905, 905, 905, 905, 905, 905, 905, 905, 905, 905, 905, 905, 905,
+           905, 2444, 2445, 2446, 905, 905, 905, 905, 905, 905, 905, 905, 905, 905, 905, 905,
+           905, 2508, 2509, 2510, 905, 905, 905, 905, 905, 905, 905, 905, 905, 905, 905, 905,
+           905, 905, 905, 905, 905, 905, 905, 905, 905, 905, 905, 905, 905, 905, 905, 905,
+           905, 905, 905, 905, 905, 905, 905, 905, 905, 905, 905, 905, 905, 905, 905, 905,
+           905, 905, 905, 905, 905, 905, 905, 905, 905, 905, 905, 905, 905, 905, 905, 905,
+           905, 905, 905, 905, 905, 905, 905, 905, 905, 905, 905, 905, 905, 905, 905, 905,
+           905, 905, 905, 905, 905, 905, 905, 905, 905, 905, 905, 905, 905, 905, 905, 905,
+           905, 905, 905, 905, 905, 905, 905, 905, 905, 905, 905, 905, 905, 905, 905, 905 ],
+         [ 0, 0, 1281, 1282, 0, 904, 904, 0, 0, 0, 0, 0, 0, 2308, 0, 0,
+           1089, 914, 1345, 1346, 911, 911, 911, 911, 911, 911, 2054, 1747, 911, 911, 911, 911,
+           0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1747, 0, 0, 0, 2311,
+           0, 1090, 1091, 1092, 0, 0, 0, 0, 0, 0, 0, 1747, 0, 0, 0, 0,
+           0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1747, 0, 0, 0, 0,
+           0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1747, 0, 0, 0, 0,
+           910, 910, 910, 910, 910, 910, 910, 0, 0, 910, 2305, 2306, 0, 0, 0, 0,
+           911, 911, 911, 911, 911, 911, 911, 0, 0, 911, 2369, 2370, 0, 0, 0, 0,
+           0, 1230, 1231, 1232, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+           0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+           0, 1103, 1104, 1105, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+           0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2119, 2120, 2121, 2307, 0, 0,
+           0, 0, 0, 0, 0, 0, 0, 0, 0, 2307, 2183, 2184, 2185, 0, 0, 0,
+           0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2247, 2248, 2249, 2307, 0, 0,
+           0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+           1492, 0, 0, 0, 0, 0, 2511, 2512, 2513, 0, 0, 0, 0, 0, 0, 1492 ],
+         [ 1025, 850, 0, 0, 0, 0, 0, 0, 0, 0, 0, 220, 0, 0, 0, 0,
+           0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+           0, 1026, 1027, 1028, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+           0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 220, 0, 0, 0, 0,
+           0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 220, 0, 0, 0, 0,
+           220, 220, 220, 220, 220, 220, 220, 0, 0, 220, 220, 220, 0, 0, 0, 0,
+           0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+           0, 1166, 1167, 1168, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+           0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+           0, 1039, 0, 1041, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+           1425, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+           1489, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+           0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2246, 0, 0, 0, 0,
+           0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+           1428, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1428,
+           0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ]
+     ],
+     "size" : [ 16, 16 ],
+     "indoor" : true,
+     "music" : "Fauxbourg",
+     "events" : [
+         {
+             "type" : "TPEvent",
+             "textures" : "alpha",
+             "trigger" : 3,
+             "position" : [ 7, 15 ],
+             "tp" : {
+                 "position" : [ 28, 17 ],
+                 "map" : "Fauxbourg Euvi",
+                 "side" : 0
+             },
+             "side" : 2
+         },
+         {
+             "type" : "TPEvent",
+             "textures" : "alpha",
+             "trigger" : 3,
+             "position" : [ 15, 2 ],
+             "tp" : {
+                 "position" : [ 9, 7 ],
+                 "map" : "Player's room",
+                 "side" : 2
+             },
+             "side" : 32
+         },
+         {
+             "type" : "TPEvent",
+             "textures" : "alpha",
+             "trigger" : 3,
+             "position" : [ 0, 11 ],
+             "tp" : {
+                 "position" : [ 6, 3 ],
+                 "map" : "Mom's room",
+                 "side" : 2
+             },
+             "side" : 16
+         },
+         {
+             "type" : "TalkingEvent",
+             "textures" : "alpha",
+             "position" : [ 3, 8 ],
+             "dialog" : ["playerhome.tv"],
+             "side" : 1
+         },
+         {
+             "type" : "TalkingEvent",
+             "textures" : "alpha",
+             "position" : [ 1, 1 ],
+             "dialog" : ["playerhome.fridge"],
+             "side" : 1
+         },
+         {
+             "type" : "TalkingEvent",
+             "textures" : "alpha",
+             "position" : [ 10, 1 ],
+             "dialog" : ["trash"],
+             "side" : 1
+         },
+         {
+             "type" : "TalkingEvent",
+             "textures" : "alpha",
+             "position" : [ 2, 8 ],
+             "dialog" : ["playerhome.tv"],
+             "side" : 1
+         },
+         {
+             "type" : "TalkingCharaEvent",
+             "textures" : "playermom",
+             "position" : [ 9, 9 ],
+             "dialog" : ["playermom.dialog"],
+             "side" : 0
+         }
+     ]
+ },
+```
+### Field list
+* id : The identifier of the map (String)
+* layers : An array containing three arrays of Integers, each one representing a layer of the map. An Integer corresponds to a tile. We use Tiled Map Editor to generate these arrays (It generates an XML file containing all the values, then we copy and paste these values to the JSON file). (Array of arrays of Integers)
+* size : An array of two Integers, respectively the width and the height of the map, in number of squares (Array of Integers)
+* indoor : `true` if the map is an indoor map, `false` otherwise (Boolean)
+* music : The ID of the music to play when the player is in this map (String)
+* animations (Not in this example) : An array containing the identifiers for animated elements on the map. Example in Fauxbourg Euvi : `"animations" : ["windtubine", "smoke"],` (Array of Strings)
+* events : An array containing the events of the map (Array of [Events](#event))
 
 ## Special
 ### Evolution
@@ -290,3 +436,175 @@ The origin is for the rotation and scaling, and it defines the origin of the tra
 
 ### Screen animation
 These are animations played on the whole screen. It consists in images put one after the other. They must be registered in the code. Currently, none has been created.
+
+### Event
+```json
+{
+    "type" : "TalkingEvent",
+    "textures" : "alpha",
+    "position" : [ 19, 10 ],
+    "dialog" : ["fedesc"],
+    "side" : 1
+},
+```
+There is several types of events you can add on the maps. If you want to add more, you'll have to do it in the code. Event event must contain a "type" field where the type of event will be specified. Each event needs different fields, and some are optional (The non-optional fields will be specified with *)
+#### The different types of events
+##### TalkingEvent
+An event playing a dialog.
+```json
+{
+    "type" : "TalkingEvent",
+    "textures" : "alpha",
+    "position" : [ 19, 10 ],
+    "dialog" : ["fedesc"],
+    "side" : 1
+},
+```
+* type* : "TalkingEvent"
+* textures* : The identifier of the textures in the code (String).
+* position* : An array of two integers representing the position of the event, in squares (Array of Integers)
+* dialog* : The dialog played by the event ([Dialog](#dialog))
+* side : The sides from which the player can interact with the event ([Interaction side](#interaction-side)). Default value : all sides (SIDE_ALL)
+* trigger : How the event is triggered ([EventTrigger](#eventtrigger)). Default value : By pressing the interaction key (PRESS)
+* passable : `true` if the player can pass through the event (Boolean). Default value : `false`
+##### TPEvent
+A event that teleports the player from one map to another.
+```json
+{
+    "type" : "TPEvent",
+    "textures" : "alpha",
+    "trigger" : 3,
+    "position" : [47, 17],
+    "tp" : {
+        "position" : [1,38],
+        "map" : "Road 14",
+        "side" : 1
+    },
+    "side" : 32
+}
+```
+* type* : "TPEvent"
+* textures* : The identifier of the textures in the code (String).
+* position* : An array of two integers representing the position of the event, in squares (Array of Integers)
+* tp* : Data about the teleportation : 
+  * position* : The new position of the player after the teleportation, in squares (Array of two Integers)
+  * map* : The ID of the destination map (String)
+  * side : Where the player will be facing after the teleportation ([Side](#side)). Default value : The same as before the teleportation
+* trigger : How the event is triggered ([EventTrigger](#eventtrigger)). Default value : By moving towards it (GO_IN)
+* side : The sides from which the player can interact with the event ([Interaction side](#interaction-side)). Default value : all sides (SIDE_ALL)
+* passable : `true` if the player can pass through the event (Boolean). Default value : `true`
+
+##### DoorEvent
+A TPEvent which has the appearance and the animation of a door.
+```json
+{
+    "type" : "DoorEvent",
+    "textures" : "normal",
+    "doorType" : "door",
+    "position" : [ 35, 16 ],
+    "tp" : {
+        "position" : [ 9, 15 ],
+        "map" : "Rival's house"
+    }
+}
+```
+A DoorEvent has the same fields as a TPEvent, with some additions:
+* type* : "DoorEvent"
+* doorType* : The type of door. There is two currently, "door" (A normal door) and "shop door" (An automatic door)
+
+##### TalkingCharaEvent
+A talking NPC.
+```json
+{
+    "type" : "TalkingCharaEvent",
+    "moveStyle" : 1,
+    "path" : [ [ 1, 10 ], [ -1, 1 ], [ 2, 10 ], [ -1, 1 ] ],
+    "textures" : "kid",
+    "position" : [ 25, 21 ],
+    "dialog" : ["kid"],
+    "side" : 1,
+    "trigger" : 0
+}
+```
+This event takes the same parameters than TalkingEvent, with some additions:
+* type* : "TalkingCharaEvent"
+* moveStyle : How the character moves ([MoveStyle](#movestyle)). Default value : No movement (NO_MOVE).
+* path : If the chosen movement is PREDEFINED, this array sets the movement ([Path](#path))
+
+##### TrainerEvent
+A trainer.
+```json
+{
+     "type" : "TrainerEvent",
+     "trainer" : "Beta",
+     "textures" : "beta",
+     "position" : [ 11, 32 ],
+     "dialog" : ["rt14.beta.pre"],
+     "dialogAfter" : ["rt14.beta.post"],
+     "side" : 2
+}
+```
+It takes the same parameters than TalkingCharaEvent, with some additions:
+* type* : "TrainerEvent"
+* trainer* : The identifier of a trainer as defined in [trainers.json](#trainers) (String)
+* dialogAfter* : The dialog the NPC says after he is defeated ([Dialog](#dialog))
+
+#### Special types for the events
+##### Dialog
+```json
+"dialog" : [ "ppHouse", "playername" ],
+"dialog" : ["rivalHouse"],
+```
+The Dialog type is an array with the first element being the identifier of the dialog in the translation files, and everything that comes after being the different possible completions in the dialog. 
+* In the first example, the dialog "ppHouse" is, in english, "~'s house.". The ~ character means this has to be replaced by something else in the game. With "playername" specified, the game will replace ~ by the player's name. If there is several ~ in the dialog, you can add more elements after the identifier.
+* In the second example, the dialog "rivalHouse" does not contain any ~ character. There is no need to add something after the dialog, so the array only contains one element.
+###### List of current completion elements
+* "playername" : The player's name.
+##### Interaction side
+```cpp
+#define SIDE_UP 0x0001 //1
+#define SIDE_DOWN 0x0002 //2
+#define SIDE_LEFT 0x0010 //16
+#define SIDE_RIGHT 0x0020 //32
+#define SIDE_ALL (SIDE_UP | SIDE_DOWN | SIDE_RIGHT | SIDE_LEFT)
+```
+Each number corresponds to a side, but you can mix numbers to indicate several sides. In the code, indicating "I want my event to be interactable from the up and down sides" would be "SIDE_UP | SIDE_DOWN" where | is the "or" binary operator. However, if you want to indicate that in the json, you'll have to manually calculate it.
+##### EventTrigger
+```cpp
+enum class EventTrigger {
+    PRESS = 0,/*!< The event is triggered when the player presses the action key.*/
+    GO_IN = 1,/*!< The event is triggered when the player is moving to the tile.*/
+    ZONE = 2,/*!< The event is triggered as soon as the player sees it.*/
+    BE_IN = 3/*!< The event is triggered as long as the player is on its position.*/
+};
+```
+Each number corresponds to an element of this enumeration.
+##### Side
+```cpp
+enum class Side : int {
+    TO_DOWN = 0,
+    TO_RIGHT = 1,
+    TO_LEFT = 2,
+    TO_UP = 3,
+    NO_MOVE = -1,
+    STAY = -2
+};
+```
+Each number corresponds to an element of this enumeration. For the player's facing direction after a teleportation, using NO_MOVE or STAY will simply be counter as the default value.
+##### MoveStyle
+```cpp
+enum class MoveStyle : int {
+    NO_MOVE = 0,/*!< The npc has to stay still.*/
+    PREDEFINED = 1,/*!< The npc follows a predefined path.*/
+    RANDOM = 2,/*!< The npc moves randomly.*/
+    FOLLOWING = 3/*!< The npc follows the player (unimplemented yet).*/
+};
+```
+Each number correspond to an element of this enumeration.
+##### Path
+```json
+"path" : [ [ 1, 10 ], [ -2, 1 ], [ 2, 10 ], [ -2, 1 ] ],
+```
+Paths are an array of two-element arrays. Each two-element array describes some part of the movement. The first one is a [Side](#side) element: it informs about where the event has to move. The second one is the number of time the movement has to be repeated. In our example, the NPC will walk 10 times to the right, won't move for one frame, will walk 10 times to the left, and won't move for one frame again. And then the movement repeats itself.
+
+Note: Currently, -1 and -2 (NO_MOVE and STAY) have the same effect.
