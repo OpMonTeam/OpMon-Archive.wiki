@@ -34,23 +34,23 @@ The OpMons are stored in [opmon.json](https://github.com/OpMonTeam/OpMon/blob/de
     "weight":20.0
 }
 ```
-**Warning : the JSON file has been generated automatically the first time, to spare some time. The fields are not in this order, but JSON works anyway, no matter the order. This example has been sorted to make it more understandable.**
+**Warning: the JSON file has been generated automatically the first time, to spare some time. The fields are not in this order, but JSON works anyway, no matter the order. This example has been sorted to make it more understandable.**
 ### Field list
-* HP : The HP base stat (Integer)
-* atk : The attack base stat (Integer)
-* atkSpe : The special attack base stat (Integer)
-* def : The defense base stat (Integer)
-* defSpe : The special defense base stat (Integer)
-* spe : The Speed base stat (Integer)
-* evolution : Evolution data ([Evolution](#evolution))
-* evs : The given EVs when the OpMon is defeated (Array of [stats](#stats))
-* opDex : The OpDex number of the OpMon. It determines the OpMon's name too, searches in the key opmon.name.X where X is the opDex value. If you want to add an OpMon, don't forget to add its name in the [keys files](https://github.com/OpMonTeam/OpMon/tree/develop/data/keys). (Integer)
-* types : The two types of the OpMon (Two [types](#types) in an array)
-* captureRate : The OpMon's capture rate. If it's low, the OpMon will be hard to capture, and vice versa (Integer)
-* curve : The EXP the OpMon will have at level 100 ([Standard max EXP](#standard-max-exp))
-* expGiven : The base EXP the OpMon will give when defeated (Integer)
-* height : The OpMon's height (Floating)
-* weight : The OpMon's weight (Floating)
+* HP: The HP base stat (Integer)
+* atk: The attack base stat (Integer)
+* atkSpe: The special attack base stat (Integer)
+* def: The defense base stat (Integer)
+* defSpe: The special defense base stat (Integer)
+* spe: The Speed base stat (Integer)
+* evolution: Evolution data ([Evolution](#evolution))
+* evs: The given EVs when the OpMon is defeated (Array of [stats](#stats))
+* opDex: The OpDex number of the OpMon. It determines the OpMon's name too, searches in the key opmon.name.X where X is the opDex value. If you want to add an OpMon, don't forget to add its name in the [keys files](https://github.com/OpMonTeam/OpMon/tree/develop/data/keys). (Integer)
+* types: The two types of the OpMon (Two [types](#types) in an array)
+* captureRate: The OpMon's capture rate. If it's low, the OpMon will be hard to capture, and vice versa (Integer)
+* curve: The EXP the OpMon will have at level 100 ([Standard max EXP](#standard-max-exp))
+* expGiven: The base EXP the OpMon will give when defeated (Integer)
+* height: The OpMon's height (Floating)
+* weight: The OpMon's weight (Floating)
 
 ## Attacks
 Warning: Attacks is a translation of "Attaques" in french, which is the official translation for the Pokémon "moves". The term "Attack" will soon be changed for "Move".
@@ -103,21 +103,21 @@ The moves are stored in [attacks.json](https://github.com/OpMonTeam/OpMon/blob/d
  },
 ```
 ### Field list
-* id : The identifier of the move. It is used to identify it in the code, but also to get its name in the different languages. (String)
-* power : The power of the move (Integer)
-* type : The type of the attack ([Type](#type))
-* accuracy : The accuracy of the move (Integer)
-* special : `true` if it's a special move, `false` otherwise (Boolean)
-* status : `true` if it's a status move (If it doesn't directly damages the opponent), `false` otherwise (Boolean)
-* criticalRate : The odds of getting a critical hit (1 out of the input) (Integer)
-* neverFails : `true` if the move never fails (Boolean)
-* ppMax : The maximum PP of the move (Integer)
-* priority : The level of priority of the move (Integer)
-* effects : An array of 3 effects. Respectively the effect before the damages, the effect after the damages, and the effect if the move fails. ([Effect](#effect))
-* animationOrder : The order in which the animations will occur ([TurnActionType](#turnactiontype))
-* opMovementsAtk : An array of sprite animations for the player's OpMon using the move. (Array of [Sprite animations](#sprite-animation))
-* opMovementsDef : An array of sprite animations for the opponent's OpMon using the move. (Array of [Sprite animations](#sprite-animation))
-* animations : An array of strings identifying the different screen animations present in the code ([Screen animation](#screen-animation))
+* id: The identifier of the move. It is used to identify it in the code, but also to get its name in the different languages. (String)
+* power: The power of the move (Integer)
+* type: The type of the attack ([Type](#type))
+* accuracy: The accuracy of the move (Integer)
+* special: `true` if it's a special move, `false` otherwise (Boolean)
+* status: `true` if it's a status move (If it doesn't directly damage the opponent), `false` otherwise (Boolean)
+* criticalRate: The odds of getting a critical hit (1 out of the input) (Integer)
+* neverFails: `true` if the move never fails (Boolean)
+* ppMax: The maximum PP of the move (Integer)
+* priority: The level of priority of the move (Integer)
+* effects: An array of 3 effects. Respectively the effect before the damages, the effect after the damages, and the effect if the move fails. ([Effect](#effect))
+* animationOrder: The order in which the animations will occur ([TurnActionType](#turnactiontype))
+* opMovementsAtk: An array of sprite animations for the player's OpMon using the move. (Array of [Sprite animations](#sprite-animation))
+* opMovementsDef: An array of sprite animations for the opponent's OpMon using the move. (Array of [Sprite animations](#sprite-animation))
+* animations: An array of strings identifying the different screen animations present in the code ([Screen animation](#screen-animation))
 
 ## Maps
 The maps are stored in [maps.json](https://github.com/OpMonTeam/OpMon/blob/develop/data/data/maps.json). Example:
@@ -253,18 +253,18 @@ The maps are stored in [maps.json](https://github.com/OpMonTeam/OpMon/blob/devel
  },
 ```
 ### Field list
-* id : The identifier of the map (String)
-* layers : An array containing three arrays of Integers, each one representing a layer of the map. An Integer corresponds to a tile. We use Tiled Map Editor to generate these arrays (It generates an XML file containing all the values, then we copy and paste these values to the JSON file). (Array of arrays of Integers)
-* size : An array of two Integers, respectively the width and the height of the map, in number of squares (Array of Integers)
-* indoor : `true` if the map is an indoor map, `false` otherwise (Boolean)
-* music : The ID of the music to play when the player is in this map (String)
-* animations (Not in this example) : An array containing the identifiers for animated elements on the map. Example in Fauxbourg Euvi : `"animations" : ["windtubine", "smoke"],` (Array of Strings)
-* events : An array containing the events of the map (Array of [Events](#event))
+* id: The identifier of the map (String)
+* layers: An array containing three arrays of Integers, each one representing a layer of the map. An Integer corresponds to a tile. We use Tiled Map Editor to generate these arrays (It generates an XML file containing all the values, then we copy and paste these values to the JSON file). (Array of arrays of Integers)
+* size: An array of two Integers, respectively the width and the height of the map, in number of squares (Array of Integers)
+* indoor: `true` if the map is an indoor map, `false` otherwise (Boolean)
+* music: The ID of the music to play when the player is in this map (String)
+* animations (Not present in this example): An array containing the identifiers for animated elements on the map. Example in Fauxbourg Euvi : `"animations" : ["windtubine", "smoke"],` (Array of Strings)
+* events: An array containing the events of the map (Array of [Events](#event))
 
 ## Special
 ### Evolution
-There is several types of evolutions. Every Evolution has the "type" field, which can be filled with the type name.
-#### Type : "no"
+There are several types of evolutions. Every Evolution has the "type" field, which can be filled with the type name.
+#### Type: "no"
 ```json
 "evolution":{
       "level":-1,
@@ -273,7 +273,7 @@ There is several types of evolutions. Every Evolution has the "type" field, whic
 }
 ```
 The type "no" means no evolution. "level" and "species" must stay to -1.
-#### Type : "level"
+#### Type: "level"
 ```json
 "evolution":{
       "level":28,
@@ -281,8 +281,8 @@ The type "no" means no evolution. "level" and "species" must stay to -1.
       "type":"level"
 }
 ```
-* level : The level at which the OpMon evolves (Number)
-* species : The opDex number of the species in which the OpMon evolves (Number)
+* level: The level at which the OpMon evolves (Number)
+* species: The opDex number of the species in which the OpMon evolves (Number)
 ### Stats
 Each stat is associated to a number, according to the enumeration in src/opmon/model/objects/Enums.hpp :
 ```cpp
@@ -328,12 +328,12 @@ Nothing isn't really a type, so putting this value will result in an undefined b
 
 ### Standard max EXP
 There is different possible values for max EXP, each one corresponding to a different [curve of EXP](https://bulbapedia.bulbagarden.net/wiki/Experience) (Bulbapedia link).
-* 800,000 : Quick EXP curve
-* 1,000,000 : Normal EXP curve
-* 1,059,860 : Parabolic EXP curve
-* 1,250,000 : Slow EXP curve
-* 600,000 : Erratic EXP curve
-* 1,640,000 : Fluctuating EXP curve
+* 800,000: Quick EXP curve
+* 1,000,000: Normal EXP curve
+* 1,059,860: Parabolic EXP curve
+* 1,250,000: Slow EXP curve
+* 600,000: Erratic EXP curve
+* 1,640,000: Fluctuating EXP curve
 If some another value is entered, the default curve will be the normal one.
 ### Effect
 Exemple of effect
@@ -352,9 +352,9 @@ Represents an effect present in the code. If "null" is `true`, the code ignores 
 
 Current list of effects : 
 #### ChangeStatEffect
-* target : The target of the effect change. If 0, the target is OpMon using the move. If 1, it is the OpMon taking the move. (Integer)
-* stat : The stat modified by the effect ([Stat](#stat))
-* coef : The coefficient of modification of the stat. It can be from -6 (The stat decreases 6 times) to 6 (The stat increases 6 times). (Integer between -6 and 6)
+* target: The target of the effect change. If 0, the target is OpMon using the move. If 1, it is the OpMon taking the move. (Integer)
+* stat: The stat modified by the effect ([Stat](#stat))
+* coef: The coefficient of modification of the stat. It can be from -6 (The stat decreases 6 times) to 6 (The stat increases 6 times). (Integer between -6 and 6)
 ### TurnActionType
 The enumeration TurnActionType contains a lot of things in the code. Normally, for the animations, you'll only have to use two: 
 ```cpp
@@ -378,7 +378,7 @@ The animations are taken from first to last initialized in the JSON file. Exempl
 "opMovementDef" : [[...]], (The same number of animations here)
 "animations" : ["sanim1","sanim2"]
 ```
-In this exemple, if "animationOrder" : [18, 17, 18, 17, 18], the order of animations will be OpAnim 1 - sanim1 - OpAnim 2 - sanim2 - OpAnim 3. Warning: Putting more values in "animationOrder" than the number of animations will result in an undefined behavior.
+In this exemple, if "animationOrder": [18, 17, 18, 17, 18], the order of animations will be OpAnim 1 - sanim1 - OpAnim 2 - sanim2 - OpAnim 3. Warning: Putting more values in "animationOrder" than the number of animations will result in an undefined behavior.
 ### Sprite Animation
 Example of animation:
 ```json
@@ -402,40 +402,40 @@ Example of animation:
 ```
 * time : The duration of the animation, in frames (Integer)
 
-There is three transformations which will compose the final animation. But they have all things in common : 
+There are three transformations that will compose the final animation. But they have all things in common : 
 ### Mode and formulas
-The different transformations use formulas depending on time, in frames. The translation and the scaling use their first formula for the width, and the second for the height. The rotation use its only formula for the angle of rotation.
+The different transformations use formulas depending on time, in frames. The translation and the scaling use their first formula for the width, and the second for the height. The rotation uses its only formula for the angle of rotation.
 
 The system of formulas in OpMon is constructed with modes of interpretations of arrays. You can input any kind of floating number, positive or negative.
 #### Mode 0 : Polynomial formulas
-Every item of the array is the coefficient of a polynomial formula. Exemple: The array [2, 8, 2.6, 7.15] will be treated as 2 + 8t + 2.6t^2 + 7.15t^3
+Every item of the array is the coefficient of a polynomial formula. Example: The array [2, 8, 2.6, 7.15] will be treated as 2 + 8t + 2.6t^2 + 7.15t^3
 
 #### Mode 1 : Formulas with different base functions
 This mode is a bit more complex. It works with the basic format [FUNCTION_ID, arg1, arg2, ..., FUNCTION_ID, arg1...] (You can put several function one after the other). Technically, you can input floating numbers or other numbers than those specified here for FUNCTION_ID, but if you do you'll surely break the program. This system will be improved in the future to allow more functions and formulas. Here is a list of the available functions : 
-##### 0 : ·1 function
-* Use : [0, a]. The formula will interpret it as simply a.
-* Example : [0, 2]. The formula will be 2.
-##### 1 : Sine function
-* Use : [1, a, b, c]. The formula will interpret it as a·sin(b·t + c).
-* Example : [1, 3, -2.4, 0]. The formula will be 3sin(-2.4·t).
-* Warning : The sine function works with radians (2pi-periodic).
-* Note : If you leave "a" to 0, the function will be 0. If you leave "b" to 0, it will be the constant a·sin(c).
-##### 2 : Cosine function
-* Use : [2, a, b, c]. The formula will interpret it as a·cos(b·t + c).
-* Note : Basically works like the sine function.
-##### 3 : Absolute value function
-* Use : [3, a, b, c]. The formula will interpret it as a·|b·t + c|.
-* Note : Also works like the sinus function.
-##### 4 : Power function
-* Use : [4, ... another function ..., a].
-* Example : [4, 2, 1.2, 2, -4, 2] will be interpreted as (1.2·cos(2t - 4))^2
-* **Warning** : Unimplemented yet.
+##### 0: ·1 function
+* Use: [0, a]. The formula will interpret it as simply a.
+* Example: [0, 2]. The formula will be 2.
+##### 1: Sine function
+* Use: [1, a, b, c]. The formula will interpret it as a·sin(b·t + c).
+* Example: [1, 3, -2.4, 0]. The formula will be 3sin(-2.4·t).
+* Warning: The sine function works with radians (2pi-periodic).
+* Note: If you leave "a" to 0, the function will be 0. If you leave "b" to 0, it will be the constant a·sin(c).
+##### 2: Cosine function
+* Use: [2, a, b, c]. The formula will interpret it as a·cos(b·t + c).
+* Note: Basically works like the sine function.
+##### 3: Absolute value function
+* Use: [3, a, b, c]. The formula will interpret it as a·|b·t + c|.
+* Note: Also works like the sinus function.
+##### 4: Power function
+* Use: [4, ... another function ..., a].
+* Example: [4, 2, 1.2, 2, -4, 2] will be interpreted as (1.2·cos(2t - 4))^2
+* **Warning**: Unimplemented yet.
 
 #### Origin
 The origin is for the rotation and scaling, and it defines the origin of the transformation. You have to enter the coordinates of this origin in the [x,y] format.
 
 ### Screen animation
-These are animations played on the whole screen. It consists in images put one after the other. They must be registered in the code. Currently, none has been created.
+These are animations played on the whole screen. It consists of images put one after the other. They must be registered in the code. Currently, none has been created.
 
 ### Event
 ```json
@@ -447,7 +447,7 @@ These are animations played on the whole screen. It consists in images put one a
     "side" : 1
 },
 ```
-There is several types of events you can add on the maps. If you want to add more, you'll have to do it in the code. Event event must contain a "type" field where the type of event will be specified. Each event needs different fields, and some are optional (The non-optional fields will be specified with *)
+There are several types of events you can add to the maps. If you want to add more, you'll have to do it in the code. Event must contain a "type" field where the type of event will be specified. Each event needs different fields, and some are optional (The non-optional fields will be specified with *)
 #### The different types of events
 ##### TalkingEvent
 An event playing a dialog.
@@ -460,13 +460,13 @@ An event playing a dialog.
     "side" : 1
 },
 ```
-* type* : "TalkingEvent"
-* textures* : The identifier of the textures in the code (String).
-* position* : An array of two integers representing the position of the event, in squares (Array of Integers)
-* dialog* : The dialog played by the event ([Dialog](#dialog))
-* side : The sides from which the player can interact with the event ([Interaction side](#interaction-side)). Default value : all sides (SIDE_ALL)
-* trigger : How the event is triggered ([EventTrigger](#eventtrigger)). Default value : By pressing the interaction key (PRESS)
-* passable : `true` if the player can pass through the event (Boolean). Default value : `false`
+* type*: "TalkingEvent"
+* textures*: The identifier of the textures in the code (String).
+* position*: An array of two integers representing the position of the event, in squares (Array of Integers)
+* dialog*: The dialog played by the event ([Dialog](#dialog))
+* side: The sides from which the player can interact with the event ([Interaction side](#interaction-side)). Default value: all sides (SIDE_ALL)
+* trigger: How the event is triggered ([EventTrigger](#eventtrigger)). Default value : By pressing the interaction key (PRESS)
+* passable: `true` if the player can pass through the event (Boolean). Default value : `false`
 ##### TPEvent
 A event that teleports the player from one map to another.
 ```json
@@ -483,16 +483,16 @@ A event that teleports the player from one map to another.
     "side" : 32
 }
 ```
-* type* : "TPEvent"
-* textures* : The identifier of the textures in the code (String).
-* position* : An array of two integers representing the position of the event, in squares (Array of Integers)
-* tp* : Data about the teleportation : 
-  * position* : The new position of the player after the teleportation, in squares (Array of two Integers)
-  * map* : The ID of the destination map (String)
-  * side : Where the player will be facing after the teleportation ([Side](#side)). Default value : The same as before the teleportation
-* trigger : How the event is triggered ([EventTrigger](#eventtrigger)). Default value : By moving towards it (GO_IN)
-* side : The sides from which the player can interact with the event ([Interaction side](#interaction-side)). Default value : all sides (SIDE_ALL)
-* passable : `true` if the player can pass through the event (Boolean). Default value : `true`
+* type*: "TPEvent"
+* textures*: The identifier of the textures in the code (String).
+* position*: An array of two integers representing the position of the event, in squares (Array of Integers)
+* tp*: Data about the teleportation : 
+  * position*: The new position of the player after the teleportation, in squares (Array of two Integers)
+  * map*: The ID of the destination map (String)
+  * side: Where the player will be facing after the teleportation ([Side](#side)). Default value: The same as before the teleportation
+* trigger: How the event is triggered ([EventTrigger](#eventtrigger)). Default value: By moving towards it (GO_IN)
+* side: The sides from which the player can interact with the event ([Interaction side](#interaction-side)). Default value: all sides (SIDE_ALL)
+* passable: `true` if the player can pass through the event (Boolean). Default value : `true`
 
 ##### DoorEvent
 A TPEvent which has the appearance and the animation of a door.
@@ -509,8 +509,8 @@ A TPEvent which has the appearance and the animation of a door.
 }
 ```
 A DoorEvent has the same fields as a TPEvent, with some additions:
-* type* : "DoorEvent"
-* doorType* : The type of door. There is two currently, "door" (A normal door) and "shop door" (An automatic door)
+* type*: "DoorEvent"
+* doorType*: The type of door. There is two currently, "door" (A normal door) and "shop door" (An automatic door)
 
 ##### TalkingCharaEvent
 A talking NPC.
@@ -527,9 +527,9 @@ A talking NPC.
 }
 ```
 This event takes the same parameters than TalkingEvent, with some additions:
-* type* : "TalkingCharaEvent"
-* moveStyle : How the character moves ([MoveStyle](#movestyle)). Default value : No movement (NO_MOVE).
-* path : If the chosen movement is PREDEFINED, this array sets the movement ([Path](#path))
+* type*: "TalkingCharaEvent"
+* moveStyle: How the character moves ([MoveStyle](#movestyle)). Default value: No movement (NO_MOVE).
+* path: If the chosen movement is PREDEFINED, this array sets the movement ([Path](#path))
 
 ##### TrainerEvent
 A trainer.
@@ -545,9 +545,9 @@ A trainer.
 }
 ```
 It takes the same parameters than TalkingCharaEvent, with some additions:
-* type* : "TrainerEvent"
-* trainer* : The identifier of a trainer as defined in [trainers.json](#trainers) (String)
-* dialogAfter* : The dialog the NPC says after he is defeated ([Dialog](#dialog))
+* type*: "TrainerEvent"
+* trainer*: The identifier of a trainer as defined in [trainers.json](#trainers) (String)
+* dialogAfter*: The dialog the NPC says after he is defeated ([Dialog](#dialog))
 
 #### Special types for the events
 ##### Dialog
@@ -556,7 +556,7 @@ It takes the same parameters than TalkingCharaEvent, with some additions:
 "dialog" : ["rivalHouse"],
 ```
 The Dialog type is an array with the first element being the identifier of the dialog in the translation files, and everything that comes after being the different possible completions in the dialog. 
-* In the first example, the dialog "ppHouse" is, in english, "~'s house.". The ~ character means this has to be replaced by something else in the game. With "playername" specified, the game will replace ~ by the player's name. If there is several ~ in the dialog, you can add more elements after the identifier.
+* In the first example, the dialog "ppHouse" is, in English, "~'s house.". The ~ character means this has to be replaced by something else in the game. With "playername" specified, the game will replace ~ by the player's name. If there is several ~ in the dialog, you can add more elements after the identifier.
 * In the second example, the dialog "rivalHouse" does not contain any ~ character. There is no need to add something after the dialog, so the array only contains one element.
 ###### List of current completion elements
 * "playername" : The player's name.
@@ -568,7 +568,7 @@ The Dialog type is an array with the first element being the identifier of the d
 #define SIDE_RIGHT 0x0020 //32
 #define SIDE_ALL (SIDE_UP | SIDE_DOWN | SIDE_RIGHT | SIDE_LEFT)
 ```
-Each number corresponds to a side, but you can mix numbers to indicate several sides. In the code, indicating "I want my event to be interactable from the up and down sides" would be "SIDE_UP | SIDE_DOWN" where | is the "or" binary operator. However, if you want to indicate that in the json, you'll have to manually calculate it.
+Each number corresponds to a side, but you can mix numbers to indicate several sides. In the code, indicating "I want my event to be interactable from the sides up and down" would be "SIDE_UP | SIDE_DOWN" where | is the "or" binary operator. However, if you want to indicate that in the JSON, you'll have to manually calculate it.
 ##### EventTrigger
 ```cpp
 enum class EventTrigger {
