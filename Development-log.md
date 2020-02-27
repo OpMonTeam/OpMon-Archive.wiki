@@ -18,6 +18,15 @@ Here is the development log of the game since 10/20/2016. Each modification and 
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/>
 <br/>
 
+### February 25, 2020
+* Reorganized the directories.
+
+### February 21, 2020
+* Graphical improvements and 16:9 screen.
+
+### January 19, 2020
+* New menu system applied to the main menu.
+
 ### January 18, 2020
 * Finished the documentation of the code.
 
@@ -37,14 +46,14 @@ Here is the development log of the game since 10/20/2016. Each modification and 
 
 * Fixed Travis
 * Fixed last problems
-* __OpMon Alpha 0.16 released__ , news : Animations in Battle, EuviCity and In-Game Menu
+* __OpMon Alpha 0.16 released__, news: Animations in Battle, EuviCity and In-Game Menu
 ### August 5-14, 2019
 
 * Updated EuviCity Map
 * Updated Tileset
 * Added Tackle animation
 * Fix collisions
-* First battle animation done !
+* First battle animation is done!
 * Improved Main Theme (by Cyrielle)
 
 ### 1st - 4st August 2019
@@ -62,7 +71,7 @@ Here is the development log of the game since 10/20/2016. Each modification and 
 
 ### June 2019
 
-* Changed the font (more pixelised)
+* Changed the font (more pixelized)
 * Added the first battle animation (tackle attack)
 * Brainstorming about the camera
 
@@ -76,8 +85,8 @@ Here is the development log of the game since 10/20/2016. Each modification and 
 
 ### April 2019
 
-* Loading optimisation
-* Full screen improvement
+* Loading optimization
+* Full-screen improvement
 
 <h3>-------April 2019-------</h3>
 ### March 23-30, 2019
@@ -96,13 +105,13 @@ Here is the development log of the game since 10/20/2016. Each modification and 
 
 ### March 11-18, 2019
 
-* New contributor : CxxSpren !
+* New contributor: CxxSpren!
 * Code cleaning
 * Updated Game menu sprites
 * Added EuviCity TP events
-* Fix a linux collisions bug
+* Fix a Linux collisions bug
 * Improved random number generation (by CxxSpren)
-* W ork on the bag design
+* Work on the bag design
 * Start the battle improvements branch
 
 ### March 1-10, 2019
