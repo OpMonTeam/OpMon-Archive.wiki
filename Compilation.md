@@ -1,4 +1,4 @@
-_Warning :_ OpMon uses C++17 features. Make sure your compiler is compatible with these. We recommend using GCC version 7 or higher.
+_Warning:_ OpMon uses C++17 features. Make sure your compiler is compatible with these. We recommend using GCC version 7 or higher.
 ## Windows
 * [With Visual Studio](https://github.com/OpMonTeam/OpMon/wiki/Visual-Studio-Compilation)
 * [With CMake](https://github.com/OpMonTeam/OpMon/wiki/Compilation#download-and-install-the-sfml-library)
