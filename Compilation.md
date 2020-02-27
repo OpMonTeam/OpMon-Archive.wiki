@@ -4,7 +4,7 @@ _Warning :_ OpMon uses C++17 features. Make sure your compiler is compatible wit
 * [With CMake](https://github.com/OpMonTeam/OpMon/wiki/Compilation#download-and-install-the-sfml-library)
 ### Download and install the SFML library
 * Download SFML [here](https://www.sfml-dev.org/download.php) (Take the version matching your compiler. If you don't have one yet, we recommend you to download the build for "GCC 7.3.0 MinGW (DW2) - 32-bit")
-* _Note :_ If there is no download for your compiler version, you'll have to [build SFML yourself](https://www.sfml-dev.org/tutorials/2.5/compile-with-cmake.php).
+* _Note:_ If there is no download for your compiler version, you'll have to [build SFML yourself](https://www.sfml-dev.org/tutorials/2.5/compile-with-cmake.php).
 * Extract in a folder
 * Add `bin`, `lib` and `include` folder of SFML in the [Windows path](https://docs.alfresco.com/4.2/tasks/fot-addpath.html).
 ---------------------------------------------------------------------
@@ -27,9 +27,9 @@ Instructions for MinGW, you only have to change the generator if you're using an
 * Open CMD or Powershell and use cmake :
    * `cmake . -G "MinGW Makefiles"` (Add `-DCMAKE_BUILD_TYPE=Debug` if you want to get a debug build)
    * `cmake --build .`
-* _Note :_ You can also use `cmake-gui`.
+* _Note:_ You can also use `cmake-gui`.
 * Copy the `data` folder in `bin/Release`
-* You can now launch the game !
+* You can now launch the game!
 ## GNU/Linux
 ### All GNU/Linux distributions :
 * Install the dependencies according to your GNU/Linux system, [click here](https://github.com/OpMonTeam/OpMon/wiki/Dependencies) to show the dependencies.
