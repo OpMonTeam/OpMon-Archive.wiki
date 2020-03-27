@@ -1,9 +1,9 @@
 ## Generalities
-OpMons are mostly animal-like creatures, their origins are currently unknown, but not so old.
-Here is a list of some OpMons discovered until today :
+OpMons are mostly animal-like creatures, their origin are currently unknown.
+Here is a list of some OpMons created until today:
 ## The List
 _Work in progress !_
-:-1: = Not implemented
+:-1: = Not created yet
 
 * 1 : [Rosarin](https://github.com/cyrioncentori/OpMon/wiki/Rosarin)
 * 2 : [Toxiris](https://github.com/cyrioncentori/OpMon/wiki/Toxiris)
@@ -67,4 +67,4 @@ _Work in progress !_
 * 60 : [Moonlight](https://github.com/cyrioncentori/OpMon/wiki/Moonlight)
 * 61 : [Prestazuli](https://github.com/cyrioncentori/OpMon/wiki/Prestazuli)
 
-_All OPMons have been designed by Navet56, but some have participated in their creations or modifications, these people will be mentioned at the end of the pages this way._
+_All OPMons were designed by Navet56, but some other people participated in their creation or modification. These people will be mentioned at the end of pages._
