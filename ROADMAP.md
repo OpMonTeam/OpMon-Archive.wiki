@@ -12,7 +12,7 @@
  <TD> alpha 0.4 </TD> 
  <TD> Released</TD> 
  <TD> 10/20/16 </TD> 
- <TD> Fonctionnal text battle</TD>
+ <TD> Functional text battles</TD>
   </TR>
 <TR> 
  <TD> alpha 0.5 </TD> 
