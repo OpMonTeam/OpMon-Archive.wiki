@@ -40,11 +40,13 @@ Instructions for MinGW, you only have to change the generator if you're using an
 * Open a terminal in the `OpMon-develop` folder and type :
 * `./build-and-run.sh`<br/>
  If it doesn't work, type :<br/>
-`cmake .` <br/>
-`make` <br/>
-`cp -r data bin/Release/`<br/>
-`cd bin/Release` <br/>
-`./opmon` <br/>
+
+`submodule update --init`
+`md build && cd build`
+`cmake ..            #If you want to build in Debug, use -DCMAKE_BUILD_TYPE=Debug`
+`make`
+`sudo make install   # install the game into your system`
+`make package        # generate both .deb package and .tar.gz package`
 If there is a problem :
 ####We answer as soon as we can on this [discord](https://discord.gg/XwyKFzh)
 
