@@ -41,12 +41,12 @@ Instructions for MinGW, you only have to change the generator if you're using an
 * `./build-and-run.sh`<br/>
  If it doesn't work, type :<br/>
 
-`submodule update --init`
-`md build && cd build`
-`cmake ..            #If you want to build in Debug, use -DCMAKE_BUILD_TYPE=Debug`
-`make`
-`sudo make install   # install the game into your system`
-`make package        # generate both .deb package and .tar.gz package`
+`submodule update --init` <br/>
+`mkdir build && cd build`<br/>
+`cmake ..            #If you want to build in Debug, use -DCMAKE_BUILD_TYPE=Debug`<br/>
+`make` <br/>
+`sudo make install   # install the game into your system`<br/>
+`make package        # generate both .deb package and .tar.gz package`<br/>
 If there is a problem :
 ####We answer as soon as we can on this [discord](https://discord.gg/XwyKFzh)
 
