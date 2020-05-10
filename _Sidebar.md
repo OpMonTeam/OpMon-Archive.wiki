@@ -10,6 +10,7 @@
   * [Releases changelogs](https://github.com/OpMonTeam/OpMon/wiki/Releases)
   * [How to create an OpMon](https://github.com/OpMonTeam/OpMon/wiki/How-to-create-an-OpMon)
   * [JSON guide](https://github.com/OpMonTeam/OpMon/wiki/JSON-guide)
+  * [Documentation](https://opmon-game.ga/pages/doc/)
 ## To do
 
   * [Issues](https://github.com/OpMonTeam/OpMon/issues)
