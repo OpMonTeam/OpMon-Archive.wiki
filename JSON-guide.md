@@ -1,4 +1,4 @@
-The game uses the JSON format to store its data. Here is explained how it works for each object. The fields in italic are optional.
+The game uses the JSON format to store its data. Here is explained how it works for each object. (In progres...)
 
 * [Species of OpMon](#species-of-opmon)
 * [Moves](#moves)
@@ -557,24 +557,6 @@ An event that teleports the player from one map to another.
   * position*: The new position of the player after the teleportation, in squares (Array of two Integers)
   * map*: The ID of the destination map (String)
   * side: Where the player will be facing after the teleportation ([Side](#side)). Default value: The same as before the teleportation
-##### TalkingEvent
-An event playing a dialog.
-```json
-{
-    "type" : "TalkingEvent",
-    "textures" : "alpha",
-    "position" : [ 19, 10 ],
-    "dialog" : ["fedesc"],
-    "side" : 1
-},
-```
-* type*: "TalkingEvent"
-* textures*: The identifier of the textures in the code (String).
-* position*: An array of two integers representing the position of the event, in squares (Array of Integers)
-* dialog*: The dialog played by the event ([Dialog](#dialog))
-* side: The sides from which the player can interact with the event ([Interaction side](#interaction-side)). Default value: all sides (SIDE_ALL)
-* trigger: How the event is triggered ([EventTrigger](#eventtrigger)). Default value : By pressing the interaction key (PRESS)
-* passable: `true` if the player can pass through the event (Boolean). Default value : `false`
 ##### DoorEvent
 A TPEvent which has the appearance and the animation of a door.
 ```json
