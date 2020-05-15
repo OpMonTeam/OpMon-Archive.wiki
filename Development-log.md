@@ -18,6 +18,11 @@ Here is the development log of the game since 10/20/2016. Each modification and 
 - <a href="#-------octobre-2016-------">Octobre 2016</a><br/>
 <br/>
 
+### March-April-May 2020
+* New event system
+* Attack become Move to be more general
+* Save screen (only graphics)
+
 ### February 25, 2020
 * Reorganized the directories.
 
