@@ -1,11 +1,11 @@
 The game uses the JSON format to store its data. Here is explained how it works for each object. The fields in italic are optional.
 
-* [OpMon](#opmon)
-* [Attacks](#attacks)
+* [Species of OpMon](#species-of-opmon)
+* [Moves](#moves)
 * [Maps](#maps)
 
-## OpMon
-The OpMons are stored in [opmon.json](https://github.com/OpMonTeam/OpMon/blob/develop/data/data/opmon.json). Here is an example of the format:
+## Species of OpMon
+The species of OpMons are stored in the [data/species](https://github.com/OpMonTeam/OpMon-Data/blob/master/GameData/data/species) folder. The game will load any JSON file in this folder. Every JSON file must represent an array of species (even if it contains only one). Here is an example of the format for one species:
 ```json
 {
     "HP":65,
@@ -52,10 +52,8 @@ The OpMons are stored in [opmon.json](https://github.com/OpMonTeam/OpMon/blob/de
 * height: The OpMon's height (Floating)
 * weight: The OpMon's weight (Floating)
 
-## Attacks
-Warning: Attacks is a translation of "Attaques" in french, which is the official translation for the Pokémon "moves". The term "Attack" will soon be changed for "Move".
-
-The moves are stored in [attacks.json](https://github.com/OpMonTeam/OpMon/blob/develop/data/data/attacks.json). Here is an example of the format:
+## Moves
+The moves are stored in [data/moves](https://github.com/OpMonTeam/OpMonTeam/OpMon-Data/blob/master/GameData/data/moves). Every file in the folder will be loaded, and must be an array of moves, even if it contains only one. Here is an example of the format:
 ```json
  {
      "id" : "Tackle",
@@ -105,7 +103,7 @@ The moves are stored in [attacks.json](https://github.com/OpMonTeam/OpMon/blob/d
 ### Field list
 * id: The identifier of the move. It is used to identify it in the code, but also to get its name in the different languages. (String)
 * power: The power of the move (Integer)
-* type: The type of the attack ([Type](#type))
+* type: The type of the move ([Type](#type))
 * accuracy: The accuracy of the move (Integer)
 * special: `true` if it's a special move, `false` otherwise (Boolean)
 * status: `true` if it's a status move (If it doesn't directly damage the opponent), `false` otherwise (Boolean)
@@ -120,10 +118,11 @@ The moves are stored in [attacks.json](https://github.com/OpMonTeam/OpMon/blob/d
 * animations: An array of strings identifying the different screen animations present in the code ([Screen animation](#screen-animation))
 
 ## Maps
-The maps are stored in [maps.json](https://github.com/OpMonTeam/OpMon/blob/develop/data/data/maps.json). Example:
+The maps are stored in [data/maps](https://github.com/OpMonTeam/OpMonTeam/OpMon-Data/blob/master/GameData/data/maps). Every file in the folder will be loaded. One file must contains one map object. Example:
 ```json
 {
      "id" : "Player's home",
+     "tileset" : "alpha",
      "layers" : [
          [ 910, 910, 910, 910, 910, 910, 910, 910, 910, 910, 910, 220, 910, 910, 910, 910,
            905, 905, 905, 905, 905, 905, 905, 905, 905, 905, 911, 220, 905, 905, 905, 905,
@@ -179,9 +178,9 @@ The maps are stored in [maps.json](https://github.com/OpMonTeam/OpMon/blob/devel
      "music" : "Fauxbourg",
      "events" : [
          {
-             "type" : "TPEvent",
+             "type" : "TP",
              "textures" : "alpha",
-             "trigger" : 3,
+             "trigger" : 1,
              "position" : [ 7, 15 ],
              "tp" : {
                  "position" : [ 28, 17 ],
@@ -191,9 +190,9 @@ The maps are stored in [maps.json](https://github.com/OpMonTeam/OpMon/blob/devel
              "side" : 2
          },
          {
-             "type" : "TPEvent",
+             "type" : "TP",
              "textures" : "alpha",
-             "trigger" : 3,
+             "trigger" : 1,
              "position" : [ 15, 2 ],
              "tp" : {
                  "position" : [ 9, 7 ],
@@ -203,9 +202,9 @@ The maps are stored in [maps.json](https://github.com/OpMonTeam/OpMon/blob/devel
              "side" : 32
          },
          {
-             "type" : "TPEvent",
+             "type" : "TP",
              "textures" : "alpha",
-             "trigger" : 3,
+             "trigger" : 1,
              "position" : [ 0, 11 ],
              "tp" : {
                  "position" : [ 6, 3 ],
@@ -215,39 +214,40 @@ The maps are stored in [maps.json](https://github.com/OpMonTeam/OpMon/blob/devel
              "side" : 16
          },
          {
-             "type" : "TalkingEvent",
+             "type" : "Dialog",
              "textures" : "alpha",
              "position" : [ 3, 8 ],
              "dialog" : ["playerhome.tv"],
              "side" : 1
          },
          {
-             "type" : "TalkingEvent",
+             "type" : "Dialog",
              "textures" : "alpha",
              "position" : [ 1, 1 ],
              "dialog" : ["playerhome.fridge"],
              "side" : 1
          },
          {
-             "type" : "TalkingEvent",
+             "type" : "Dialog",
              "textures" : "alpha",
              "position" : [ 10, 1 ],
              "dialog" : ["trash"],
              "side" : 1
          },
          {
-             "type" : "TalkingEvent",
+             "type" : "Dialog",
              "textures" : "alpha",
              "position" : [ 2, 8 ],
              "dialog" : ["playerhome.tv"],
              "side" : 1
          },
          {
-             "type" : "TalkingCharaEvent",
+             "type" : "TalkingCharacter",
              "textures" : "playermom",
              "position" : [ 9, 9 ],
              "dialog" : ["playermom.dialog"],
-             "side" : 0
+             "facing" : 0,
+             "passable" : false
          }
      ]
  },
@@ -263,7 +263,7 @@ The maps are stored in [maps.json](https://github.com/OpMonTeam/OpMon/blob/devel
 
 ## Special
 ### Evolution
-There are several types of evolutions. Every Evolution has the "type" field, which can be filled with the type name.
+There are several types of evolution. Every Evolution has the "type" field, which can be filled with the type name.
 #### Type: "no"
 ```json
 "evolution":{
@@ -440,15 +440,123 @@ These are animations played on the whole screen. It consists of images put one a
 ### Event
 ```json
 {
-    "type" : "TalkingEvent",
+    "type" : "TalkingCharacter",
+    "textures" : "playermom",
+    "position" : [ 9, 9 ],
+    "dialog" : ["playermom.dialog"],
+    "facing" : 0,
+    "passable" : false
+}
+```
+There are several types of events you can add to the maps. If you want to add more, you'll have to do it in the code. Event must contain a "type" field where the type of event will be specified. Each event needs different fields, and some are optional (The non-optional fields will be specified with *).
+#### A little explanation on how works the event system first
+The event system is composed of two types of events: the base types and the composed types. The first one are like "elementary bricks" to build all the other types. They are currently five.
+
+The other events are built by composition of the base ones: they are called "meta events" in the code. In the JSON data, a meta event must either have all the properties of the events it will contains, or directly contains them. A meta event can contain other meta events. Also, one type of meta event is particular, the "linear meta event", which will be explained later.
+#### The base types of events
+##### AbstractEvent
+An abstract event can't be instanciated and won't be recognized by the game. However, every event (but some exceptions) must or can take the following parameters:
+* type*: Indicates to the game the type of the event. Will be specified for every type of event below (String).
+* textures*: The ID of the textures used by the event (String).
+* trigger: How the event is triggered ([EventTrigger](#eventtrigger)). Default value : By pressing the interaction key (PRESS)
+* position: An array of two integers representing the position of the event, in squares (Array of Integers). Default value : [0,0]
+* passable: `true` if the player can pass through the event (Boolean). Default value : `false`
+* side: The sides from which the player can interact with the event ([Interaction side](#interaction-side)). Default value: all sides (SIDE_ALL)
+##### AnimationEvent
+This event animates itself when triggered, iterating through its array of textures.
+```json
+{
+    "type" : "Animation",
+    "textures" : "movingflower",
+    "position" : [2,5],
+    "framerate" : 1,
+    "loop" : false,
+    "lastTexture" : false
+}
+* type*: "Animation" for this type of event.
+* framerate: The number of ticks elapsed between two frames of the animation, 0 meaning one frame per tick (positive integer). Default value: 0
+* loop: If `true`, the animation will loop, and a new action will stop the animation. Else, the animation will start when the event is triggered, and then stop at the last frame. (Boolean). Default value: false
+* lastTexture: Only useful if loop is false. If true, the animation will stop at the last frame of the texture array. If false, it will animate one last time to get back on the first frame. (Boolean). Default value: true
+##### BattleEvent
+This event starts a battle when triggered.
+```json
+{
+    "type" : "Battle",
+    "textures" : "battlerock",
+    "position" : [15,23],
+    "trainer" : "rock"
+}
+* type*: "Battle" for this type of event.
+* trainer*: The ID of the trainer to fight (String).
+##### CharacterEvent
+This event represents a NPC walking through the map (or standing still).
+```json
+{
+    "type" : "Battle",
+    "textures" : "battlerock",
+    "position" : [24,25],
+    "moveStyle" : 1,
+    "path" : [ [ 1, 10 ], [ -2, 1 ], [ 2, 10 ], [ -2, 1 ] ],
+    "facing" : 2
+}
+* type*: "Character" for this type of event.
+* moveStyle: How the character moves ([MoveStyle](#movestyle)). Default value: No movement (NO_MOVE).
+* path: If the chosen movement is PREDEFINED, this array sets the movement ([Path](#path)). Default value: empty array.
+##### DialogEvent
+An event playing a dialog.
+```json
+{
+    "type" : "Dialog",
     "textures" : "alpha",
     "position" : [ 19, 10 ],
     "dialog" : ["fedesc"],
     "side" : 1
 },
 ```
-There are several types of events you can add to the maps. If you want to add more, you'll have to do it in the code. Event must contain a "type" field where the type of event will be specified. Each event needs different fields, and some are optional (The non-optional fields will be specified with *)
-#### The different types of events
+* type*: "Dialog" for this type of event.
+* textures*: The identifier of the textures in the code (String).
+* position*: An array of two integers representing the position of the event, in squares (Array of Integers)
+* dialog*: The dialog played by the event ([Dialog](#dialog))
+* side: The sides from which the player can interact with the event ([Interaction side](#interaction-side)). Default value: all sides (SIDE_ALL)
+* trigger: How the event is triggered ([EventTrigger](#eventtrigger)). Default value : By pressing the interaction key (PRESS)
+* passable: `true` if the player can pass through the event (Boolean). Default value : `false`
+##### SoundEvent
+This event plays a music or a sound.
+```json
+{
+    "type" : "Sound",
+    "textures" : "alpha",
+    "position" : [10,10],
+    "playID" : "boing",
+    "music" : false,
+    "toggle" : false
+}
+```
+* type*: "Sound" for this type of event.
+* playID*: The identifier of the sound/music to play (String).
+* music: If `true`, the event plays a music, else, the event plays a sound (Boolean). Default: false.
+* toggle: If `true`, the music/sound is played in a loop that can be (de)activated by triggering the event. Else, the sound/music is played one time until the end when the player triggers the event. (Boolean). Default: false.
+##### TPEvent
+An event that teleports the player from one map to another.
+```json
+{
+    "type" : "TP",
+    "textures" : "alpha",
+    "trigger" : 3,
+    "position" : [47, 17],
+    "tp" : {
+        "position" : [1,38],
+        "map" : "Road 14",
+        "side" : 1
+    },
+    "side" : 32
+}
+```
+* type*: "TP"
+* tp*: Data about the teleportation : 
+  * position*: The new position of the player after the teleportation, in squares (Array of two Integers)
+  * map*: The ID of the destination map (String)
+  * side: Where the player will be facing after the teleportation ([Side](#side)). Default value: The same as before the teleportation
 ##### TalkingEvent
 An event playing a dialog.
 ```json
@@ -467,33 +575,6 @@ An event playing a dialog.
 * side: The sides from which the player can interact with the event ([Interaction side](#interaction-side)). Default value: all sides (SIDE_ALL)
 * trigger: How the event is triggered ([EventTrigger](#eventtrigger)). Default value : By pressing the interaction key (PRESS)
 * passable: `true` if the player can pass through the event (Boolean). Default value : `false`
-##### TPEvent
-A event that teleports the player from one map to another.
-```json
-{
-    "type" : "TPEvent",
-    "textures" : "alpha",
-    "trigger" : 3,
-    "position" : [47, 17],
-    "tp" : {
-        "position" : [1,38],
-        "map" : "Road 14",
-        "side" : 1
-    },
-    "side" : 32
-}
-```
-* type*: "TPEvent"
-* textures*: The identifier of the textures in the code (String).
-* position*: An array of two integers representing the position of the event, in squares (Array of Integers)
-* tp*: Data about the teleportation : 
-  * position*: The new position of the player after the teleportation, in squares (Array of two Integers)
-  * map*: The ID of the destination map (String)
-  * side: Where the player will be facing after the teleportation ([Side](#side)). Default value: The same as before the teleportation
-* trigger: How the event is triggered ([EventTrigger](#eventtrigger)). Default value: By moving towards it (GO_IN)
-* side: The sides from which the player can interact with the event ([Interaction side](#interaction-side)). Default value: all sides (SIDE_ALL)
-* passable: `true` if the player can pass through the event (Boolean). Default value : `true`
-
 ##### DoorEvent
 A TPEvent which has the appearance and the animation of a door.
 ```json
