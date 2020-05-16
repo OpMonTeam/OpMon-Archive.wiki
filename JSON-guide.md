@@ -1,4 +1,4 @@
-The game uses the JSON format to store its data. Here is explained how it works for each object. (In progres...)
+The game uses the JSON format to store its data. Here is explained how it works for each object. (In progress...)
 
 * [Species of OpMon](#species-of-opmon)
 * [Moves](#moves)
