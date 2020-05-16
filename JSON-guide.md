@@ -3,7 +3,7 @@ The game uses the JSON format to store its data. Here is explained how it works 
 * [Species of OpMon](#species-of-opmon)
 * [Moves](#moves)
 * [Maps](#maps)
-* [Complex types](#complex-types)
+* [Sub types](#sub-types)
   * [Evolution](#evolution)
   * [Stats](#stats)
   * [Types](#types)
@@ -15,7 +15,7 @@ The game uses the JSON format to store its data. Here is explained how it works 
   * [Screen animation](#screen-animation)
   * [Event](#event)
     * [Base types of events](#the-base-types-of-events)
-    * [Complex types for the events](#complex-types-for-the-events)
+    * [Sub types for the events](#sub-types-for-the-events)
       * [Dialog](#dialog)
       * [Interaction side](#interaction-side)
       * [EventTrigger](#eventtrigger)
@@ -280,7 +280,7 @@ The maps are stored in [data/maps](https://github.com/OpMonTeam/OpMonTeam/OpMon-
 * animations (Not present in this example): An array containing the identifiers for animated elements on the map. Example in Fauxbourg Euvi : `"animations" : ["windtubine", "smoke"],` (Array of Strings)
 * events: An array containing the events of the map (Array of [Events](#event))
 
-## Complex types
+## Sub types
 ### Evolution
 There are several types of evolution. Every Evolution has the "type" field, which can be filled with the type name.
 #### Type: "no"
@@ -634,7 +634,7 @@ It takes the same parameters than TalkingCharaEvent, with some additions:
 * trainer*: The identifier of a trainer as defined in [trainers.json](#trainers) (String)
 * dialogAfter*: The dialog the NPC says after he is defeated ([Dialog](#dialog))
 
-#### Complex types for the events
+#### Sub types for the events
 ##### Dialog
 ```json
 "dialog" : [ "ppHouse", "playername" ],
