@@ -3,6 +3,25 @@ The game uses the JSON format to store its data. Here is explained how it works 
 * [Species of OpMon](#species-of-opmon)
 * [Moves](#moves)
 * [Maps](#maps)
+* [Complex types](#complex-types)
+  * [Evolution](#evolution)
+  * [Stats](#stats)
+  * [Types](#types)
+  * [Standard max EXP](#standard-max-exp)
+  * [Effect](#effect)
+  * [TurnActionType](#turnactiontype)
+  * [Sprite animation](#sprite-animation)
+  * [Mode and formulas](#mode-and-formulas)
+  * [Screen animation](#screen-animation)
+  * [Event](#event)
+    * [Base types of events](#the-base-types-of-events)
+    * [Complex types for the events](#complex-types-for-the-events)
+      * [Dialog](#dialog)
+      * [Interaction side](#interaction-side)
+      * [EventTrigger](#eventtrigger)
+      * [Side](#side)
+      * [MoveStyle](#movestyle)
+      * [Path](#path)
 
 ## Species of OpMon
 The species of OpMons are stored in the [data/species](https://github.com/OpMonTeam/OpMon-Data/blob/master/GameData/data/species) folder. The game will load any JSON file in this folder. Every JSON file must represent an array of species (even if it contains only one). Here is an example of the format for one species:
@@ -261,7 +280,7 @@ The maps are stored in [data/maps](https://github.com/OpMonTeam/OpMonTeam/OpMon-
 * animations (Not present in this example): An array containing the identifiers for animated elements on the map. Example in Fauxbourg Euvi : `"animations" : ["windtubine", "smoke"],` (Array of Strings)
 * events: An array containing the events of the map (Array of [Events](#event))
 
-## Special
+## Complex types
 ### Evolution
 There are several types of evolution. Every Evolution has the "type" field, which can be filled with the type name.
 #### Type: "no"
@@ -473,6 +492,7 @@ This event animates itself when triggered, iterating through its array of textur
     "loop" : false,
     "lastTexture" : false
 }
+```
 * type*: "Animation" for this type of event.
 * framerate: The number of ticks elapsed between two frames of the animation, 0 meaning one frame per tick (positive integer). Default value: 0
 * loop: If `true`, the animation will loop, and a new action will stop the animation. Else, the animation will start when the event is triggered, and then stop at the last frame. (Boolean). Default value: false
@@ -486,6 +506,7 @@ This event starts a battle when triggered.
     "position" : [15,23],
     "trainer" : "rock"
 }
+```
 * type*: "Battle" for this type of event.
 * trainer*: The ID of the trainer to fight (String).
 ##### CharacterEvent
@@ -499,6 +520,7 @@ This event represents a NPC walking through the map (or standing still).
     "path" : [ [ 1, 10 ], [ -2, 1 ], [ 2, 10 ], [ -2, 1 ] ],
     "facing" : 2
 }
+```
 * type*: "Character" for this type of event.
 * moveStyle: How the character moves ([MoveStyle](#movestyle)). Default value: No movement (NO_MOVE).
 * path: If the chosen movement is PREDEFINED, this array sets the movement ([Path](#path)). Default value: empty array.
@@ -612,7 +634,7 @@ It takes the same parameters than TalkingCharaEvent, with some additions:
 * trainer*: The identifier of a trainer as defined in [trainers.json](#trainers) (String)
 * dialogAfter*: The dialog the NPC says after he is defeated ([Dialog](#dialog))
 
-#### Special types for the events
+#### Complex types for the events
 ##### Dialog
 ```json
 "dialog" : [ "ppHouse", "playername" ],
