@@ -16,6 +16,7 @@ The game uses the JSON format to store its data. Here is explained how it works 
   * [Event](#event)
     * [Base types of events](#the-base-types-of-events)
     * [List of meta events](#list-of-meta-events)
+    * [Build your own event : LinearMetaEvent](#build-your-own-event--linearmetaevent)
     * [Sub types for the events](#sub-types-for-the-events)
       * [Dialog](#dialog)
       * [Interaction side](#interaction-side)
@@ -643,7 +644,31 @@ A trainer is the composition of three events : a talking character event, a batt
 * type*: "Trainer" for this type of event.
 * prebattle*: The data for the character before being defeated and for the battle. You can put any fields of a talking character event and a battle event.
 * postbattle: The data for the character after the battle, basically a talking character event. If this field is not specified, the character after the battle is the same than before. If the position of the post battle character is 0,0 (the default position), the position will be set to be the same as the pre battle character when the battle ends.
+#### Build your own event : LinearMetaEvent
+LinearMetaEvent is a way to easily build your own meta event.
+```json
+{
+    "type" : "LinearMeta",
+    "events" : [
+         {<event 1>},
+         {<event 2>}, ...
+         {<event n>}
+    ],
+    "actions" : [false, true, true, ..., false]
+}
+```
+* type*: "LinearMeta" for this type of event.
+* events*: An array of events that will be interpreted as a queue. This array must contain all the event you meta event will process, in order. You can use all types of events, event other meta events or linear meta events. (Array of events)
+* actions*: An array of booleans of the same size as the array of event. It determines, for the event at the same position in the array of events, if the linear meta event has to wait for every previous event to end before starting the new one (if `false`) or not (if `true`). It allows to process several events at the same time. (Array of booleans)
+Note: If you want the process of your event to pause, you can use an empty event with the type "nullptr"
+```json
+{ "type" : "nullptr" }
+```
+This event will instantly halt the execution of the linear meta event. A warning though, if any event is processing while the linear meta event processes a nullptr event, it will be stopped. So, if you don't want this, make sure the nullptr event is associated with `false` in the actions array. The linear meta event will be resumed as soon as the player interacts again with the event.
 
+The linear meta event doesn't stop when reaching the end of the array, it loops back. If you don't want this, just put a nullptr event at the end of the array of events to halt the process.
+##### Examples
+In the code, TalkingCharaEvent and DoorEvent are two LinearMetaEvents with some modifications but it works the same. So TalkingCharaEvent is made with an array of events [CharacterEvent, DialogEvent, nullptr] and an array of actions [false, false, false], and DoorEvent is made with an array of events [AnimationEvent, SoundEvent, TPEvent, nullptr] and an array of actions [false, true, false, false].
 #### Sub types for the events
 ##### Dialog
 ```json
