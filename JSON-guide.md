@@ -15,6 +15,7 @@ The game uses the JSON format to store its data. Here is explained how it works 
   * [Screen animation](#screen-animation)
   * [Event](#event)
     * [Base types of events](#the-base-types-of-events)
+    * [List of meta events](#list-of-meta-events)
     * [Sub types for the events](#sub-types-for-the-events)
       * [Dialog](#dialog)
       * [Interaction side](#interaction-side)
@@ -513,8 +514,8 @@ This event starts a battle when triggered.
 This event represents a NPC walking through the map (or standing still).
 ```json
 {
-    "type" : "Battle",
-    "textures" : "battlerock",
+    "type" : "Character",
+    "textures" : "coolguy",
     "position" : [24,25],
     "moveStyle" : 1,
     "path" : [ [ 1, 10 ], [ -2, 1 ], [ 2, 10 ], [ -2, 1 ] ],
@@ -574,18 +575,21 @@ An event that teleports the player from one map to another.
     "side" : 32
 }
 ```
-* type*: "TP"
+* type*: "TP" for this type of event.
 * tp*: Data about the teleportation : 
   * position*: The new position of the player after the teleportation, in squares (Array of two Integers)
   * map*: The ID of the destination map (String)
   * side: Where the player will be facing after the teleportation ([Side](#side)). Default value: The same as before the teleportation
+#### List of meta events
 ##### DoorEvent
 A TPEvent which has the appearance and the animation of a door.
 ```json
 {
-    "type" : "DoorEvent",
-    "textures" : "normal",
-    "doorType" : "door",
+    "type" : "Door",
+    "textures" : "door",
+    "playID" : "door",
+    "trigger" : 1,
+    "framerate" : 1,
     "position" : [ 35, 16 ],
     "tp" : {
         "position" : [ 9, 15 ],
@@ -593,46 +597,52 @@ A TPEvent which has the appearance and the animation of a door.
     }
 }
 ```
-A DoorEvent has the same fields as a TPEvent, with some additions:
-* type*: "DoorEvent"
-* doorType*: The type of door. There is two currently, "door" (A normal door) and "shop door" (An automatic door)
+A door is the composition of three event : an animation, a sound, and a teleportation. Their description in JSON can contain every field used by these three base types of events. The format used for the sprites is 42x36.
+* type*: "Door" for this type of event.
 
 ##### TalkingCharaEvent
 A talking NPC.
 ```json
 {
-    "type" : "TalkingCharaEvent",
+    "type" : "TalkingCharacter",
     "moveStyle" : 1,
     "path" : [ [ 1, 10 ], [ -1, 1 ], [ 2, 10 ], [ -1, 1 ] ],
     "textures" : "kid",
     "position" : [ 25, 21 ],
     "dialog" : ["kid"],
-    "side" : 1,
+    "facing" : 1,
+    "passable" : false,
     "trigger" : 0
 }
 ```
-This event takes the same parameters than TalkingEvent, with some additions:
-* type*: "TalkingCharaEvent"
-* moveStyle: How the character moves ([MoveStyle](#movestyle)). Default value: No movement (NO_MOVE).
-* path: If the chosen movement is PREDEFINED, this array sets the movement ([Path](#path))
+This event is the composition of a CharacterEvent and a DialogEvent. Their description in JSON can contain every field used by these three base types of events.
+* type*: "TalkingCharacter" for this type of event.
 
 ##### TrainerEvent
 A trainer.
 ```json
 {
-     "type" : "TrainerEvent",
-     "trainer" : "Beta",
-     "textures" : "beta",
-     "position" : [ 11, 32 ],
-     "dialog" : ["rt14.beta.pre"],
-     "dialogAfter" : ["rt14.beta.post"],
-     "side" : 2
+    "type":"Trainer",
+    "prebattle":{
+        "textures":"beta",
+        "position":[11,32],
+        "dialog":["rt14.beta.pre"],
+        "facing":2,
+        "passable":false,
+        "trainer":"Beta"
+    },
+    "postbattle":{
+        "textures":"beta",
+        "dialog":["rt14.beta.post"],
+        "facing":2,
+        "passable":false
+    }
 }
 ```
-It takes the same parameters than TalkingCharaEvent, with some additions:
-* type*: "TrainerEvent"
-* trainer*: The identifier of a trainer as defined in [trainers.json](#trainers) (String)
-* dialogAfter*: The dialog the NPC says after he is defeated ([Dialog](#dialog))
+A trainer is the composition of three events : a talking character event, a battle event, and an another talking character event. This type has only three fields:
+* type*: "Trainer" for this type of event.
+* prebattle*: The data for the character before being defeated and for the battle. You can put any fields of a talking character event and a battle event.
+* postbattle: The data for the character after the battle, basically a talking character event. If this field is not specified, the character after the battle is the same than before. If the position of the post battle character is 0,0 (the default position), the position will be set to be the same as the pre battle character when the battle ends.
 
 #### Sub types for the events
 ##### Dialog
