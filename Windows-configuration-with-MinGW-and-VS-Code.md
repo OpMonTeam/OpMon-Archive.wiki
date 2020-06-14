@@ -81,11 +81,24 @@ I will assume you have a 64-bits version of Windows.
 ## Compiling
 
 - Download OpMon source, and run CMake within the project directory:
+
   ```
   cmake . -G "MinGW Makefiles"
   ```
-  (you can add `-DCMAKE_BUILD_TYPE=Debug`) if you want a debug build.
-- Run `cmake --build .` to compile.
+
+  or
+
+  ```
+  cmake . -G "MinGW Makefiles" -DCMAKE_BUILD_TYPE=Debug
+  ```
+
+  if you want a debug build.
+- Run the following command to compile:
+
+  ```
+  cmake --build .
+  ```
+
 - Copy the `GameData` directory right next to the generated executable (so in
   `OpMon/bin/release`).
 - You can now launch the game.
