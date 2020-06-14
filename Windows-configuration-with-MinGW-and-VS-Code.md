@@ -86,13 +86,12 @@ I will assume you have a 64-bits version of Windows.
   cmake . -G "MinGW Makefiles"
   ```
 
-  or
+  Or, if you want a debug build:
 
   ```
   cmake . -G "MinGW Makefiles" -DCMAKE_BUILD_TYPE=Debug
   ```
 
-  if you want a debug build.
 - Run the following command to compile:
 
   ```
