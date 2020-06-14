@@ -1,23 +1,20 @@
 # Windows configuration with MinGW and VS Code
 
+I will assume you have a 64-bits version of Windows.
+
 ## Download the SFML library
 
 - Download SFML 2.5.1 [here](https://www.sfml-dev.org/download/sfml/2.5.1/).
-  Take the version "*GCC 7.3.0 MinGW (DW2) - 32-bit*". 
+  Take the version "*GCC 7.3.0 MinGW (SEH) - 64-bit*". 
 - Extract it in a folder (for example, I put it in `C:\Users\Olivier\tools\SFML-2.5.1`).
 - Add the `bin` subdirectory to your `PATH` (for example, I added `C:\Users\Olivier\tools\SFML-2.5.1\bin`
   to my `PATH`).
 
 ## Download and install MinGW
 
-- Download Mingw-w64 [here](https://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win32/Personal%20Builds/mingw-builds/installer/mingw-w64-install.exe/download).
-  Install it wherever you want (for example, I installed it in `C:\mingw-w64`).
-  Don't forget to pick the "*x86_64*" architecture during the installation.
-- Add the `bin` subdirectory to your `PATH` (for example, I added `C:\mingw-w64\x86_64-8.1.0-posix-seh-rt_v6-rev0\mingw64\bin`
-  to my `PATH`). The exact location of this `bin` subdirectory may vary, but it
-  should be the one containing `g++.exe`.
-- To check that MinGW is correctly installed, open a command prompt and type
-  `g++ --version`.
+- Download MinGW [here](https://nuwen.net/mingw.html). Install it wherever you want (for example, I installed it in `C:\MinGW`).
+- Add the `bin` subdirectory to your `PATH` (for example, I added `C:\MinGW\bin` to my `PATH`).
+- To check that MinGW is correctly installed, open a command prompt and type `g++ --version`.
 
 ## Downloand and install CMake
 
@@ -38,7 +35,7 @@
   exist) and create a file named `c_cpp.properties.json` in this directory (so
   it should look like `OpMon\.vscode\c_cpp_properties.json`).
 - Here is an example `c_cpp_properties.json`. You should tweak this file
-  according to your installation. Notably, the `8.1.0` in the paths should be
+  according to your installation. Notably, the `9.2.0` in the paths should be
   modified according to your version of GCC.
 
 ```json
@@ -48,24 +45,24 @@
             "browse": {
                 "path": [
                     "${workspaceRoot}",
-                    "C:\\mingw-w64\\x86_64-8.1.0-posix-seh-rt_v6-rev0\\mingw64\\include",
-                    "C:\\mingw-w64\\x86_64-8.1.0-posix-seh-rt_v6-rev0\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\8.1.0\\include",
-                    "C:\\mingw-w64\\x86_64-8.1.0-posix-seh-rt_v6-rev0\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\8.1.0\\include\\c++",
-                    "C:\\mingw-w64\\x86_64-8.1.0-posix-seh-rt_v6-rev0\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\8.1.0\\include\\c++\\x86_64-w64-mingw32",
-                    "C:\\mingw-w64\\x86_64-8.1.0-posix-seh-rt_v6-rev0\\mingw64\\x86_64-w64-mingw32\\include",
+                    "C:\\MinGW\\include",
+                    "C:\\MinGW\\lib\\gcc\\x86_64-w64-mingw32\\9.2.0\\include",
+                    "C:\\MinGW\\lib\\gcc\\x86_64-w64-mingw32\\9.2.0\\include\\c++",
+                    "C:\\MinGW\\lib\\gcc\\x86_64-w64-mingw32\\9.2.0\\include\\c++\\x86_64-w64-mingw32",
+                    "C:\\MinGW\\x86_64-w64-mingw32\\include",
                     "C:\\Users\\Olivier\\tools\\SFML-2.5.1\\include"
                 ]
             },
-            "compilerPath": "C:\\mingw-w64\\x86_64-8.1.0-posix-seh-rt_v6-rev0\\mingw64\\bin\\g++.exe",
+            "compilerPath": "C:\\MinGW\\bin\\g++.exe",
             "cppStandard": "c++17",
             "cStandard": "c11",
             "includePath": [
                 "${workspaceRoot}",
-                "C:\\mingw-w64\\x86_64-8.1.0-posix-seh-rt_v6-rev0\\mingw64\\include",
-                "C:\\mingw-w64\\x86_64-8.1.0-posix-seh-rt_v6-rev0\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\8.1.0\\include",
-                "C:\\mingw-w64\\x86_64-8.1.0-posix-seh-rt_v6-rev0\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\8.1.0\\include\\c++",
-                "C:\\mingw-w64\\x86_64-8.1.0-posix-seh-rt_v6-rev0\\mingw64\\lib\\gcc\\x86_64-w64-mingw32\\8.1.0\\include\\c++\\x86_64-w64-mingw32",
-                "C:\\mingw-w64\\x86_64-8.1.0-posix-seh-rt_v6-rev0\\mingw64\\x86_64-w64-mingw32\\include",
+                "C:\\MinGW\\include",
+                "C:\\MinGW\\lib\\gcc\\x86_64-w64-mingw32\\9.2.0\\include",
+                "C:\\MinGW\\lib\\gcc\\x86_64-w64-mingw32\\9.2.0\\include\\c++",
+                "C:\\MinGW\\lib\\gcc\\x86_64-w64-mingw32\\9.2.0\\include\\c++\\x86_64-w64-mingw32",
+                "C:\\MinGW\\x86_64-w64-mingw32\\include",
                 "C:\\Users\\Olivier\\tools\\SFML-2.5.1\\include"
             ],
             "intelliSenseMode": "gcc-x64",
