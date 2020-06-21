@@ -28,7 +28,7 @@ I will assume you have a 64-bits version of Windows.
 
 - Install the C/C++ extension for VS Code [here](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools).
 - In the OpMon project, create a `.vscode` directory (if it doesn't already exist) and create a file named `c_cpp.properties.json` in this directory (so it should look like `OpMon\.vscode\c_cpp_properties.json`).
-- Here is an example `c_cpp_properties.json`. You should tweak this file according to your installation. Notably, the `9.2.0` in the paths should be modified according to your version of GCC.
+- Here is an example `c_cpp_properties.json`. You should tweak this file according to your installation.
 
 ```json
 {
