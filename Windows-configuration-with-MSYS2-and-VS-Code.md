@@ -5,7 +5,7 @@ I will assume you have a 64-bits version of Windows.
 ## Download and install MSYS2
 
 - Download MSYS2 [here](https://www.msys2.org/). Install it wherever you want (for example, I installed it in `C:\Users\Olivier\tools\msys64`).
-- Run MSYS2 and install the following packages: `mingw-w64-x86_64-gcc`, `mingw-w64-x86_64-make` and `mingw-w64-x86_64-sfml`. Note that the SFML version should be 2.5.1. You can do that with the following commands:
+- Run MSYS2 and install the following packages: `mingw-w64-x86_64-gcc`, `mingw-w64-x86_64-make` and `mingw-w64-x86_64-sfml` (note that the SFML version should be 2.5.1). You can do that with the following commands:
 
   ```
   pacman -S mingw-w64-x86_64-gcc
