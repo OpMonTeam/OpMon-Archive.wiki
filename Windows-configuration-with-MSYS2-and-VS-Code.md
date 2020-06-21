@@ -1,6 +1,6 @@
 # Windows configuration with MSYS2 and VS Code
 
-I will assume you have a 64-bits version of Windows.
+This guide will walk you through the necessary steps to compile the game on Windows. There's also an optional part to configure the VS Code editor in order to have autocompletion. I will assume you have a 64-bits version of Windows.
 
 ## Download and install MSYS2
 
