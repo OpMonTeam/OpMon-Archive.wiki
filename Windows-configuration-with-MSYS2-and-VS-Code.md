@@ -21,6 +21,29 @@ This guide will walk you through the necessary steps to compile the game on Wind
 - During the installation, check the option to add the CMake command to your `PATH`.
 - To check that CMake is correctly installed, open a command prompt and type `cmake --version`.
 
+## Compiling
+
+- Download OpMon source, and run CMake within the project directory:
+
+  ```
+  cmake . -G "MinGW Makefiles"
+  ```
+
+  Or, if you want a debug build:
+
+  ```
+  cmake . -G "MinGW Makefiles" -DCMAKE_BUILD_TYPE=Debug
+  ```
+
+- Run the following command to compile:
+
+  ```
+  cmake --build .
+  ```
+
+- Copy the `GameData` directory right next to the generated executable (so in `OpMon/bin/release`).
+- You can now launch the game.
+
 ## Configuring VS Code
 
 > This step is optionnal, but it will allow you to have autocompletion in
@@ -59,26 +82,3 @@ This guide will walk you through the necessary steps to compile the game on Wind
 ```
 
 > IntelliSense mays give you the following warning: `IntelliSense: PCH warning: cannot find a suitable header stop location.  An intellisense PCH file was not generated.` In that case, you can try to add the parameter `"C_Cpp.intelliSenseCacheSize": 0` in VS Code settings.
-
-## Compiling
-
-- Download OpMon source, and run CMake within the project directory:
-
-  ```
-  cmake . -G "MinGW Makefiles"
-  ```
-
-  Or, if you want a debug build:
-
-  ```
-  cmake . -G "MinGW Makefiles" -DCMAKE_BUILD_TYPE=Debug
-  ```
-
-- Run the following command to compile:
-
-  ```
-  cmake --build .
-  ```
-
-- Copy the `GameData` directory right next to the generated executable (so in `OpMon/bin/release`).
-- You can now launch the game.
