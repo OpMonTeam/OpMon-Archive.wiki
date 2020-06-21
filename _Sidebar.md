@@ -4,7 +4,7 @@
 
 
   * ### [Compilation](https://github.com/OpMonTeam/OpMon/wiki/Compilation)
-  * [Windows configuration with MSYS2 and VS Code](https://github.com/OpMonTeam/OpMon/wiki/Windows-configuration-with-MinGW-and-VS-Code)
+  * [Windows configuration with MSYS2 and VS Code](https://github.com/OpMonTeam/OpMon/wiki/Windows-configuration-with-MSYS2-and-VS-Code)
   * ### [Development reports](https://github.com/OpMonTeam/OpMon/wiki/Development-reports)
   * ### [Development log](https://github.com/OpMonTeam/OpMon/wiki/Development-log)
   * ### [Design](https://github.com/OpMonTeam/OpMon/wiki/OpMon-design-document)
